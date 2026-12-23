@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 – Exkurs: Halbleiter und pn-Übergang | Physik Kursstufe</title>
+<style>
+:root{font:15px/1.35 Arial,"DejaVu Sans",sans-serif;color:#253946;background:#f5f7fa;--ink:#253946;--navy:#193c58;--blue:#1759a7;--green:#16805d;--red:#b6383d;--orange:#b87520;--muted:#536477;--grid:#dce4ec;--border:#d4dfe8}*{box-sizing:border-box}body{margin:0}header{background:#193c58;color:white;padding:.5rem clamp(.8rem,2.7vw,2rem) .55rem}header a{color:#c5eafa;font-size:.81rem}h1{font-size:clamp(1.3rem,2vw,1.8rem);line-height:1.16;margin:.18rem 0 0;font-weight:650}header small{font-size:.77rem}main{max-width:1800px;margin:.45rem auto;padding:0 .7rem;width:100%}button,select,input{font:inherit;color:inherit}button{border:1px solid #afc2d0;background:#eef5fa;border-radius:5px;padding:.35rem .35rem;cursor:pointer;line-height:1.25}button:hover:not(:disabled){background:#dcebf4}button.primary{color:white;background:var(--blue);border-color:var(--blue)}button.primary:hover:not(:disabled){background:#124a8b}button:disabled,input:disabled{opacity:.52;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}input[type=range]{accent-color:var(--blue);width:100%;margin:0;min-width:0}input[type=text],select{border:1px solid #afc2d0;border-radius:4px;padding:.2rem .32rem;background:white;min-width:0}select{width:100%}input[type=text]{text-align:right;width:100%;font-variant-numeric:tabular-nums}input[type=checkbox]{accent-color:var(--blue)}i{font-style:italic;font-weight:normal}sub,sup{font-size:.72em;line-height:0}sub{vertical-align:-.28em}sup{vertical-align:.48em}.panel{background:white;border:1px solid var(--border);border-radius:8px;min-width:0;padding:.48rem .6rem;display:flex;flex-direction:column;gap:.22rem}h2,h3{font-size:1.03rem;line-height:1.25;margin:0;color:var(--navy);font-weight:bold}h3{font-size:.92rem}.experiment{display:grid;grid-template-columns: minmax(260px,310px) minmax(0,1fr);gap:.6rem;align-items:stretch;min-height:0}.col{display:flex;flex-direction:column;gap:.5rem;min-width:0;min-height:0}.row{display:grid;grid-template-columns:6.6rem minmax(0,1fr) 4.65rem;align-items:center;gap:.35rem;margin:.11rem 0}.buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.3rem;margin-top:.18rem}.checks{display:flex;align-items:center;gap:.2rem;margin-top:.15rem}.hint{font-size:.85rem;color:var(--muted);margin:0;line-height:1.35}.read{font-variant-numeric:tabular-nums;color:var(--green);font-size:.94rem;line-height:1.45;display:grid;gap:.12rem}.read p{margin:0}.mainviews{display:grid;grid-template-rows:minmax(230px,1.15fr) minmax(210px,1fr);gap:.5rem;min-height:0;min-width:0}.viewrow{display:grid;gap:.5rem;min-width:0;min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.viewrow.top{grid-template-columns:minmax(0,1fr)}.viewrow.top.pn{grid-template-columns:minmax(0,1.9fr) minmax(0,1fr)}.viewrow .panel{min-width:0;min-height:0}.graphic{display:block;width:100%;height:100%;min-height:0;flex:1;overflow:hidden}svg text{font-family:Arial,"DejaVu Sans",sans-serif;user-select:none;pointer-events:none}svg{fill:var(--ink)}.legend{font-size:.78rem;line-height:1.25;color:var(--muted);display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}.legend span{white-space:nowrap;display:inline-flex;align-items:center;gap:.23rem}.swatch{display:inline-block;width:17px;border-top:2px solid var(--blue)}.swatch.orange{border-color:var(--orange);border-top-style:dashed}.swatch.green{border-color:var(--green)}.swatch.dot{width:9px;height:9px;background:var(--green);border:0;border-radius:50%}.info{font-size:.8rem;color:var(--muted);line-height:1.35;min-height:1rem;margin:0}#moment-values{padding:.75rem .4rem;gap:.45rem;font-size:1.04rem}#moment-values .hint{margin-top:.45rem}.status{background:#e6eef4;color:var(--muted);padding:.35rem .65rem;font-size:.8rem;min-height:1.9rem;margin:0}#profile-row{font-size:.87rem}.mode-title{margin-bottom:.12rem}.error{color:var(--red)}[hidden]{display:none!important}.qualitative{color:var(--orange)}
+@media(min-width:881px) and (min-height:690px){body{height:100vh;display:flex;flex-direction:column}main{display:flex;flex:1;min-height:0}.experiment{flex:1}.mainviews{min-height:0}.graphic{height:0}.status,header{flex:none}}
+@media(min-width:881px) and (min-height:690px) and (max-height:850px){:root{font-size:14px}header{padding:.35rem 1rem}.panel{padding:.42rem .5rem;gap:.15rem}.experiment,.col,.mainviews,.viewrow{gap:.42rem}.row{margin:.08rem 0}.mainviews{grid-template-rows:minmax(230px,1.05fr) minmax(220px,1fr)}}
+@media(min-width:881px) and (max-height:689px){.mainviews{grid-template-rows:295px 270px}.graphic{height:100%}}
+@media(max-width:1100px) and (min-width:881px){.experiment{grid-template-columns:260px minmax(0,1fr)}.row{grid-template-columns:5.7rem minmax(0,1fr) 4.1rem;gap:.2rem}.viewrow.top.pn{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}}
+@media(max-width:880px){.experiment{grid-template-columns:1fr}.mainviews{grid-template-rows:auto auto}.viewrow,.viewrow.top.pn{grid-template-columns:1fr}.graphic{height:245px;flex:none}.viewrow.top .graphic{height:285px}.panel{padding:.5rem .65rem}.row{grid-template-columns:7rem 1fr 5rem}.read{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){main{padding:0 .4rem}.panel{padding:.4rem}.row{grid-template-columns:5.7rem minmax(0,1fr) 4.4rem}.read{font-size:.86rem}h1{font-size:1.3rem}}
+</style></head>
+<body>
+<header><a href="https://kn-rbg.github.io/Physik_Simulationen/" rel="noopener">← Physik-Simulationen</a><h1>01 – Exkurs: Halbleiter und pn-Übergang</h1><small>Kursstufe JG1/JG2 · Silizium, Ladungsträger, Diode</small></header>
+<main><div class="experiment">
+<div class="col" id="controls-col">
+<section class="panel"><h2>Versuchseinstellungen</h2><label for="mode" class="mode-title">Darstellung</label><select id="mode">
+<option>Eigenleitung</option><option>n-Dotierung</option><option>p-Dotierung</option><option selected>pn-Übergang</option><option>Einweggleichrichter</option></select>
+<div id="parameters"></div>
+<div class="buttons" id="presets"><button id="sperren">Sperren</button><button id="null">0 V</button><button id="leiten">Leiten</button></div>
+<label id="profile-row" class="checks"><input id="profiles" type="checkbox"> Raumladung/Feldprofile</label>
+<div class="buttons"><button id="play" class="primary">Start</button><button id="rewind">Anfang</button><button id="reset">Startwerte</button></div>
+</section>
+<section class="panel"><h2>Modellwerte</h2><output id="readout" class="read" aria-live="polite"></output></section>
+<section class="panel" style="flex:1"><h2>Interpretation</h2><p id="hint" class="hint"></p><p id="modelNote" class="hint"></p></section>
+</div>
+<div class="mainviews">
+<div class="viewrow top pn" id="toprow">
+<section class="panel" id="main-panel"><h2 id="main-title">Diodenkennlinie mit Arbeitspunkt</h2><div id="main-legend" class="legend"></div><svg id="main-svg" class="graphic" role="img" aria-label="Diodenkennlinie"></svg></section>
+<section class="panel" id="reverse-panel"><h2>Sperrstrom vergrößert</h2><p class="info">Getrennte Stromskala</p><svg id="reverse-svg" class="graphic" role="img" aria-label="Vergrößerter Sperrstrom"></svg></section>
+</div>
+<div class="viewrow">
+<section class="panel"><h2 id="left-title"></h2><p id="left-note" class="info" hidden></p><svg id="left-svg" class="graphic" role="img" aria-label="Teilchenbild oder Schaltung"></svg></section>
+<section class="panel"><h2 id="right-title"></h2><p id="right-note" class="info" hidden></p><svg id="right-svg" class="graphic" role="img" aria-label="Potenzialbarriere oder Diagramm"></svg><div id="moment-values" class="read" hidden></div></section>
+</div>
+</div>
+</div></main>
+<footer class="status" id="status" aria-live="polite"></footer>
+<script>
+"use strict";
+const Q=1.602176634e-19, KB=1.380649e-23, KBEV=KB/Q, EPS=11.7*8.8541878128e-12, EG=1.12, NI300=1e10, IDEALITY=1.5, IS300=1e-10, DEPLETION_FORWARD_LIMIT=.25;
+const MODES=["Eigenleitung","n-Dotierung","p-Dotierung","pn-Übergang","Einweggleichrichter"];
+const LIMITS={temp:[250,350,1],doping:[.1,10,.1],voltage:[-5,5,.025],resistance:[100,10000,10],amplitude:[0,5,.1],progress:[0,200,.5],tempo:[.25,2,.05]};
+const DEFAULT={temp:300,doping:1,voltage:0,mode:MODES[3],resistance:1000,amplitude:3};
+const BLUE="#1759a7",RED="#b6383d",GREEN="#16805d",ORANGE="#b87520",INK="#253946",MUTED="#536477",GRID="#dce4ec",WHITE="#ffffff";
+const $=id=>document.getElementById(id);
+function roundEven(v){let floor=Math.floor(v),frac=v-floor;return frac===.5?(floor%2===0?floor:floor+1):Math.round(v)}
+function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v))}
+function fmt(v,d=3){if(!Number.isFinite(v))return "—";if(Math.abs(v)<.5*10**(-d))v=0;let s=v.toFixed(d);if(d)s=s.replace(/\.?0+$/,"");return s.replace(".",",").replace("-","−")}
+function sci(v,d=2){if(v===0)return "0";if(!Number.isFinite(v))return "—";let exp=Math.floor(Math.log10(Math.abs(v))),m=v/10**exp;if(Number(Math.abs(m).toFixed(d))>=10){m/=10;exp++}return fmt(m,d)+"·10<sup>"+String(exp).replace("-","−")+"</sup>"}
+function voltageText(v){return (v===0?"0":Math.abs(v)<.001?sci(v):fmt(v,3))+" V"}
+function currentText(v){let a=Math.abs(v);return v===0?"0 A":a>=1e-4?fmt(v*1e3)+" mA":a>=1e-7?fmt(v*1e6)+" µA":a>=1e-10?fmt(v*1e9)+" nA":sci(v)+" A"}
+function parse(s){let str=String(s).trim().replace(",",".").replace("−","-");if(!str || !/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(str))throw Error("Ungültige Zahl");let v=Number(str);if(!Number.isFinite(v))throw Error("Ungültige Zahl");return v}
+function diodeCurrent(ud,vt,Is){return Is*Math.expm1(ud/(IDEALITY*vt))}
+function diodeOperating(u,R,vt,Is){
+ let lo=Math.min(u,0),hi=Math.max(u,0);
+ for(let j=0;j<60;j++){let m=(lo+hi)/2,F=m+R*diodeCurrent(m,vt,Is)-u;if(F<0)lo=m;else hi=m}
+ let ud=(lo+hi)/2;return [ud,diodeCurrent(ud,vt,Is)]
+}
+function model(params){
+ const p={...DEFAULT,...params},N=p.doping*1e15,vt=KBEV*p.temp,ni=NI300*(p.temp/300)**1.5*Math.exp(-EG/(2*KBEV)*(1/p.temp-1/300)),major=.5*(N+Math.hypot(N,2*ni)),minor=ni**2/major,vbi=2*vt*Math.log(N/ni),Is=IS300*(ni/NI300)**2/p.doping;
+ const [ud,i]=diodeOperating(p.voltage,p.resistance,vt,Is),valid=ud<=DEPLETION_FORWARD_LIMIT&&vbi>ud,barrier=valid?vbi-ud:null,width=valid?Math.sqrt(4*EPS*barrier/(Q*N*1e6)):null,reverseWidth=Math.sqrt(4*EPS*(vbi+5)/(Q*N*1e6)),peakField=valid?Q*N*1e6*width/(2*EPS):null;
+ const carriers=p.mode===MODES[0]?[ni,ni]:p.mode===MODES[2]?[minor,major]:[major,minor];
+ return {...p,N,vt,ni,major,minor,vbi,Is,ud,i,ur:i*p.resistance,valid,barrier,width,reverseWidth,peakField,carriers,bias:p.voltage>0?"Durchlassrichtung":p.voltage<0?"Sperrrichtung":"Gleichgewicht"}
+}
+function profiles(p,x){if(!p.valid)throw Error("Raumladungsnäherung hier nicht quantitativ");let h=p.width/2;return [x>=-h&&x<0?Q*p.N*1e6:x>=0&&x<=h?-Q*p.N*1e6:0,Q*p.N*1e6/EPS*Math.max(0,h-Math.abs(x))]}
+function potential(p,x){if(!p.valid)throw Error("Raumladungsnäherung hier nicht quantitativ");let h=p.width/2,k=Q*p.N*1e6/(2*EPS);return x<=-h?0:x<0?k*(x+h)**2:x<h?p.barrier-k*(h-x)**2:p.barrier}
+function rectifier(p,c){let sn=Math.sin(2*Math.PI*c),uq=p.amplitude*(Math.abs(sn)<1e-14?0:sn),[ud,i]=diodeOperating(uq,p.resistance,p.vt,p.Is);return [uq,ud,i,p.resistance*i]}
+function symbolCounts(p){let base=clamp(roundEven(2+1.6*Math.log10(p.ni/1e8)),2,9),major=clamp(roundEven(8+3*Math.log10(p.doping)),5,11),minor=Math.max(1,Math.floor(base/3));return p.mode===MODES[0]?[base,base]:p.mode===MODES[2]?[minor,major]:[major,minor]}
+function linspace(lo,hi,n){return Array.from({length:n},(_,i)=>lo+(hi-lo)*i/(n-1))}
+function particlePositions(count,area,phase,offset=0){let[xmin,xmax,ymin,ymax]=area,frac=x=>x-Math.floor(x);return Array.from({length:count},(_,j)=>{
+ let x=xmin+(xmax-xmin)*(frac(j*.61803398875+.19+offset)*.84+.08),y=ymin+(ymax-ymin)*(frac(j*.38196601125+.41+offset)*.84+.08);
+ x+=Math.min(.13,(xmax-xmin)*.06)*Math.sin(phase*1.7+j*2.9+offset);y+=Math.min(.13,(ymax-ymin)*.08)*Math.cos(phase*1.2+j*1.7+offset);return[clamp(x,xmin,xmax),clamp(y,ymin,ymax)]
+})}
+function schematicSites(){return[1.25,2.1,2.95,3.8].flatMap(y=>linspace(.65,9.35,12).map(x=>[x,y]))}
+let state={...DEFAULT,tempo:1,phase:0,progress:0,running:false,profiles:false};
+const labels={temp:"<i>T</i> / K",doping:"<i>N</i> / 10<sup>15</sup> cm<sup>−3</sup>",voltage:"<i>U</i><sub>q</sub> / V",resistance:"<i>R</i> / Ω",amplitude:"<i>Û</i><sub>q</sub> / V",progress:"Zeit / %",tempo:"Tempo ×"};
+const keys=["temp","doping","voltage","resistance","amplitude","progress","tempo"];
+const isLog=k=>["doping","resistance"].includes(k);
+function initControls(){
+ let cont=$("parameters");
+ for(let k of keys){let [lo,hi,step]=LIMITS[k],div=document.createElement("div");div.className="row";div.id=k+"-row";
+ div.innerHTML='<label for="'+k+'-field">'+labels[k]+'</label><input id="'+k+'-range" type="range" min="'+(isLog(k)?Math.log10(lo):lo)+'" max="'+(isLog(k)?Math.log10(hi):hi)+'" step="'+(isLog(k)?"any":step)+'" aria-label="'+k+' Schieberegler"><input id="'+k+'-field" type="text" inputmode="decimal" aria-label="'+k+' Zahleneingabe">';
+ cont.append(div);
+ $(k+"-range").addEventListener("input",e=>setParameter(k,isLog(k)?10**Number(e.target.value):Number(e.target.value)));
+ let el=$(k+"-field");el.addEventListener("change",()=>commit(k));el.addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();commit(k);el.blur()}})
+ }
+ $("mode").addEventListener("change",()=>{state.mode=$("mode").value;state.phase=0;state.progress=0;state.running=false;sync();render()});
+ $("profiles").addEventListener("change",()=>{state.profiles=$("profiles").checked;render()});
+ $("sperren").onclick=()=>setParameter("voltage",-3);$("null").onclick=()=>setParameter("voltage",0);$("leiten").onclick=()=>setParameter("voltage",3);
+ $("play").onclick=()=>{if(state.mode===MODES[4]&&state.progress>=200)state.progress=0;state.running=!state.running;lastFrame=performance.now();sync();render()};
+ $("rewind").onclick=()=>{state.running=false;state.phase=0;state.progress=0;sync();render()};
+ $("reset").onclick=()=>{state={...DEFAULT,tempo:1,phase:0,progress:0,running:false,profiles:false};sync();render()}
+}
+function syncField(k){$(k+"-field").value=fmt(state[k],k==="progress"?1:3);$(k+"-range").value=String(isLog(k)?Math.log10(state[k]):state[k])}
+function sync(){
+ const pn=state.mode===MODES[3],ac=state.mode===MODES[4];let visible=new Set(["temp","doping","tempo",...(pn?["voltage","resistance"]:ac?["amplitude","resistance","progress"]:[])]);
+ for(let k of keys){$(k+"-row").hidden=!visible.has(k);let disabled=!visible.has(k)||(k==="doping"&&state.mode===MODES[0]);$(k+"-range").disabled=$(k+"-field").disabled=disabled;syncField(k)}
+ $("mode").value=state.mode;$("presets").hidden=$("profile-row").hidden=!pn;$("profiles").checked=state.profiles;$("play").textContent=state.running?"Pause":"Start";
+}
+function setParameter(k,v){
+ let [lo,hi,step]=LIMITS[k];if(!Number.isFinite(v)||v<lo-1e-10||v>hi+1e-10){syncField(k);setStatus("Ungültige Eingabe: Bitte einen Wert im Reglerbereich wählen.",true);return false}
+ let val=roundEven(roundEven(clamp(v,lo,hi)/step)*step*1e6)/1e6;
+ if(k==="progress"){if(Math.abs(state.progress-val)<.051){syncField(k);return true}state.running=false;$("play").textContent="Start"}
+ if(state[k]===val){syncField(k);return true}
+ state[k]=val;syncField(k);render();return true
+}
+function commit(k){try{setParameter(k,parse($(k+"-field").value))}catch(e){syncField(k);setStatus("Ungültige Eingabe: Bitte eine endliche Zahl eingeben.",true)}}
+function setStatus(s,error=false){$("status").textContent=s;$("status").classList.toggle("error",error)}
+function setRead(items){$("readout").innerHTML=items.map(x=>"<p>"+x+"</p>").join("")}
+function title(id,t){$(id).textContent=t}
+function note(id,t){$(id).textContent=t;$(id).hidden=!t}
+function setLegend(items){$("main-legend").innerHTML=items.map(([cls,label])=>'<span><b class="swatch '+cls+'"></b>'+label+"</span>").join("");$("main-legend").hidden=!items.length}
+const NS="http://www.w3.org/2000/svg";
+function element(parent,tag,attrs={},text=null){let e=document.createElementNS(NS,tag);for(let[k,v]of Object.entries(attrs))if(v!==undefined&&v!==null)e.setAttribute(k,String(v));if(text!==null)e.textContent=text;parent.append(e);return e}
+function svgSize(svg){let r=svg.getBoundingClientRect(),W=Math.max(1,r.width),H=Math.max(1,r.height);svg.replaceChildren();svg.setAttribute("viewBox","0 0 "+W+" "+H);return[W,H]}
+function txt(svg,x,y,text,attrs={}){return element(svg,"text",{x,y,"font-size":12,"dominant-baseline":"middle","text-anchor":"middle",...attrs},text)}
+function math(svg,x,y,parts,attrs={}){let t=element(svg,"text",{x,y,"font-size":12,"dominant-baseline":"middle","text-anchor":"middle",...attrs});for(let[v,style=""]of parts){let at={};if(style==="i")at["font-style"]="italic";if(style==="sub"||style==="sup"){at["font-size"]=".72em";at["baseline-shift"]=style==="sub"?"sub":"super"}else at["baseline-shift"]="baseline";element(t,"tspan",at,v)}return t}
+function m(v,sub="",unit=""){return [[v,"i"],...(sub?[[sub,"sub"]]:[]),...(unit?[[unit]]:[])]}
+function line(svg,x1,y1,x2,y2,stroke=INK,width=1.3,extra={}){return element(svg,"line",{x1,y1,x2,y2,stroke,"stroke-width":width,"stroke-linecap":"round",...extra})}
+function rect(svg,x,y,w,h,fill,stroke="none",extra={}){return element(svg,"rect",{x,y,width:Math.max(0,w),height:Math.max(0,h),fill,stroke,...extra})}
+function circ(svg,cx,cy,r,fill,stroke="none",extra={}){return element(svg,"circle",{cx,cy,r,fill,stroke,...extra})}
+function polygon(svg,points,fill,stroke=INK,extra={}){return element(svg,"polygon",{points:points.map(p=>p.join(",")).join(" "),fill,stroke,...extra})}
+function arrow(svg,x,y,X,Y,c=INK,w=1.7,dash=""){let dx=X-x,dy=Y-y,d=Math.hypot(dx,dy);if(d<.1)return;line(svg,x,y,X,Y,c,w,dash?{"stroke-dasharray":dash}:{});let ux=dx/d,uy=dy/d,sz=Math.min(9,Math.max(5,d*.28));polygon(svg,[[X,Y],[X-sz*ux+sz*.45*uy,Y-sz*uy-sz*.45*ux],[X-sz*ux-sz*.45*uy,Y-sz*uy+sz*.45*ux]],c,c)}
+function niceTicks(lo,hi,n=5){let span=(hi-lo)/Math.max(1,n);if(!(span>0))return[];let base=10**Math.floor(Math.log10(span)),q=span/base,step=([1,2,2.5,5,10].find(v=>v>=q)||10)*base;let start=Math.ceil((lo-1e-10*step)/step)*step,out=[];for(let v=start;v<=hi+step*1e-8&&out.length<25;v+=step)out.push(Math.abs(v)<1e-10*step?0:v);return out}
+function tickFmt(v){return fmt(v,Math.abs(v)>0&&Math.abs(v)<.01?5:3)}
+function chart(svg,opts){
+ let [W,H]=svgSize(svg),margin={l:opts.small?46:57,r:12,t:13,b:35,...opts.margin};
+ let x0=margin.l,x1=W-margin.r,y0=margin.t,y1=H-margin.b,ww=Math.max(15,x1-x0),hh=Math.max(15,y1-y0);
+ let [xmin,xmax]=opts.x,[ymin,ymax]=opts.y,xx=v=>x0+(v-xmin)/(xmax-xmin)*ww,yy=v=>y1-(v-ymin)/(ymax-ymin)*hh;
+ let xt=opts.xticks??niceTicks(xmin,xmax,Math.max(2,Math.floor(ww/73))),yt=opts.yticks??niceTicks(ymin,ymax,Math.max(2,Math.floor(hh/48)));
+ let fs=opts.small?10.5:12;
+ for(let v of xt){let x=xx(v);line(svg,x,y0,x,y1,GRID,.8);line(svg,x,y1,x,y1+4,MUTED,.8);txt(svg,x,y1+12,tickFmt(v),{"font-size":fs,fill:MUTED})}
+ for(let v of yt){let y=yy(v);line(svg,x0,y,x1,y,GRID,.8);line(svg,x0-4,y,x0,y,MUTED,.8);txt(svg,x0-7,y,tickFmt(v),{"font-size":fs,fill:MUTED,"text-anchor":"end"})}
+ if(xmin<0&&xmax>0)line(svg,xx(0),y0,xx(0),y1,"#a5b4bc",.9);
+ if(ymin<0&&ymax>0)line(svg,x0,yy(0),x1,yy(0),"#a5b4bc",.9);
+ line(svg,x0,y1,x1,y1,MUTED,.9);line(svg,x0,y0,x0,y1,MUTED,.9);
+ if(opts.xlabel)math(svg,(x0+x1)/2,H-9,opts.xlabel,{"font-size":fs+1});
+ if(opts.ylabel)math(svg,opts.small?10:12,(y0+y1)/2,opts.ylabel,{"font-size":fs+1,transform:"rotate(-90 "+(opts.small?10:12)+" "+(y0+y1)/2+")"});
+ let defs=element(svg,"defs"),id=svg.id+"-clip";let clip=element(defs,"clipPath",{id});rect(clip,x0,y0,ww,hh,WHITE);let g=element(svg,"g",{"clip-path":"url(#"+id+")"});
+ return {W,H,x0,x1,y0,y1,xx,yy,g,plot:(xs,ys,color,width=2,dash="")=>{
+ let d="";let pen=false;for(let j=0;j<xs.length;j++){let x=xx(xs[j]),y=yy(ys[j]);if(!Number.isFinite(x)||!Number.isFinite(y)){pen=false;continue}d+=(pen?"L":"M")+x.toFixed(3)+" "+y.toFixed(3);pen=true}
+ return element(g,"path",{d,fill:"none",stroke:color,"stroke-width":width,"stroke-linejoin":"round","stroke-linecap":"round",...(dash?{"stroke-dasharray":dash}:{})});
+ },point:(x,y,color=GREEN,r=4)=>circ(g,xx(x),yy(y),r,color,WHITE,{"stroke-width":.8}),vline:(x,color=ORANGE)=>line(g,xx(x),y0,xx(x),y1,color,1.1,{"stroke-dasharray":"4 3"}),shade:(lo,hi,color="#fff0ca")=>rect(g,xx(lo),y0,xx(hi)-xx(lo),hh,color,"none",{opacity:.68})}
+}
+function normalized(svg,xlo,xhi,ylo,yhi,padding=10){
+ let[W,H]=svgSize(svg),xx=x=>padding+(x-xlo)/(xhi-xlo)*(W-2*padding),yy=y=>H-padding-(y-ylo)/(yhi-ylo)*(H-2*padding);
+ return {W,H,xx,yy,sx:(W-2*padding)/(xhi-xlo),sy:(H-2*padding)/(yhi-ylo)}
+}
+function drawCarrier(svg,x,y,sgn,r=5){let c=sgn==="−"?BLUE:RED;circ(svg,x,y,r,sgn==="−"?c:WHITE,c,{"stroke-width":1.2});txt(svg,x,y+.15,sgn,{"font-size":Math.max(8,r*1.45),fill:sgn==="−"?WHITE:c})}
+function drawIon(svg,x,y,sgn,active=true,r=5){let c=active?(sgn==="+"?RED:BLUE):"#8a9aaa";let poly=polygon(svg,[[x,y-r],[x+r*.82,y],[x,y+r],[x-r*.82,y]],WHITE,c,{"stroke-width":1.25});txt(svg,x,y+.15,sgn,{"font-size":Math.max(8,r*1.35),fill:c});return poly}
+function drawLattice(p){
+ let svg=$("main-svg"),{W,H,xx,yy}=normalized(svg,0,10,0,5.25,12),sites=schematicSites(),[n,h]=symbolCounts(p),s=Math.max(3,Math.min(6,W/110));
+ for(let[x,y]of sites){if(x<9)line(svg,xx(x),yy(y),xx(x+.790909),yy(y),GRID,1);if(y<3.79)line(svg,xx(x),yy(y),xx(x),yy(y+.85),GRID,1);circ(svg,xx(x),yy(y),2.6,"#e8eef3","#aab9c4",{"stroke-width":.8})}
+ if(p.mode!==MODES[0]){let sign=p.mode===MODES[1]?"+":"−";for(let j of [2,7,14,20,28,33,39,45,5,25,11,37].slice(0,Math.abs(n-h))){let[x,y]=sites[j];drawIon(svg,xx(x),yy(y),sign,true,s)}}
+ for(let[x,y]of particlePositions(n,[.55,9.45,1.1,4],state.phase,.12))drawCarrier(svg,xx(x),yy(y),"−",s);
+ for(let[x,y]of particlePositions(h,[.55,9.45,1.1,4],state.phase,.53))drawCarrier(svg,xx(x),yy(y),"+",s);
+ drawCarrier(svg,xx(.42),yy(.55),"−",s);txt(svg,xx(.62),yy(.55),"Elektron",{fill:BLUE,"text-anchor":"start","font-size":12});
+ drawCarrier(svg,xx(2.5),yy(.55),"+",s);txt(svg,xx(2.7),yy(.55),"Loch",{fill:RED,"text-anchor":"start","font-size":12});
+ if(p.mode!==MODES[0]){drawIon(svg,xx(4.2),yy(.55),p.mode===MODES[1]?"+":"−",true,s);txt(svg,xx(4.42),yy(.55),"ortsfestes Ion",{fill:MUTED,"text-anchor":"start","font-size":12})}
+ txt(svg,xx(9.7),yy(.15),"Anzahl und Bewegung schematisch",{fill:MUTED,"text-anchor":"end","font-size":11});
+}
+function drawBands(p){
+ let svg=$("left-svg"),c=chart(svg,{x:[0,1],y:[-.24,1.39],xticks:[],yticks:[0,EG],ylabel:m("E",""," / eV"),margin:{b:15}});
+ rect(c.g,c.xx(.12),c.yy(0),c.xx(.88)-c.xx(.12),c.yy(-.2)-c.yy(0),"#f4dce0",RED);
+ rect(c.g,c.xx(.12),c.yy(EG+.2),c.xx(.88)-c.xx(.12),c.yy(EG)-c.yy(EG+.2),"#dce9f8",BLUE);
+ txt(c.g,c.xx(.5),c.yy(EG+.1),"Leitungsband",{fill:BLUE,"font-size":11});txt(c.g,c.xx(.5),c.yy(-.1),"Valenzband",{fill:RED,"font-size":11});
+ arrow(c.g,c.xx(.35),c.yy(.025),c.xx(.35),c.yy(EG+.015),ORANGE,1.7);math(c.g,c.xx(.42),c.yy(.52),m("E","g"),{fill:ORANGE,"text-anchor":"start"});
+ if(p.mode===MODES[1]){line(c.g,c.xx(.10),c.yy(EG-.045),c.xx(.85),c.yy(EG-.045),GREEN,1.2,{"stroke-dasharray":"4 3"});txt(c.g,c.xx(.55),c.yy(.87),"Donatorniveau",{fill:GREEN,"font-size":10})}
+ if(p.mode===MODES[2]){line(c.g,c.xx(.10),c.yy(.045),c.xx(.85),c.yy(.045),GREEN,1.2,{"stroke-dasharray":"4 3"});txt(c.g,c.xx(.55),c.yy(.20),"Akzeptorniveau",{fill:GREEN,"font-size":10})}
+}
+function drawDensity(p){let svg=$("right-svg"),[n,h]=p.carriers,vals=[Math.log10(n),Math.log10(h)],bottom=Math.min(0,Math.floor(Math.min(...vals))-1),top=Math.max(17,Math.ceil(Math.max(...vals))+1),c=chart(svg,{x:[-.6,1.6],y:[bottom,top],xticks:[],ylabel:[["log"],["10","sub"],[" ("],["n","i"],[", "],["p","i"],[" / cm"],["−3","sup"],[")"]],margin:{b:35}});
+ vals.forEach((v,j)=>rect(c.g,c.xx(j-.24),c.yy(v),c.xx(j+.24)-c.xx(j-.24),c.yy(bottom)-c.yy(v),j?RED:BLUE));math(svg,c.xx(0),c.y1+15,[["Elektronen "],["n","i"]],{"font-size":11});math(svg,c.xx(1),c.y1+15,[["Löcher "],["p","i"]],{"font-size":11});
+}
+function renderMaterial(p){
+ title("main-title",[ "Eigenleitung: Elektron-Loch-Paare","n-Dotierung: Donatoren und Elektronen","p-Dotierung: Akzeptoren und Löcher"][MODES.indexOf(p.mode)]);
+ title("left-title","Bändermodell · Silizium");title("right-title","Ladungsträgerdichten");setLegend([]);drawLattice(p);drawBands(p);drawDensity(p);
+ let [n,h]=p.carriers;setRead(["<i>n</i><sub>i</sub> = "+sci(p.ni)+" cm<sup>−3</sup>","<i>n</i> = "+sci(n)+" cm<sup>−3</sup>","<i>p</i> = "+sci(h)+" cm<sup>−3</sup>","<i>E</i><sub>g</sub> = 1,12 eV"]);
+ $("hint").textContent=["Wärme erzeugt Elektronen und Löcher paarweise. Bei endlicher Temperatur sind beide vorhanden. Die Symbolbewegung ist qualitativ.","Donatoren (z. B. As) geben ein Elektron ab. Zurück bleibt ein ortsfestes positives Ion. Elektronen sind die Mehrheitsträger.","Akzeptoren (z. B. Ga) nehmen ein Elektron auf. Zurück bleibt ein ortsfestes negatives Ion. Löcher sind die Mehrheitsträger."][MODES.indexOf(p.mode)];
+ $("modelNote").textContent="Die Symbolzahl ist nicht maßstäblich.";
+ setStatus(p.mode+(state.running?" · Animation läuft.":"."))
+}
+function renderCharacteristic(p){
+ title("main-title","Diodenkennlinie mit Arbeitspunkt");setLegend([["","Diodenkennlinie"],["orange","Arbeitsgerade"],["dot","Arbeitspunkt"]]);
+ let imax=5/p.resistance,umax=IDEALITY*p.vt*Math.log1p(1.3*imax/p.Is),xmin=Math.min(-.85,p.ud-.10),xmax=Math.max(.5,umax+.045,p.ud+.045),xs=linspace(xmin,xmax,801);
+ let c=chart($("main-svg"),{x:[xmin,xmax],y:[-.12*imax*1000,1.08*imax*1000],xlabel:m("U","D"," / V"),ylabel:m("I",""," / mA")});
+ c.plot(xs,xs.map(x=>diodeCurrent(x,p.vt,p.Is)*1000),BLUE,2.2);c.plot(xs,xs.map(x=>(p.voltage-x)/p.resistance*1000),ORANGE,1.8,"6 4");c.point(p.ud,p.i*1000,GREEN,4.7);
+ let factor=p.Is<1e-12?1e15:p.Is<1e-9?1e12:p.Is<1e-6?1e9:1e6,unit=factor===1e15?"fA":factor===1e12?"pA":factor===1e9?"nA":"µA";
+ let r=chart($("reverse-svg"),{x:[-5.08,.08],y:[-1.18*p.Is*factor,.12*p.Is*factor],xlabel:m("U","D"," / V"),ylabel:m("I",""," / "+unit),small:true,margin:{l:50}});
+ let rx=linspace(-5,0,181);r.plot(rx,rx.map(x=>diodeCurrent(x,p.vt,p.Is)*factor),BLUE,1.9);if(p.ud<=0)r.point(p.ud,p.i*factor,GREEN,4);
+ $("reverse-svg").dataset.unit=unit;$("main-svg").dataset.ud=String(p.ud);$("main-svg").dataset.current=String(p.i)
+}
+function drawJunction(p){
+ let svg=$("left-svg"),{W,H,xx,yy,sx,sy}=normalized(svg,0,10,0,4.7,10),schematic=!p.valid,half=schematic?.35:clamp(2.2*p.width/p.reverseWidth,.35,2.2),left=5-half,right=5+half;
+ title("left-title","pn-Übergang"+(schematic?" · qualitativ":""));
+ rect(svg,xx(.2),yy(3.75),4.8*sx,2.65*sy,"#eaf3ff","#abc7e4");rect(svg,xx(5),yy(3.75),4.8*sx,2.65*sy,"#fcebed","#dfb6bb");
+ rect(svg,xx(left),yy(3.75),2*half*sx,2.65*sy,"#fff3d4",ORANGE,{"stroke-width":1.4,...(schematic?{"stroke-dasharray":"4 3"}:{})});
+ txt(svg,xx(2.35),yy(4.15),"n · Kathode",{fill:BLUE,"font-size":11});txt(svg,xx(7.7),yy(4.15),"p · Anode",{fill:RED,"font-size":11});
+ for(let y of [1.55,2.4,3.25])for(let offset of [.25,1.10,1.86])for(let[x,sgn]of[[5-offset,"+"],[5+offset,"−"]]){let ion=drawIon(svg,xx(x),yy(y),sgn,left<=x&&x<=right,Math.min(5,sx*.15));ion.dataset.site=x+","+y}
+ arrow(svg,xx(left),yy(3.82),xx(right),yy(3.82),GREEN,1.4);math(svg,xx(5),yy(4.15),m("E","RLZ"),{fill:GREEN,"font-size":11});
+ let [major,minor]=symbolCounts(p),mn=clamp(roundEven(major*.65),3,7),mi=clamp(minor,1,2),regions=[[.5,Math.max(.65,left-.22),1.35,3.5],[Math.min(9.35,right+.22),9.5,1.35,3.5]];
+ regions.forEach((region,side)=>{for(let[count,sgn,offset]of[[mn,side===0?"−":"+",.12+.31*side],[mi,side===0?"+":"−",.57+.22*side]])for(let[x,y]of particlePositions(count,region,state.phase,offset))drawCarrier(svg,xx(x),yy(y),sgn,Math.min(5.3,sx*.16))});
+ txt(svg,xx(5),yy(.9),"RLZ"+(schematic?" (schematisch)":""),{fill:ORANGE,"font-size":11});
+ if(p.ud!==0){txt(svg,xx(.35),yy(.55),p.ud>0?"−":"+",{fill:p.ud>0?BLUE:RED,"font-size":16,"text-anchor":"start"});txt(svg,xx(9.65),yy(.55),p.ud>0?"+":"−",{fill:p.ud>0?RED:BLUE,"font-size":16,"text-anchor":"end"})}
+ if(p.i!==0){let[x1,x2]=p.i>0?[7.8,2.2]:[2.2,7.8];arrow(svg,xx(x1),yy(.45),xx(x2),yy(.45),GREEN,p.i>0?2:1.3,p.i>0?"":"4 3");if(state.running){let f=state.phase*.31-Math.floor(state.phase*.31);circ(svg,xx(x1+(x2-x1)*f),yy(.45),3,GREEN)}txt(svg,xx(5),yy(.08),p.i>0?"Technischer Strom":"Kleiner Sperrstrom (vergrößert)",{fill:GREEN,"font-size":11})}
+ else txt(svg,xx(5),yy(.35),"Diffusion und Drift gleichen sich aus",{fill:GREEN,"font-size":11});
+ svg.dataset.qualitative=String(schematic)
+}
+function drawBarrier(p){
+ let svg=$("right-svg");
+ if(p.valid){
+ title("right-title","Elektronen-Potenzialbarriere");
+ let lim=p.reverseWidth*1e6*.60,x=linspace(-lim,lim,401),c=chart(svg,{x:[-lim,lim],y:[-.06*(p.vbi+5),1.08*Math.max(p.vbi,p.barrier)],xlabel:m("x",""," / µm"),ylabel:m("E","pot"," / eV")});
+ c.shade(-p.width*.5e6,p.width*.5e6);c.plot(x,x.map(z=>potential(p,z*1e-6)),ORANGE,2.2);math(svg,c.x0+5,c.y0+10,[["Δ"],["E","i"],[" = "+fmt(p.barrier,3)+" eV"]],{fill:ORANGE,"text-anchor":"start","font-size":11});
+ }else{
+ title("right-title","Potenzialbarriere · schematisch");
+ note("right-note","Keine quantitative RLZ-Berechnung.");
+ let c=chart(svg,{x:[-1,1],y:[0,1.05],xticks:[],yticks:[],xlabel:[["Ort (schematisch)"]],ylabel:[["Barriere (qualitativ)"]],margin:{l:36,b:30,t:26}});
+ let x=linspace(-1,1,201),y=x.map(v=>(1+Math.tanh(5*v))/2);
+ c.shade(-.15,.15);c.plot(x,y.map(v=>.88*v),MUTED,1.7,"5 4");c.plot(x,y.map(v=>.22*v),ORANGE,2.2);
+ line(svg,c.x0+4,10,c.x0+19,10,MUTED,1.7,{"stroke-dasharray":"5 4"});txt(svg,c.x0+23,10,"Gleichgewicht",{"font-size":10,"text-anchor":"start"});line(svg,c.x0+104,10,c.x0+119,10,ORANGE,2);txt(svg,c.x0+123,10,"Durchlass",{"font-size":10,"text-anchor":"start"});
+ }
+ svg.dataset.qualitative=String(!p.valid)
+}
+function drawProfiles(p){
+ title("left-title","Raumladungsdichte");title("right-title","Elektrisches Feld");
+ if(!p.valid){for(let id of ["left-svg","right-svg"]){let svg=$(id),[W,H]=svgSize(svg);txt(svg,W/2,H/2-9,"Bei hoher Vorwärtsspannung",{fill:MUTED});txt(svg,W/2,H/2+9,"nicht quantitativ berechnet.",{fill:MUTED});svg.dataset.qualitative="true"}return}
+ let lim=p.reverseWidth*1e6*.64,h=p.width*.5e6,rho0=Q*p.N*1e6,emax=Q*p.N*1e6*p.reverseWidth/(2*EPS)/1e6;
+ let x=linspace(-lim,lim,401).concat([-h,0,h]).sort((a,b)=>a-b);
+ let c=chart($("left-svg"),{x:[-lim,lim],y:[-1.25*rho0,1.25*rho0],xlabel:m("x",""," / µm"),ylabel:[["ρ","i"],[" / (C/m"],["3","sup"],[")"]]});
+ rect(c.g,c.xx(-h),c.yy(rho0),c.xx(0)-c.xx(-h),c.yy(0)-c.yy(rho0),"#dce9f8");rect(c.g,c.xx(0),c.yy(0),c.xx(h)-c.xx(0),c.yy(-rho0)-c.yy(0),"#f7dce0");
+ c.plot([-lim,-h,-h,0,0,h,h,lim],[0,0,rho0,rho0,-rho0,-rho0,0,0],BLUE,1.9);
+ c=chart($("right-svg"),{x:[-lim,lim],y:[0,emax*1.22],xlabel:m("x",""," / µm"),ylabel:m("E","x"," / (MV/m)")});
+ polygon(c.g,[[c.xx(-h),c.yy(0)],[c.xx(0),c.yy(p.peakField/1e6)],[c.xx(h),c.yy(0)]],"#d4eee5","none");c.plot(x,x.map(z=>profiles(p,z*1e-6)[1]/1e6),GREEN,2);
+ $("left-svg").dataset.qualitative=$("right-svg").dataset.qualitative="false"
+}
+function renderPN(p){
+ renderCharacteristic(p);if(state.profiles)drawProfiles(p);else{drawJunction(p);drawBarrier(p)}
+ setRead(["<i>U</i><sub>D</sub> = "+fmt(p.ud,3)+" V","<i>I</i> = "+currentText(p.i),"<i>U</i><sub>R</sub> = "+voltageText(p.ur),"<i>U</i><sub>bi</sub> = "+fmt(p.vbi,3)+" V",p.valid?"<i>w</i> = "+fmt(p.width*1e6,3)+" µm":"<span class='qualitative'>RLZ nur qualitativ</span>"]);
+ $("hint").textContent=!p.valid?"Durchlass: großer Strom, kleine Barriere. Raumladungszone hier nur qualitativ.":p.i>0?"Durchlass: Barriere sinkt. Mehrheitsträger werden injiziert.":p.i<0?"Sperren: Barriere größer, kleiner Minderheitsträgerstrom.":"Gleichgewicht: Drift und Diffusion gleichen sich aus. Nettostrom null.";
+ $("modelNote").innerHTML="Serienlast: <i>U</i><sub>q</sub> = <i>U</i><sub>D</sub> + <i>U</i><sub>R</sub>.<br>Shockley-Modell ohne Durchbruch. Raumladungsnäherung nur für <i>U</i><sub>D</sub> ≤ 0,25 V und positive Barriere.";
+ setStatus(p.bias+" · "+(p.valid?"Shockley-Modell mit Serienlast.":"Hohe Vorwärtspolarisation: RLZ nur schematisch."))
+}
+function drawCircuit(p,ic){
+ let svg=$("left-svg"),{W,H,xx,yy}=normalized(svg,0,10,0,7,12);function seg(x,y,X,Y,c=INK,w=1.8){line(svg,xx(x),yy(y),xx(X),yy(Y),c,w)}
+ let pts=[[1.5,3.9],[1.5,5.6],[4,5.6]];for(let j=1;j<pts.length;j++)seg(...pts[j-1],...pts[j]);
+ polygon(svg,[[xx(4),yy(5.02)],[xx(4),yy(6.18)],[xx(5.15),yy(5.6)]],WHITE,INK,{"stroke-width":1.7});seg(5.15,5.02,5.15,6.18,INK,2.1);seg(5.15,5.6,8.5,5.6);seg(8.5,5.6,8.5,4.2);
+ rect(svg,xx(8.08),yy(4.2),xx(8.92)-xx(8.08),yy(2.4)-yy(4.2),WHITE,INK,{"stroke-width":1.7});seg(8.5,2.4,8.5,1.0);seg(8.5,1.0,1.5,1.0);seg(1.5,1.0,1.5,2.2);
+ let sy=(yy(2.2)-yy(3.9))/2,sx=(xx(2.35)-xx(.65))/2;let source=element(svg,"ellipse",{cx:xx(1.5),cy:yy(3.05),rx:sx,ry:sy,fill:WHITE,stroke:INK,"stroke-width":1.7});
+ let t0=linspace(-Math.PI,Math.PI,60);element(svg,"polyline",{points:t0.map(t=>[xx(1.5+.55*t/Math.PI),yy(3.05+.28*Math.sin(t))].join(",")).join(" "),fill:"none",stroke:BLUE,"stroke-width":1.5});
+ math(svg,xx(3),yy(3.2),m("U","q"),{fill:BLUE});math(svg,xx(7.1),yy(3.3),m("U","R"),{fill:GREEN});math(svg,xx(4.5),yy(6.6),m("U","D"),{});math(svg,xx(9.6),yy(3.3),m("R"),{});
+ if(ic!==0){let[x1,x2]=ic>0?[6.1,8.1]:[8.1,6.1];arrow(svg,xx(x1),yy(6.2),xx(x2),yy(6.2),GREEN,ic>0?2:1.2,ic>0?"":"4 3");math(svg,xx(7.1),yy(6.6),m("I"),{fill:GREEN})}
+}
+function renderAC(p){
+ title("main-title","Einweggleichrichtung · Quell- und Lastspannung (1 Hz)");title("left-title","Reihenschaltung");title("right-title","Momentanwerte");setLegend([["","Quelle <i>U</i><sub>q</sub>"],["green","Last <i>U</i><sub>R</sub>"]]);
+ let c=state.progress/100,t=linspace(0,2,401).filter(v=>v<=c+1e-12);let values=t.map(v=>rectifier(p,v)),[uq,ud,ic,ur]=rectifier(p,c),amp=Math.max(1,p.amplitude*1.12);
+ let g=chart($("main-svg"),{x:[0,2],y:[-amp,amp],xlabel:m("t",""," / s"),ylabel:m("U",""," / V")});g.plot(t,values.map(v=>v[0]),BLUE,2.1);g.plot(t,values.map(v=>v[3]),GREEN,2.1);g.vline(c,ORANGE);g.point(c,uq,BLUE,4);g.point(c,ur,GREEN,4);$("main-svg").dataset.samples=String(t.length);$("main-svg").dataset.progress=String(state.progress);
+ drawCircuit(p,ic);$("right-svg").setAttribute("hidden","");$("moment-values").hidden=false;
+ let readings=["<i>U</i><sub>q</sub> = "+fmt(uq,3)+" V","<i>U</i><sub>D</sub> = "+fmt(ud,3)+" V","<i>U</i><sub>R</sub> = "+voltageText(ur),"<i>I</i> = "+currentText(ic)];
+ setRead(readings);$("moment-values").innerHTML=readings.map((x,j)=>'<p style="color:'+([BLUE,ORANGE,GREEN,GREEN][j])+'">'+x+'</p>').join("")+'<p class="hint">Positive Halbwelle: Leitung.<br>Negative: nur Sperrstrom.</p>';
+ $("hint").textContent="Einweggleichrichter ohne Glättung. Die Last erhält hauptsächlich positive Halbwellen; der kleine Sperrstrom wird nicht null gesetzt.";
+ $("modelNote").textContent="Tempo 1: Periode in 5 s Bildschirmzeit. Quasistatisches Modell, keine Sperrschichtkapazität/kein Durchbruch.";
+ setStatus("Einweggleichrichter · "+(state.running?"Animation läuft.":"Momentanwerte synchron."))
+}
+function render(){
+ let p=model(state),pn=state.mode===MODES[3],ac=state.mode===MODES[4];$("toprow").classList.toggle("pn",pn);$("reverse-panel").hidden=!pn;
+ $("right-svg").removeAttribute("hidden");$("moment-values").hidden=true;note("left-note","");note("right-note","");
+ if(pn)renderPN(p);else if(ac)renderAC(p);else renderMaterial(p)
+}
+let lastFrame=performance.now(),lastDraw=0;function frame(now){
+ if(state.running){let dt=Math.max(0,(now-lastFrame)/1000);state.phase+=2*dt*state.tempo;
+ if(state.mode===MODES[4]){state.progress=Math.min(200,state.progress+20*dt*state.tempo);if(state.progress>=200){state.running=false;$("play").textContent="Start"}syncField("progress")}
+ if(now-lastDraw>=55||!state.running){render();lastDraw=now}
+ }lastFrame=now;requestAnimationFrame(frame)
+}
+window.EW01={DEFAULT:{...DEFAULT},MODES:[...MODES],model,diodeCurrent,diodeOperating,profiles,potential,rectifier,symbolCounts,particlePositions,schematicSites,parse,fmt,sci,readState:()=>({...state}),setParameter};
+initControls();sync();render();requestAnimationFrame(frame);
+let resizeJob=0;window.addEventListener("resize",()=>{cancelAnimationFrame(resizeJob);resizeJob=requestAnimationFrame(render)});
+</script>
+</body></html>

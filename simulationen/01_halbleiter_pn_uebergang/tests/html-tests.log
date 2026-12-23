@@ -1,0 +1,79 @@
+OK Datei offline geöffnet, Startansicht PN 
+OK Startwerte, Ur 0 und I 0 
+OK PN 1366×768 vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 655.3125, 280.0625], ['reverse-svg', 337.328125, 278.59375], ['left-svg', 496.328125, 280.09375], ['right-svg', 496.328125, 280.09375]]}
+OK 750 Python-/unabhängige Decimal-Diodenlastfälle {'cases': 750, 'valid': 526, 'max': {'ud': 2.220446049250313e-16, 'i': 5.35445031445467e-15, 'KVL': 2.4868995751603507e-14, 'ni': 0.0, 'vbi': 0.0, 'W': 0.0, 'E': 0.0, 'DecimalUd': 2.220446049250313e-16, 'DecimalI': 6.089875043859163e-15}}
+OK 125 RLZ-Fälle mit je sieben E-/Potenzial- und mehreren ρ-Vergleichen 125
+OK 108 Gleichrichterparameterfälle × 13 Zeitpunkte, Python-Parität {'cases': 1404, 'max': 2.042810365310288e-14}
+OK Starke Vorwärtspolarisation verweigert Profile und Potential 
+OK 27 Materialmodi incl. Symbolzahl unverändert 
+OK 18 ortsfeste Ionen als Gitterpositionen 
+OK Sperrpreset −3 V und negativer Sperrstrom 
+OK Kleiner Lastspannungsabfall nicht null 
+OK Ionen bei Sperrspannung fix 
+OK Sperren 1366×768 vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 655.3125, 280.0625], ['reverse-svg', 337.328125, 278.59375], ['left-svg', 496.328125, 280.09375], ['right-svg', 496.328125, 280.09375]]}
+OK Leitpreset +3V, 2,342mA 
+OK Hohe Vorwärtsspannung RLZ/Barriere qualitativ 
+OK Ionen bei Durchlassspannung fix 
+OK Durchlass 1366×768 vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 655.3125, 280.0625], ['reverse-svg', 337.328125, 278.59375], ['left-svg', 496.328125, 280.09375], ['right-svg', 496.328125, 262.890625]]}
+OK Kleine Vorwärtsspannung gültige RLZ 
+OK Feldprofile optional erhalten 
+OK Quantitative Profile verweigert bei hoher Vorwärtsspannung 
+OK Zurück zur Barrierendarstellung 
+OK Dezimalkomma und Minus synchron 
+OK Ungültige Eingabe außerhalb Bereich verworfen 
+OK Ungültige Zahl verworfen 
+OK Quellspannungsregler synchron 
+OK Lastwert direkt und Log-Regler synchron 
+OK Log-Lastregler synchron 
+OK Last kleiner, Strom größer 
+OK Kalter Sperrstrom fA-Skala 
+OK Kalter Sperrstrom vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 655.3125, 280.0625], ['reverse-svg', 337.328125, 278.59375], ['left-svg', 496.328125, 280.09375], ['right-svg', 496.328125, 280.09375]]}
+OK Eigenleitung mit passenden Reglern 
+OK Eigenleitung 1366×768 vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 1014.53125, 295.796875], ['left-svg', 496.328125, 280.09375], ['right-svg', 496.328125, 280.09375]]}
+OK Temperaturzahl synchron 
+OK Temperatur außerhalb Bereich verworfen 
+OK Temperaturregler 300K 
+OK n-Modus aktiv, Donatorniveau 
+OK Dotierung direkt mit logarithmischem Slider 
+OK Dotierung Slider 1 
+OK Animation läuft und Pausenstatus 
+OK Dotierionen bei Animation unverändert 
+OK Pause hält Zeit fest 
+OK Tempo direkt synchron 
+OK Tempo Slider 1 
+OK n-Dotierung 1366×768 vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 1014.53125, 295.796875], ['left-svg', 496.328125, 280.09375], ['right-svg', 496.328125, 280.09375]]}
+OK p-Modus Akzeptorniveau 
+OK p-Dotierung 1366×768 vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 1014.53125, 295.796875], ['left-svg', 496.328125, 280.09375], ['right-svg', 496.328125, 280.09375]]}
+OK Kein altes Diagramm in Momentanwerten 
+OK Gleichrichter gesonderte Bedienung 
+OK Amplitude synchron 
+OK Positive Halbwelle progressiv 
+OK Gleichrichter positiv 1366×768 vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 1014.53125, 280.0625], ['left-svg', 496.328125, 280.09375]]}
+OK Negative Halbwelle progressiv 
+OK Gleichrichter läuft und pausiert 
+OK Anfang setzt Verlauf zurück 
+OK Stopp am Ende 
+OK Nullamplitude zeigt Nullstrom 
+OK AC 1024×768 vollständiges Fenster und SVG-Labels {'sw': 1024, 'sh': 768, 'vw': 1024, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 722.53125, 282.875], ['left-svg', 350.328125, 282.78125]]}
+OK Eigenleitung 1024×768 vollständiges Fenster und SVG-Labels {'sw': 1024, 'sh': 768, 'vw': 1024, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 722.53125, 298.609375], ['left-svg', 350.328125, 282.78125], ['right-svg', 350.328125, 282.78125]]}
+OK n 1024×768 vollständiges Fenster und SVG-Labels {'sw': 1024, 'sh': 768, 'vw': 1024, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 722.53125, 298.609375], ['left-svg', 350.328125, 282.78125], ['right-svg', 350.328125, 282.78125]]}
+OK p 1024×768 vollständiges Fenster und SVG-Labels {'sw': 1024, 'sh': 768, 'vw': 1024, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 722.53125, 298.609375], ['left-svg', 350.328125, 282.78125], ['right-svg', 350.328125, 282.78125]]}
+OK PN 1024×768 vollständiges Fenster und SVG-Labels {'sw': 1024, 'sh': 768, 'vw': 1024, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 440.171875, 282.875], ['reverse-svg', 260.484375, 281.40625], ['left-svg', 350.328125, 282.78125], ['right-svg', 350.328125, 282.78125]]}
+OK Durchlass 1024×768 vollständiges Fenster und SVG-Labels {'sw': 1024, 'sh': 768, 'vw': 1024, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 440.171875, 282.875], ['reverse-svg', 260.484375, 281.40625], ['left-svg', 350.328125, 282.78125], ['right-svg', 350.328125, 265.578125]]}
+OK Sperren 1024×768 vollständiges Fenster und SVG-Labels {'sw': 1024, 'sh': 768, 'vw': 1024, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 440.171875, 282.875], ['reverse-svg', 260.484375, 281.40625], ['left-svg', 350.328125, 282.78125], ['right-svg', 350.328125, 282.78125]]}
+OK AC 1920×1080 vollständiges Fenster und SVG-Labels {'sw': 1920, 'sh': 1080, 'vw': 1920, 'vh': 1080, 'bad': [], 'svgs': [['main-svg', 1440, 446.015625], ['left-svg', 706.25, 398.328125]]}
+OK Eigenleitung 1920×1080 vollständiges Fenster und SVG-Labels {'sw': 1920, 'sh': 1080, 'vw': 1920, 'vh': 1080, 'bad': [], 'svgs': [['main-svg', 1440, 463.9375], ['left-svg', 706.25, 398.328125], ['right-svg', 706.25, 398.328125]]}
+OK n 1920×1080 vollständiges Fenster und SVG-Labels {'sw': 1920, 'sh': 1080, 'vw': 1920, 'vh': 1080, 'bad': [], 'svgs': [['main-svg', 1440, 463.9375], ['left-svg', 706.25, 398.328125], ['right-svg', 706.25, 398.328125]]}
+OK p 1920×1080 vollständiges Fenster und SVG-Labels {'sw': 1920, 'sh': 1080, 'vw': 1920, 'vh': 1080, 'bad': [], 'svgs': [['main-svg', 1440, 463.9375], ['left-svg', 706.25, 398.328125], ['right-svg', 706.25, 398.328125]]}
+OK PN 1920×1080 vollständiges Fenster und SVG-Labels {'sw': 1920, 'sh': 1080, 'vw': 1920, 'vh': 1080, 'bad': [], 'svgs': [['main-svg', 931.625, 446.015625], ['reverse-svg', 480.859375, 444.453125], ['left-svg', 706.25, 398.328125], ['right-svg', 706.25, 398.328125]]}
+OK Durchlass 1920×1080 vollständiges Fenster und SVG-Labels {'sw': 1920, 'sh': 1080, 'vw': 1920, 'vh': 1080, 'bad': [], 'svgs': [['main-svg', 931.625, 446.015625], ['reverse-svg', 480.859375, 444.453125], ['left-svg', 706.25, 398.328125], ['right-svg', 706.25, 378.84375]]}
+OK Sperren 1920×1080 vollständiges Fenster und SVG-Labels {'sw': 1920, 'sh': 1080, 'vw': 1920, 'vh': 1080, 'bad': [], 'svgs': [['main-svg', 931.625, 446.015625], ['reverse-svg', 480.859375, 444.453125], ['left-svg', 706.25, 398.328125], ['right-svg', 706.25, 398.328125]]}
+OK Vollständiger Startwerte-Reset 
+OK Keine externen Ressourcen im Offline-Browser []
+OK Keine Browserfehler []
+OK DPR=2 
+OK DPR 2 PN vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 655.3125, 279.84375], ['reverse-svg', 337.328125, 278.375], ['left-svg', 496.328125, 279.90625], ['right-svg', 496.328125, 279.90625]]}
+OK DPR 2 Durchlass vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 655.3125, 279.84375], ['reverse-svg', 337.328125, 278.375], ['left-svg', 496.328125, 279.90625], ['right-svg', 496.328125, 262.703125]]}
+OK DPR 2 AC vollständiges Fenster und SVG-Labels {'sw': 1366, 'sh': 768, 'vw': 1366, 'vh': 768, 'bad': [], 'svgs': [['main-svg', 1014.53125, 279.84375], ['left-svg', 496.328125, 279.90625]]}
+OK Auch DPR2 ohne Browserfehler und Netzwerkanfragen {'errors': [], 'external': []}
+RESULT 78 / 78 screenshots 28

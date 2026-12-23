@@ -1,0 +1,1063 @@
+{
+  "total": 78,
+  "passed": 78,
+  "checks": [
+    {
+      "name": "Datei offline geöffnet, Startansicht PN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Startwerte, Ur 0 und I 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PN 1366×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            655.3125,
+            280.0625
+          ],
+          [
+            "reverse-svg",
+            337.328125,
+            278.59375
+          ],
+          [
+            "left-svg",
+            496.328125,
+            280.09375
+          ],
+          [
+            "right-svg",
+            496.328125,
+            280.09375
+          ]
+        ]
+      }
+    },
+    {
+      "name": "750 Python-/unabhängige Decimal-Diodenlastfälle",
+      "passed": true,
+      "detail": {
+        "cases": 750,
+        "valid": 526,
+        "max": {
+          "ud": 2.220446049250313e-16,
+          "i": 5.35445031445467e-15,
+          "KVL": 2.4868995751603507e-14,
+          "ni": 0.0,
+          "vbi": 0.0,
+          "W": 0.0,
+          "E": 0.0,
+          "DecimalUd": 2.220446049250313e-16,
+          "DecimalI": 6.089875043859163e-15
+        }
+      }
+    },
+    {
+      "name": "125 RLZ-Fälle mit je sieben E-/Potenzial- und mehreren ρ-Vergleichen",
+      "passed": true,
+      "detail": 125
+    },
+    {
+      "name": "108 Gleichrichterparameterfälle × 13 Zeitpunkte, Python-Parität",
+      "passed": true,
+      "detail": {
+        "cases": 1404,
+        "max": 2.042810365310288e-14
+      }
+    },
+    {
+      "name": "Starke Vorwärtspolarisation verweigert Profile und Potential",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "27 Materialmodi incl. Symbolzahl unverändert",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "18 ortsfeste Ionen als Gitterpositionen",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Sperrpreset −3 V und negativer Sperrstrom",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Kleiner Lastspannungsabfall nicht null",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Ionen bei Sperrspannung fix",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Sperren 1366×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            655.3125,
+            280.0625
+          ],
+          [
+            "reverse-svg",
+            337.328125,
+            278.59375
+          ],
+          [
+            "left-svg",
+            496.328125,
+            280.09375
+          ],
+          [
+            "right-svg",
+            496.328125,
+            280.09375
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Leitpreset +3V, 2,342mA",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Hohe Vorwärtsspannung RLZ/Barriere qualitativ",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Ionen bei Durchlassspannung fix",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Durchlass 1366×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            655.3125,
+            280.0625
+          ],
+          [
+            "reverse-svg",
+            337.328125,
+            278.59375
+          ],
+          [
+            "left-svg",
+            496.328125,
+            280.09375
+          ],
+          [
+            "right-svg",
+            496.328125,
+            262.890625
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Kleine Vorwärtsspannung gültige RLZ",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Feldprofile optional erhalten",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Quantitative Profile verweigert bei hoher Vorwärtsspannung",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Zurück zur Barrierendarstellung",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Dezimalkomma und Minus synchron",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Ungültige Eingabe außerhalb Bereich verworfen",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Ungültige Zahl verworfen",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Quellspannungsregler synchron",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Lastwert direkt und Log-Regler synchron",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Log-Lastregler synchron",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Last kleiner, Strom größer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Kalter Sperrstrom fA-Skala",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Kalter Sperrstrom vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            655.3125,
+            280.0625
+          ],
+          [
+            "reverse-svg",
+            337.328125,
+            278.59375
+          ],
+          [
+            "left-svg",
+            496.328125,
+            280.09375
+          ],
+          [
+            "right-svg",
+            496.328125,
+            280.09375
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Eigenleitung mit passenden Reglern",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Eigenleitung 1366×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            1014.53125,
+            295.796875
+          ],
+          [
+            "left-svg",
+            496.328125,
+            280.09375
+          ],
+          [
+            "right-svg",
+            496.328125,
+            280.09375
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Temperaturzahl synchron",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Temperatur außerhalb Bereich verworfen",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Temperaturregler 300K",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "n-Modus aktiv, Donatorniveau",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Dotierung direkt mit logarithmischem Slider",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Dotierung Slider 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Animation läuft und Pausenstatus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Dotierionen bei Animation unverändert",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Pause hält Zeit fest",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Tempo direkt synchron",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Tempo Slider 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "n-Dotierung 1366×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            1014.53125,
+            295.796875
+          ],
+          [
+            "left-svg",
+            496.328125,
+            280.09375
+          ],
+          [
+            "right-svg",
+            496.328125,
+            280.09375
+          ]
+        ]
+      }
+    },
+    {
+      "name": "p-Modus Akzeptorniveau",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "p-Dotierung 1366×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            1014.53125,
+            295.796875
+          ],
+          [
+            "left-svg",
+            496.328125,
+            280.09375
+          ],
+          [
+            "right-svg",
+            496.328125,
+            280.09375
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Kein altes Diagramm in Momentanwerten",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Gleichrichter gesonderte Bedienung",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Amplitude synchron",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Positive Halbwelle progressiv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Gleichrichter positiv 1366×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            1014.53125,
+            280.0625
+          ],
+          [
+            "left-svg",
+            496.328125,
+            280.09375
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Negative Halbwelle progressiv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Gleichrichter läuft und pausiert",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Anfang setzt Verlauf zurück",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Stopp am Ende",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Nullamplitude zeigt Nullstrom",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "AC 1024×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1024,
+        "sh": 768,
+        "vw": 1024,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            722.53125,
+            282.875
+          ],
+          [
+            "left-svg",
+            350.328125,
+            282.78125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Eigenleitung 1024×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1024,
+        "sh": 768,
+        "vw": 1024,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            722.53125,
+            298.609375
+          ],
+          [
+            "left-svg",
+            350.328125,
+            282.78125
+          ],
+          [
+            "right-svg",
+            350.328125,
+            282.78125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "n 1024×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1024,
+        "sh": 768,
+        "vw": 1024,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            722.53125,
+            298.609375
+          ],
+          [
+            "left-svg",
+            350.328125,
+            282.78125
+          ],
+          [
+            "right-svg",
+            350.328125,
+            282.78125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "p 1024×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1024,
+        "sh": 768,
+        "vw": 1024,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            722.53125,
+            298.609375
+          ],
+          [
+            "left-svg",
+            350.328125,
+            282.78125
+          ],
+          [
+            "right-svg",
+            350.328125,
+            282.78125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "PN 1024×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1024,
+        "sh": 768,
+        "vw": 1024,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            440.171875,
+            282.875
+          ],
+          [
+            "reverse-svg",
+            260.484375,
+            281.40625
+          ],
+          [
+            "left-svg",
+            350.328125,
+            282.78125
+          ],
+          [
+            "right-svg",
+            350.328125,
+            282.78125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Durchlass 1024×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1024,
+        "sh": 768,
+        "vw": 1024,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            440.171875,
+            282.875
+          ],
+          [
+            "reverse-svg",
+            260.484375,
+            281.40625
+          ],
+          [
+            "left-svg",
+            350.328125,
+            282.78125
+          ],
+          [
+            "right-svg",
+            350.328125,
+            265.578125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Sperren 1024×768 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1024,
+        "sh": 768,
+        "vw": 1024,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            440.171875,
+            282.875
+          ],
+          [
+            "reverse-svg",
+            260.484375,
+            281.40625
+          ],
+          [
+            "left-svg",
+            350.328125,
+            282.78125
+          ],
+          [
+            "right-svg",
+            350.328125,
+            282.78125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "AC 1920×1080 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1920,
+        "sh": 1080,
+        "vw": 1920,
+        "vh": 1080,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            1440,
+            446.015625
+          ],
+          [
+            "left-svg",
+            706.25,
+            398.328125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Eigenleitung 1920×1080 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1920,
+        "sh": 1080,
+        "vw": 1920,
+        "vh": 1080,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            1440,
+            463.9375
+          ],
+          [
+            "left-svg",
+            706.25,
+            398.328125
+          ],
+          [
+            "right-svg",
+            706.25,
+            398.328125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "n 1920×1080 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1920,
+        "sh": 1080,
+        "vw": 1920,
+        "vh": 1080,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            1440,
+            463.9375
+          ],
+          [
+            "left-svg",
+            706.25,
+            398.328125
+          ],
+          [
+            "right-svg",
+            706.25,
+            398.328125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "p 1920×1080 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1920,
+        "sh": 1080,
+        "vw": 1920,
+        "vh": 1080,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            1440,
+            463.9375
+          ],
+          [
+            "left-svg",
+            706.25,
+            398.328125
+          ],
+          [
+            "right-svg",
+            706.25,
+            398.328125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "PN 1920×1080 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1920,
+        "sh": 1080,
+        "vw": 1920,
+        "vh": 1080,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            931.625,
+            446.015625
+          ],
+          [
+            "reverse-svg",
+            480.859375,
+            444.453125
+          ],
+          [
+            "left-svg",
+            706.25,
+            398.328125
+          ],
+          [
+            "right-svg",
+            706.25,
+            398.328125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Durchlass 1920×1080 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1920,
+        "sh": 1080,
+        "vw": 1920,
+        "vh": 1080,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            931.625,
+            446.015625
+          ],
+          [
+            "reverse-svg",
+            480.859375,
+            444.453125
+          ],
+          [
+            "left-svg",
+            706.25,
+            398.328125
+          ],
+          [
+            "right-svg",
+            706.25,
+            378.84375
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Sperren 1920×1080 vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1920,
+        "sh": 1080,
+        "vw": 1920,
+        "vh": 1080,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            931.625,
+            446.015625
+          ],
+          [
+            "reverse-svg",
+            480.859375,
+            444.453125
+          ],
+          [
+            "left-svg",
+            706.25,
+            398.328125
+          ],
+          [
+            "right-svg",
+            706.25,
+            398.328125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Vollständiger Startwerte-Reset",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Keine externen Ressourcen im Offline-Browser",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Keine Browserfehler",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "DPR=2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DPR 2 PN vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            655.3125,
+            279.84375
+          ],
+          [
+            "reverse-svg",
+            337.328125,
+            278.375
+          ],
+          [
+            "left-svg",
+            496.328125,
+            279.90625
+          ],
+          [
+            "right-svg",
+            496.328125,
+            279.90625
+          ]
+        ]
+      }
+    },
+    {
+      "name": "DPR 2 Durchlass vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            655.3125,
+            279.84375
+          ],
+          [
+            "reverse-svg",
+            337.328125,
+            278.375
+          ],
+          [
+            "left-svg",
+            496.328125,
+            279.90625
+          ],
+          [
+            "right-svg",
+            496.328125,
+            262.703125
+          ]
+        ]
+      }
+    },
+    {
+      "name": "DPR 2 AC vollständiges Fenster und SVG-Labels",
+      "passed": true,
+      "detail": {
+        "sw": 1366,
+        "sh": 768,
+        "vw": 1366,
+        "vh": 768,
+        "bad": [],
+        "svgs": [
+          [
+            "main-svg",
+            1014.53125,
+            279.84375
+          ],
+          [
+            "left-svg",
+            496.328125,
+            279.90625
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Auch DPR2 ohne Browserfehler und Netzwerkanfragen",
+      "passed": true,
+      "detail": {
+        "errors": [],
+        "external": []
+      }
+    }
+  ],
+  "screenshots": [
+    "EW01_HTML_PN_1366x768.png",
+    "EW01_HTML_Sperren_1366x768.png",
+    "EW01_HTML_Durchlass_1366x768.png",
+    "EW01_HTML_Profile_1366x768.png",
+    "EW01_HTML_Sperr_fA.png",
+    "EW01_HTML_Eigenleitung_1366x768.png",
+    "EW01_HTML_n_1366x768.png",
+    "EW01_HTML_p_1366x768.png",
+    "EW01_HTML_AC_Positiv_1366x768.png",
+    "EW01_HTML_AC_Negativ_1366x768.png",
+    "EW01_HTML_AC_1366x768.png",
+    "EW01_HTML_AC_1024x768.png",
+    "EW01_HTML_Eigenleitung_1024x768.png",
+    "EW01_HTML_n_1024x768.png",
+    "EW01_HTML_p_1024x768.png",
+    "EW01_HTML_PN_1024x768.png",
+    "EW01_HTML_Durchlass_1024x768.png",
+    "EW01_HTML_Sperren_1024x768.png",
+    "EW01_HTML_AC_1920x1080.png",
+    "EW01_HTML_Eigenleitung_1920x1080.png",
+    "EW01_HTML_n_1920x1080.png",
+    "EW01_HTML_p_1920x1080.png",
+    "EW01_HTML_PN_1920x1080.png",
+    "EW01_HTML_Durchlass_1920x1080.png",
+    "EW01_HTML_Sperren_1920x1080.png",
+    "EW01_HTML_PN_DPR2.png",
+    "EW01_HTML_Durchlass_DPR2.png",
+    "EW01_HTML_AC_DPR2.png"
+  ],
+  "errors": [],
+  "external": []
+}
