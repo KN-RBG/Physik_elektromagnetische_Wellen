@@ -1,0 +1,292 @@
+[
+  {
+    "name": "Freigegebene Python-Quelle SHA-256",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Offline-Start, vier Diagramme und Schema",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Startwerte und Anfangszustand",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Anfang: Zeitverlauf nur ein Messwert, Strom sichtbar, keine Ladungszeichen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe L",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe LR",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe Ihat",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe alpha",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe xi",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe speed",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültige Eingabe verworfen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Grenzwert verworfen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range L",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range LR",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range Ihat",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range alpha",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range xi",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range speed",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Dritte Mode",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Phase T/4: Ladungszeichen statt Strompfeile",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Empfänger auf L/n abgestimmt ohne Phasenverlust",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Senkrecht-Vorwahl",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Senkrecht/parallel-Vorwahl zurück, maximale Helligkeit",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Messpunkt per Klick auf Stromdiagramm",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Messpunkt per Klick auf Ladungsdiagramm",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Amplitudenhüllen aus",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Amplitudenhüllen ein",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Phase T/2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Phase 3T/4",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zeitfenster geändert",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Empfängerparameter erhalten Phase",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Senderparameter setzen Zeit zurück",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Echter Start/Pause, progressiver Zeitverlauf",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Pause hält Zeit",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Anfang ohne Parameterverlust",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität 790/790",
+    "passed": true,
+    "detail": "max I=0 A, max λ=8.27181e-25 C/m"
+  },
+  {
+    "name": "Unabhängige Rand-/Resonanz-/Ladungsfälle 790/790",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 1024x768 DPR 1: kein horizontales Überlaufen, SVG stabil",
+    "passed": true,
+    "detail": "{'w': 1024, 'h': 768, 'sw': 1024, 'sh': 768, 'ss': [[314, 216.734375, 314, 216.734375], [313.90625, 225.09375, 313.90625, 225.09375], [313.921875, 225.09375, 313.921875, 225.09375], [313.90625, 225.109375, 313.90625, 225.109375], [313.921875, 225.109375, 313.921875, 225.109375]]}"
+  },
+  {
+    "name": "PC 1024x768 DPR 1: alles in sichtbarer Höhe",
+    "passed": true,
+    "detail": "768"
+  },
+  {
+    "name": "Probe-Klick 1024x768 DPR 1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 1366x768 DPR 1.25: kein horizontales Überlaufen, SVG stabil",
+    "passed": true,
+    "detail": "{'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[358.828125, 216.734375, 358.828125, 216.734375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.109375, 462.5, 225.109375], [462.5, 225.109375, 462.5, 225.109375]]}"
+  },
+  {
+    "name": "PC 1366x768 DPR 1.25: alles in sichtbarer Höhe",
+    "passed": true,
+    "detail": "768"
+  },
+  {
+    "name": "Probe-Klick 1366x768 DPR 1.25",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 1366x768 DPR 1.5: kein horizontales Überlaufen, SVG stabil",
+    "passed": true,
+    "detail": "{'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[358.828125, 216.734375, 358.828125, 216.734375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.109375, 462.5, 225.109375], [462.5, 225.109375, 462.5, 225.109375]]}"
+  },
+  {
+    "name": "PC 1366x768 DPR 1.5: alles in sichtbarer Höhe",
+    "passed": true,
+    "detail": "768"
+  },
+  {
+    "name": "Probe-Klick 1366x768 DPR 1.5",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 1366x768 DPR 2: kein horizontales Überlaufen, SVG stabil",
+    "passed": true,
+    "detail": "{'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[358.828125, 216.734375, 358.828125, 216.734375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.109375, 462.5, 225.109375], [462.5, 225.109375, 462.5, 225.109375]]}"
+  },
+  {
+    "name": "PC 1366x768 DPR 2: alles in sichtbarer Höhe",
+    "passed": true,
+    "detail": "768"
+  },
+  {
+    "name": "Probe-Klick 1366x768 DPR 2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 1920x1080 DPR 1: kein horizontales Überlaufen, SVG stabil",
+    "passed": true,
+    "detail": "{'w': 1920, 'h': 1080, 'sw': 1920, 'sh': 1080, 'ss': [[475.796875, 454.65625, 475.796875, 454.65625], [615.34375, 363.453125, 615.34375, 363.453125], [615.359375, 363.453125, 615.359375, 363.453125], [615.34375, 363.46875, 615.34375, 363.46875], [615.359375, 363.46875, 615.359375, 363.46875]]}"
+  },
+  {
+    "name": "PC 1920x1080 DPR 1: alles in sichtbarer Höhe",
+    "passed": true,
+    "detail": "1080"
+  },
+  {
+    "name": "Probe-Klick 1920x1080 DPR 1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 390x844 DPR 2: kein horizontales Überlaufen, SVG stabil",
+    "passed": true,
+    "detail": "{'w': 390, 'h': 844, 'sw': 390, 'sh': 1923, 'ss': [[356.5, 150, 356.5, 150], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875]]}"
+  },
+  {
+    "name": "Probe-Klick 390x844 DPR 2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Live-Resize: Diagramme skalieren ohne Zustandsverlust",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Keine JavaScript-Laufzeitfehler",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "Keine externen Ressourcen im Offlinebetrieb",
+    "passed": true,
+    "detail": "['file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html']"
+  }
+]

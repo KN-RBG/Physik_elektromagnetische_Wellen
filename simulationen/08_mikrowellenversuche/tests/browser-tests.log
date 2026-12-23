@@ -1,0 +1,33 @@
+OK Startwerte und Offline-Dateiaufruf
+OK Fresnel: zehn unabhängige Sollbedingungen, Python-Parität, Energieerhaltung und tangentiale E-Kontinuität
+OK Grenzfläche: 450 Python-HTML-Vergleiche aller vier Felder
+OK Stehwelle: 105 Python-HTML-Paare und analytische Knoten/Maxima
+OK Prisma: 900 Vergleiche, davon 346 Totalreflexionen, Geometrie und Snellius an beiden Flächen
+OK Direkte Brechzahl, synchronisierter Regler und Energieanzeige
+OK Frequenz-Regler synchron
+OK Ungültige Eingabe
+OK Start und zeitlicher Verlauf
+OK Pause
+OK Phase direkt
+OK Tempo ohne Phasenverlust
+OK Anfang
+OK Metall: ideales Modell, kein n-Regler
+OK Moduswechsel Stehwelle
+OK Virtuelle Messung benachbarter Maxima
+OK Detektor durch Diagrammklick
+OK Messung löschen
+OK Frequenzänderung begrenzt Detektor und löscht Messung
+OK Statisches Strahlenmodell: Animation deaktiviert
+OK Brechung bei beiden Grenzflächen
+OK Totalreflexion durch unabhängige Regler
+OK Vollständiges Zurücksetzen
+OK wave: keine Scrollgrenzen 1024×768
+OK standing: keine Scrollgrenzen 1024×768
+OK prism: keine Scrollgrenzen 1024×768
+OK wave: keine Scrollgrenzen 1920×1080
+OK standing: keine Scrollgrenzen 1920×1080
+OK prism: keine Scrollgrenzen 1920×1080
+OK DPR 2, SVG-Darstellung
+OK Keine JavaScript-Laufzeitfehler: []
+OK Offline: keine externen Ressourcenabrufe
+FINAL 32/32 bestanden

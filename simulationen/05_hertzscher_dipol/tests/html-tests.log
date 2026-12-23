@@ -1,0 +1,59 @@
+OK Freigegebene Python-Quelle SHA-256 
+OK Offline-Start, vier Diagramme und Schema 
+OK Startwerte und Anfangszustand 
+OK Anfang: Zeitverlauf nur ein Messwert, Strom sichtbar, keine Ladungszeichen 
+OK Zahleingabe L 
+OK Zahleingabe LR 
+OK Zahleingabe Ihat 
+OK Zahleingabe alpha 
+OK Zahleingabe xi 
+OK Zahleingabe speed 
+OK Ungültige Eingabe verworfen 
+OK Grenzwert verworfen 
+OK Range L 
+OK Range LR 
+OK Range Ihat 
+OK Range alpha 
+OK Range xi 
+OK Range speed 
+OK Dritte Mode 
+OK Phase T/4: Ladungszeichen statt Strompfeile 
+OK Empfänger auf L/n abgestimmt ohne Phasenverlust 
+OK Senkrecht-Vorwahl 
+OK Senkrecht/parallel-Vorwahl zurück, maximale Helligkeit 
+OK Messpunkt per Klick auf Stromdiagramm 
+OK Messpunkt per Klick auf Ladungsdiagramm 
+OK Amplitudenhüllen aus 
+OK Amplitudenhüllen ein 
+OK Phase T/2 
+OK Phase 3T/4 
+OK Zeitfenster geändert 
+OK Empfängerparameter erhalten Phase 
+OK Senderparameter setzen Zeit zurück 
+OK Echter Start/Pause, progressiver Zeitverlauf 
+OK Pause hält Zeit 
+OK Anfang ohne Parameterverlust 
+OK Vollständiger Reset 
+OK Python-Parität 790/790 max I=0 A, max λ=8.27181e-25 C/m
+OK Unabhängige Rand-/Resonanz-/Ladungsfälle 790/790 
+OK Layout 1024x768 DPR 1: kein horizontales Überlaufen, SVG stabil {'w': 1024, 'h': 768, 'sw': 1024, 'sh': 768, 'ss': [[314, 216.734375, 314, 216.734375], [313.90625, 225.09375, 313.90625, 225.09375], [313.921875, 225.09375, 313.921875, 225.09375], [313.90625, 225.109375, 313.90625, 225.109375], [313.921875, 225.109375, 313.921875, 225.109375]]}
+OK PC 1024x768 DPR 1: alles in sichtbarer Höhe 768
+OK Probe-Klick 1024x768 DPR 1 
+OK Layout 1366x768 DPR 1.25: kein horizontales Überlaufen, SVG stabil {'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[358.828125, 216.734375, 358.828125, 216.734375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.109375, 462.5, 225.109375], [462.5, 225.109375, 462.5, 225.109375]]}
+OK PC 1366x768 DPR 1.25: alles in sichtbarer Höhe 768
+OK Probe-Klick 1366x768 DPR 1.25 
+OK Layout 1366x768 DPR 1.5: kein horizontales Überlaufen, SVG stabil {'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[358.828125, 216.734375, 358.828125, 216.734375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.109375, 462.5, 225.109375], [462.5, 225.109375, 462.5, 225.109375]]}
+OK PC 1366x768 DPR 1.5: alles in sichtbarer Höhe 768
+OK Probe-Klick 1366x768 DPR 1.5 
+OK Layout 1366x768 DPR 2: kein horizontales Überlaufen, SVG stabil {'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[358.828125, 216.734375, 358.828125, 216.734375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.09375, 462.5, 225.09375], [462.5, 225.109375, 462.5, 225.109375], [462.5, 225.109375, 462.5, 225.109375]]}
+OK PC 1366x768 DPR 2: alles in sichtbarer Höhe 768
+OK Probe-Klick 1366x768 DPR 2 
+OK Layout 1920x1080 DPR 1: kein horizontales Überlaufen, SVG stabil {'w': 1920, 'h': 1080, 'sw': 1920, 'sh': 1080, 'ss': [[475.796875, 454.65625, 475.796875, 454.65625], [615.34375, 363.453125, 615.34375, 363.453125], [615.359375, 363.453125, 615.359375, 363.453125], [615.34375, 363.46875, 615.34375, 363.46875], [615.359375, 363.46875, 615.359375, 363.46875]]}
+OK PC 1920x1080 DPR 1: alles in sichtbarer Höhe 1080
+OK Probe-Klick 1920x1080 DPR 1 
+OK Layout 390x844 DPR 2: kein horizontales Überlaufen, SVG stabil {'w': 390, 'h': 844, 'sw': 390, 'sh': 1923, 'ss': [[356.5, 150, 356.5, 150], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875]]}
+OK Probe-Klick 390x844 DPR 2 
+OK Live-Resize: Diagramme skalieren ohne Zustandsverlust 
+OK Keine JavaScript-Laufzeitfehler []
+OK Keine externen Ressourcen im Offlinebetrieb ['file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html05/simulation.html']
+FINAL 58 / 58
