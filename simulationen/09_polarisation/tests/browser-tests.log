@@ -1,0 +1,38 @@
+OK Offline-Startwerte
+OK 7098 Malus-/Vektor-/Python-Fälle: max Fehler 8.882e-16, Vektor 3.972e-15 V/m, Bilanz 9.992e-16
+OK 125 Phasenfälle ×121 Zeitpunkte; Reflexionsumkehr
+OK 192 räumliche Fälle × 5 Zweige × 13 Zeitpunkte, E- und cB-Parität, Laufrichtung
+OK Tangentiale Feldkontinuität an beiden Gitterebenen
+OK 360 Winkel: inverse Projektion und korrekte Gitterstäbe
+OK Zweites Gitter anfangs ausgeblendet
+OK Parallel: vollständige Reflexion
+OK Senkrecht: vollständige Transmission
+OK Beliebiger Direktwinkel ohne Rundung
+OK Reale Mausdrehung beta1 68° räumlich
+OK Winkeldrehung erhält Phase
+OK Analysator zuschalten
+OK Reale Mausdrehung beta2 28° räumlich
+OK Fortschreitender zeitlicher Kurvenaufbau mit mehr als zwei Perioden
+OK Reflexion aus der räumlichen Darstellung; Zeitkurven erhalten (Python)
+OK Magnetfeld ausblenden
+OK Reale Mausdrehung beta1 43° frontal
+OK Reale Mausdrehung beta2 112° frontal
+OK Direkte E-, Winkel- und Tempoeingaben
+OK Ungültige Eingabe
+OK Regler alpha
+OK Regler beta1
+OK Regler beta2
+OK Regler E
+OK Regler speed
+OK Start und progressiver Kurvenaufbau
+OK Pause
+OK Endstopp
+OK Neustart am Ende
+OK Anfang
+OK Vollständige Rücksetzung
+OK Layout 1024×768 ohne Seiten-Scrollen
+OK Layout 1920×1080 ohne Seiten-Scrollen
+OK DPR 2
+OK Keine JS-Fehler []
+OK Offline: keine externen Ressourcenabrufe
+FINAL 37/37 bestanden

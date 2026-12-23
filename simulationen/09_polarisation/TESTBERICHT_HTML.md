@@ -1,0 +1,15 @@
+# EW09 – HTML-Testbericht
+
+**Verbindliche Python-Grundlage:** SHA-256 `16a5b8d1f84a321f84e29df8c0ade8ddeb86d60fd7ea4f103ac98fc17c3acfcd`, unverändert. **Geprüfte HTML-Datei:** SHA-256 `49a9a9df67f71bd3012ea67bd5923268fa8226243b26187cb0d53b6b88ae5cc9`.
+
+**Tatsächlich durchgeführte Modellprüfungen:** 7098 Malus-/Vektor-Fälle einschließlich Parallel-/Senkrechtstellung und Grenzwerten, alle Python-HTML-Vergleiche innerhalb 10⁻¹². Unabhängige skalare Malus- und komplexe Vektorformel: maximale Verhältnisabweichung 8,882 · 10⁻¹⁶, Vektorabweichung 3,972 · 10⁻¹⁵ V/m, Bilanzrest 9,992 · 10⁻¹⁶. 125 Phasenfälle × 121 Zeitpunkte (Reflexionsumkehr); 192 räumliche Feldfälle × 5 Zweige × 13 Zeitpunkte (E und cB, Vorzeichen bei rücklaufender Welle), tangentiale Kontinuität an beiden Gitterebenen. 360 Winkel: inverse Mausprojektion und parallele, korrekt am Quadrat abgeschnittene Gitterstäbe. Alle bestanden.
+
+**Tatsächliche Browserprüfung:** 37/37 Prüfgruppen in Chromium/Playwright unter Linux bei direktem lokalem Dateiaufruf und deaktiviertem Netzwerk. Echte Mausbewegungen mit gedrückter Taste an beiden Gittern sowohl in Schräg- als auch in Frontalansicht, Winkel und Eingaben synchron, Phase bleibt erhalten; Analysator zu-/abschaltbar; Parallel-/Senkrechtvorgabe; Reflexions- und Magnetfeld-Schalter; kontinuierliche Zahleneingabe, gerasterte Regler, ungültige Werte; animierter Kurvenaufbau mit mehr als zwei Perioden, Start/Pause, Endstopp und Neustart, Anfang, vollständiger Reset. Kein JavaScript-Fehler, kein externer Ressourcenabruf. Browseransicht der drei Größen 1024 × 768, 1366 × 768 und 1920 × 1080 sowie DPR 2, acht tatsächliche Screenshots; beide Darstellungsmodi und alle drei Auflösungen repräsentativ visuell geprüft. Redundante Modellberechnungen im animierten Kurvenaufbau reduziert, vollständiger Retest 37/37.
+
+**Parität und Abweichungen:** Identische Feldzerlegung, Vorzeichen, Positions- und Zeitphase, Frequenz, Intensitäten, Anfangswerte und Wertebereiche. SVG statt Matplotlib; Browser-Pointerevents statt Tk/Matplotlib-Mausereignissen; Zeitsteuerung mit requestAnimationFrame. Schrägansicht zeigt normierte Einzelwellen und jeweils einen lokalen E-/cB-Vektor. Die Frontalansicht entspricht der transversalen Vektorzerlegung. Reflexionsschalter blendet die rücklaufenden Wellen/Vektoren in der räumlichen Darstellung aus; die zeitlichen Feldkurven und Intensitätsbilanz bleiben wie in Python verfügbar. Kleine Rundungsdifferenzen der angezeigten Prozentwerte möglich, physikalische Bilanz numerisch erhalten. Keine Änderung des Modells.
+
+**Grenzen/ausstehend:** Ideale verlustfreie Drahtgitter, Einzeldurchgänge ohne Mehrfachreflexion, keine konkrete Frequenz-/Materialabhängigkeit oder transiente Umorientierung. Persönlicher Windows-Unterrichts-PC-Test und andere Browser-Engines stehen aus. Keine offizielle Veröffentlichung.
+
+**Reproduzierbarkeit:** `tests/test_browser.py` mit Playwright, Python-Referenz und NumPy, Chromium (optional `CHROMIUM_PATH`); vollständiger Lauf in `tests/browser-tests.log`.
+
+**Empfohlener nächster Schritt:** Persönliche HTML-Prüfung.
