@@ -1,6 +1,6 @@
 # 04 – Vom geschlossenen Schwingkreis zum Dipol
 
-**Entwicklungsstand:** Python-Prototyp zur persönlichen Prüfung, noch nicht als HTML umgesetzt oder offiziell veröffentlicht.
+**Entwicklungsstand:** Python-Prototyp zur persönlichen Prüfung, noch nicht offiziell veröffentlicht.
 
 Skriptbezug: Kapitel 1.1, S. 1-18 bis 1-20 (PDF-Seiten 24–26).
 
@@ -16,7 +16,10 @@ Sechs direkt anwählbare Stufen visualisieren den Übergang: klassischer LC-Schw
 - [Screenshot LC](tests/EW04_LC_Phase_1366x768.png)
 - [Screenshot Öffnung](tests/EW04_Plattenabstand_1366x768.png)
 - [Screenshot Dipol und Fernfeld](tests/EW04_Dipol_1366x768.png)
+- [Screenshot B-Feld: Punkt und Kreuz](tests/EW04_B_Feld_Punkt_Kreuz_1366x768.png)
+
+**Darstellungskorrektur:** Die B-Richtung wird mit geometrischen Kreisen, Punkt und Kreuz statt Schriftzeichen dargestellt. Die Symbole bleiben rund und sind bei Feldnullen ausgeblendet. Das physikalische Modell ist unverändert.
 
 Python 3 mit NumPy, Matplotlib, Tkinter und Pillow; keine Netzwerkverbindung erforderlich. Start: Datei ausführen, z. B. `python vom_schwingkreis_zum_dipol.py`. Prüfungen: `python vom_schwingkreis_zum_dipol.py --test`, `python tests/test_reference.py`, `python tests/test_gui.py` (grafische Sitzung).
 
-**Testergebnis:** 6/6 interne Modell-, 2/2 unabhängige Referenz- und 41/41 tatsächliche GUI-Prüfgruppen bestanden. Zehn Screenshots bei drei Fenstergrößen visuell überprüft; persönliche Windows-Prüfung steht aus.
+**Testergebnis:** 6/6 interne Modell-, 2/2 unabhängige Referenz- und 46/46 tatsächliche GUI-Prüfgruppen bestanden. Elf Screenshots bei drei Fenstergrößen visuell überprüft; persönliche Windows-Prüfung steht aus.

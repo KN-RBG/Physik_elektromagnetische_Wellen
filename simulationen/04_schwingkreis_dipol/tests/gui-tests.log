@@ -26,6 +26,12 @@ OK Dipollänge synchronisiert und Frequenz geändert
 OK Ungültige Dipollänge zurückgewiesen 
 OK Stromrichtung am geraden Leiter und Feldumlauf 
 OK Strahlungsfeld E und cB in Phase 
+OK Fernfeldsymbole geometrisch und vorzeichenrichtig 
+OK Fernfeldsymbole an Nullstellen ausgeblendet 
+OK Lokale B-Symbole bei I=0 vollständig ausgeblendet 
+OK Punkt und Kreuz im Fernfeld getrennte geometrische Künstler 
+OK Kreise unabhängig vom Achsen-Seitenverhältnis 
+SCREEN EW04_B_Feld_Punkt_Kreuz_1366x768.png 1326 722
 OK Messortänderung bewahrt Phase 
 OK Fernfeldphase bei verändertem Messort 
 SCREEN EW04_Dipol_1366x768.png 1326 722
@@ -49,4 +55,4 @@ SCREEN EW04_LC_1000x690.png 1000 690
 OK Kompakt: LC-Livewerte vollständig 
 SCREEN EW04_Dipol_1600x900.png 1600 900
 OK Keine Tk-Callbackfehler []
-FINAL 41/41 bestanden
+FINAL 46/46 bestanden

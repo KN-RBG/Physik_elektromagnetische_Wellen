@@ -15,6 +15,7 @@ python 11_AM_FM.py
 - Vergleiche zunächst AM mit Träger und FM bei gleicher Träger- und Nutzfrequenz. In FM bleibt die Amplitude konstant.
 - Ändere den Modulationsgrad bei AM. Das Spektrum zeigt den Träger und die beiden Seitenbänder bei f_T ± f_N.
 - Der eigene Modus „AM-Produkt (DSB-SC)“ zeigt das reine Produkt aus dem Skript: Der Träger wird unterdrückt. Die Betragshülle ist nicht das vorzeichenbehaftete Nutzsignal; am Nulldurchgang wechselt die Phase des Trägers.
+- FM ist beim ersten Wechsel aus unveränderten Startwerten direkt im anschaulichen Beispiel geöffnet: Trägerverhältnis 6, β = 4, eine ganze Nutzperiode. „FM-Beispiel“ stellt diese Ansicht jederzeit wieder her, ohne Nutzfrequenz oder Trägeramplitude zu ändern. Grün kennzeichnet die dichten Abschnitte mit Momentanfrequenz über der Trägerfrequenz, Orange die weiten Abschnitte darunter. „Träger dazu“ blendet wahlweise die tatsächliche unmodulierte Referenz zeitgleich ein. Bei Nullhub entfällt die Markierung.
 - Ändere β bei FM und beobachte den Frequenzhub Δf = β f_N, die Momentanfrequenz und die zusätzlichen Seitenbänder.
 - Die Zeitdiagramme wachsen während des Abspielens synchron. „Ganzes Zeitfenster zeigen“ pausiert und zeigt alle Kurven im gewählten Fenster. „Anfang“ setzt die Zeit zurück; „Startwerte“ setzt sämtliche Einstellungen zurück.
 - Die bewusst kleinen Frequenzen und ganzzahligen Trägerverhältnisse sind ein Lehrmodell. Das separate reale Zahlenbeispiel verwendet typische Trägerfrequenzen, ohne die schnellen Schwingungen tatsächlich abzutasten.
@@ -32,6 +33,6 @@ FFT: 8 vollständige Nutzperioden, 16384 gleichmäßig verteilte Werte ohne dopp
 
 `python 11_AM_FM.py --test` (7 Sollwerttests; siehe auch `model-tests.log`).
 `python test_reference.py` (zusätzlich SciPy nötig; 282 Fälle).
-`bash run_gui_tests.sh` (Linux-Testumgebung, virtuelles Display; 35 GUI-Prüfungen).
+`bash run_gui_tests.sh` (Linux-Testumgebung, virtuelles Display; 43 GUI-Prüfungen).
 `bash test_entrypoint.sh` (direkter Start unter virtuellem Display).
 Details: TESTBERICHT.md.

@@ -208,7 +208,7 @@ class App:
         from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
         setup_math_typography(root);self.tk,self.ttk=tk,ttk;self.root=root
         self.p=Params();self.clock=Clock();self.updating=False;self.closed=False;self.last_draw=-1.
-        self.mode=tk.StringVar(value=MODES[0]);self.window=tk.StringVar(value='2 Perioden');self.env=tk.BooleanVar(value=True)
+        self.mode=tk.StringVar(value=MODES[0]);self.window=tk.StringVar(value='2 Perioden');self.env=tk.BooleanVar(value=True);self.compare=tk.BooleanVar(value=False);self.fm_seen=False
         self.vars={};self.scales={};self.entries={};self.fieldlabels={}
         self.status=tk.StringVar(value='AM mit Träger: Modulationsgrad und Trägerfrequenz variieren.')
         self.readout=tk.StringVar();self.note=tk.StringVar();self.formula=tk.StringVar();self.example=tk.StringVar();self.real_base=tk.StringVar()
@@ -251,6 +251,7 @@ class App:
         toolbar=ttk.Frame(right,style='Card.TFrame');toolbar.grid(row=0,column=0,sticky='ew')
         ttk.Label(toolbar,text='Zeitfenster:',style='Card.TLabel').pack(side='left')
         self.win=ttk.Combobox(toolbar,state='readonly',values=['1 Periode','2 Perioden','4 Perioden'],textvariable=self.window,width=10);self.win.pack(side='left',padx=3);self.win.bind('<<ComboboxSelected>>',lambda _:self.draw())
+        self.fm_demo=ttk.Button(toolbar,text='FM-Beispiel',command=self.fm_preset);self.compare_check=ttk.Checkbutton(toolbar,text='Träger dazu',variable=self.compare,command=self.draw,style='Card.TCheckbutton')
         self.env_check=ttk.Checkbutton(toolbar,text='Amplitudenhülle',variable=self.env,command=self.draw,style='Card.TCheckbutton');self.env_check.pack(side='right')
         MathLabel(right,textvariable=self.readout,style='Card.TLabel',anchor='w').grid(row=1,column=0,sticky='ew',padx=3,pady=1)
         self.fig=Figure(figsize=(5,4),dpi=100,facecolor=WHITE);gs=self.fig.add_gridspec(3,2,left=.115,right=.945,bottom=.15,top=.93,wspace=.31,hspace=.78,height_ratios=(1.,1.15,1.))
@@ -272,6 +273,11 @@ class App:
         self.updating=True
         try:
             self.mode.set(MODES[self.p.mode])
+            if self.p.mode==2:
+                if not self.fm_demo.winfo_manager():self.fm_demo.pack(side='left',padx=3)
+                if not self.compare_check.winfo_manager():self.compare_check.pack(side='left',padx=2)
+            else:
+                self.fm_demo.pack_forget();self.compare_check.pack_forget()
             for k in LIMITS:
                 self.entries[k].state(['!disabled']);self.scales[k].state(['!disabled'])
                 v=getattr(self.p,k);self.vars[k].set(entryfmt(v));self.scales[k].set(v)
@@ -285,7 +291,19 @@ class App:
         try:p=replace(self.p,**{k:v})
         except (ValueError,TypeError) as e:self.status.set(str(e));self.sync();return
         if p==self.p:self.sync();return
+        if k=='mode' and p.mode==2 and not self.fm_seen:
+            self.fm_seen=True
+            # First visit from an untouched carrier/modulation setting: a visible demonstration.
+            # When switching from an explicitly changed ratio or beta, retain the chosen values.
+            if p.ratio==Params().ratio and p.beta==Params().beta:
+                self.p=p;self.fm_preset();return
         self.p=p;self.clock.rewind();self.sync();self.update_play();self.draw();self.status.set('Parameter geändert – neues Zeitbild ab Beginn.')
+    def fm_preset(self):
+        if self.p.mode!=2:return
+        self.p=replace(self.p,ratio=6.,beta=4.)
+        self.clock.rewind();self.window.set('1 Periode');self.clock.t=2.
+        self.compare.set(False);self.sync();self.update_play();self.draw()
+        self.status.set('FM-Demonstration: Frequenzverhältnis 6, β = 4, eine Nutzperiode. Wiedergabe pausiert.')
     def slider(self,k,x):
         if self.updating:return
         lo,hi,step=LIMITS[k];self.change(k,round(min(hi,max(lo,round((float(x)-lo)/step)*step+lo)),10))
@@ -307,7 +325,7 @@ class App:
     def toggle(self):self.clock.set_running(not self.clock.running);self.update_play();self.draw()
     def rewind(self):self.clock.rewind();self.update_play();self.draw();self.status.set('Anfangszustand mit aktuellen Parametern.')
     def reset(self):
-        self.p=Params();self.clock.rewind();self.clock.set_speed(1.);self.window.set('2 Perioden');self.env.set(True);self.sync();self.update_play();self.draw();self.status.set('Alle Startwerte wiederhergestellt.')
+        self.p=Params();self.clock.rewind();self.clock.set_speed(1.);self.window.set('2 Perioden');self.env.set(True);self.compare.set(False);self.fm_seen=False;self.sync();self.update_play();self.draw();self.status.set('Alle Startwerte wiederhergestellt.')
     def axes(self,ax,xlabel,ylabel):
         ax.set_xlabel(xlabel,labelpad=1,fontsize=9);ax.set_ylabel(ylabel,labelpad=2,fontsize=9);ax.tick_params(labelsize=8);ax.grid(True,color=GRID,lw=.7);ax.set_axisbelow(True)
         ax.xaxis.set_major_locator(MaxNLocator(6));ax.yaxis.set_major_locator(MaxNLocator(4));fo=FuncFormatter(lambda v,_:mathnum(v,2));ax.xaxis.set_major_formatter(fo);ax.yaxis.set_major_formatter(fo)
@@ -324,6 +342,17 @@ class App:
             ax.clear();self.axes(ax,xlabel,ylabel);ax.set_title(title,fontsize=10,color=NAVY,loc='left')
             ax.axhline(0,color=MUTED,lw=.7);ax.set_xlim(start/p.fm,stop/p.fm);ax.set_ylim(-1.12*lim,1.12*lim)
             ax.plot(ts,y,color=color,lw=1.5);ax.plot([t],[y[-1]],'o',color=color,ms=3)
+            if ax==self.axM and p.mode==2:
+                # The exact sign of cos(ω_N t) delimits the regions of greater/lower frequency.
+                # Shade only the elapsed segment; no artificial distortion or rescaled cycles.
+                if p.beta>0 and t>start/p.fm:
+                    boundaries=[start/p.fm]+[(k+.25)/p.fm for k in range(math.floor(start)-1,math.ceil(frac)+1) if start<k+.25<frac]+[(k+.75)/p.fm for k in range(math.floor(start)-1,math.ceil(frac)+1) if start<k+.75<frac]+[t]
+                    boundaries.sort()
+                    for a,b in zip(boundaries,boundaries[1:]):
+                        high=math.cos(2*PI*p.fm*(a+b)/2)>0
+                        ax.axvspan(a,b,color='#d5ecdf' if high else '#f7e2ca',alpha=.68,zorder=-1,linewidth=0)
+                if self.compare.get():ax.plot(ts,carrier,color='#66798e',lw=.95,ls=':',label='Unmodulierter Träger',alpha=.85)
+                if self.compare.get():ax.legend(loc='upper right',fontsize=8,framealpha=.9)
             if ax==self.axM and self.env.get():
                 for sign in (-1,1):ax.plot(ts,sign*env,ls='--',color=RED,lw=1.05)
         ax=self.axD;ax.clear();self.axes(ax,r'$t$ / s',r'$f_\mathrm{i}$ / Hz' if p.mode==2 else r'$A(t)$ / V');ax.set_title(diagnostic,fontsize=10,color=NAVY,loc='left')
@@ -348,7 +377,8 @@ class App:
         else:
             self.formula.set(r'$u=\hat U_\mathrm{T}\cos(\omega_\mathrm{T}t+\beta\sin(\omega_\mathrm{N}t))$'+'\n'+r'$f_\mathrm{i}=f_\mathrm{T}+\Delta f\cos(\omega_\mathrm{N}t)$'+'\n'+r'$\beta=\Delta f/f_\mathrm{N}$')
             self.real_base.set(r'$f_\mathrm{T}=100$ MHz, $f_\mathrm{N}=440$ Hz');self.example.set(r'Leiser Ton: $\Delta f=10$ kHz (99,99–100,01 MHz).'+'\n'+r'Lauter Ton: $\Delta f=100$ kHz (99,9–100,1 MHz).')
-            self.note.set('FM: Amplitude konstant. Information in der Momentanfrequenz.\nFFT enthält mehrere Seitenbänder.')
+            self.note.set(r'Grün: $f_\mathrm{i}>f_\mathrm{T}$ (dicht), Orange: $f_\mathrm{i}<f_\mathrm{T}$ (weit).' if p.beta>0 else 'FM ohne Hub: Frequenz und Amplitude konstant.')
+            self.note.set(self.note.get()+'\n'+r'$f_\mathrm{min}$ = '+mathnum(p.fc-p.df,2)+' Hz  |  '+r'$f_\mathrm{max}$ = '+mathnum(p.fc+p.df,2)+' Hz · FFT: Seitenbänder.')
         if render:self.g.draw_idle()
         self.last_draw=t
     def tick(self):

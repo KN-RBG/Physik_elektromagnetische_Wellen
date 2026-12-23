@@ -7,6 +7,6 @@ test_sampling (__main__.ModelTests.test_sampling) ... ok
 test_zero_modulation (__main__.ModelTests.test_zero_modulation) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.027s
+Ran 7 tests in 0.045s
 
 OK

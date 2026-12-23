@@ -150,6 +150,46 @@
     "details": ""
   },
   {
+    "name": "FM beim ersten Wechsel aus Startwerten direkt anschaulich",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "FM-Preset: exakte volle Periode und drei farbige Frequenzregionen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Frequenzgrenzen 4 Hz und 20 Hz, ohne geänderte Physik",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Optionaler Trägervergleich ist unveränderte Referenz",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vergleich abwählbar, kein Einfluss aufs Signal",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "FM-Demobutton nach geänderten Parametern",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Nullhub: keine irreführende farbige Region",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "FM-Hilfen in AM ausgeblendet",
+    "passed": true,
+    "details": ""
+  },
+  {
     "name": "Alle Hauptbedienelemente in 1000×690 sichtbar",
     "passed": true,
     "details": ""

@@ -31,6 +31,16 @@ OK Echter Start/Pause, progressive Kurve
 OK Pause hält Zeit 
 OK Anfang setzt Zeit zurück 
 OK Tempo 0,5 angewandt 
+OK FM beim ersten Wechsel aus Startwerten direkt anschaulich 
+OK FM-Preset: exakte volle Periode und drei farbige Frequenzregionen 
+OK Frequenzgrenzen 4 Hz und 20 Hz, ohne geänderte Physik 
+SCREEN EW11_FM_Demo_1366x768.png 1326 722
+OK Optionaler Trägervergleich ist unveränderte Referenz 
+SCREEN EW11_FM_Vergleich_1366x768.png 1326 722
+OK Vergleich abwählbar, kein Einfluss aufs Signal 
+OK FM-Demobutton nach geänderten Parametern 
+OK Nullhub: keine irreführende farbige Region 
+OK FM-Hilfen in AM ausgeblendet 
 SCREEN EW11_Kompakt_1000x690.png 1000 690
 OK Alle Hauptbedienelemente in 1000×690 sichtbar 
 OK Achsenbeschriftungen in 1000×690 innerhalb des Diagramms 
@@ -38,4 +48,4 @@ SCREEN EW11_Breit_1920x1080.png 1880 1020
 OK Alle Hauptbedienelemente in 1880×1020 sichtbar 
 OK Achsenbeschriftungen in 1880×1020 innerhalb des Diagramms 
 OK Keine Tk-Callback-Ausnahme []
-FINAL 35 / 35
+FINAL 43 / 43

@@ -9,7 +9,9 @@ import math,sys,time,unittest
 import numpy as np
 from matplotlib.figure import Figure
 from matplotlib.ticker import FuncFormatter,MaxNLocator
-from matplotlib.patches import FancyArrowPatch
+from matplotlib.patches import FancyArrowPatch,Circle
+from matplotlib.offsetbox import AnnotationBbox,DrawingArea
+from matplotlib.lines import Line2D
 # Embedded in each standalone simulation. Tk's Unicode mathematical alphabet
 # falls back to another font on Windows, so draw math labels with MathText.
 import tkinter as _tk
@@ -145,6 +147,35 @@ def far(tau,r,side=1):
     """
     q=np.cos(2*np.pi*(np.asarray(tau,float)-np.asarray(r,float)))
     return q,side*q,side*q*q
+class BFieldSymbol:
+    """Geometric circle + dot (out) / diagonal cross (in), in display points.
+    A DrawingArea preserves a true circle when the plot aspect or window changes.
+    No font glyph is involved; exactly zero field has no direction marker.
+    """
+    def __init__(self,ax,x,y,size=15):
+        area=DrawingArea(size,size,0,0)
+        mid=size/2;radius=size*.43
+        self.ring=Circle((mid,mid),radius,fill=False,edgecolor=BLUE,linewidth=1.35)
+        self.dot=Circle((mid,mid),size*.105,facecolor=BLUE,edgecolor=BLUE,linewidth=.3)
+        v=size*.235
+        self.cross=(Line2D([mid-v,mid+v],[mid-v,mid+v],color=BLUE,lw=1.25,solid_capstyle="round"),
+                    Line2D([mid-v,mid+v],[mid+v,mid-v],color=BLUE,lw=1.25,solid_capstyle="round"))
+        for artist in (self.ring,self.dot,*self.cross):area.add_artist(artist)
+        self.area=area
+        self.annotation=AnnotationBbox(area,(x,y),frameon=False,pad=0,box_alignment=(.5,.5),annotation_clip=False,zorder=6)
+        ax.add_artist(self.annotation)
+        self.direction=None
+        self.set_state(True,0,False)
+    def set_state(self,out,magnitude,visible=True):
+        magnitude=max(0.,min(1.,float(magnitude)))
+        active=bool(visible and magnitude>0.)
+        self.direction=("out" if out else "in") if active else None
+        self.annotation.set_visible(active)
+        self.ring.set_visible(active);self.dot.set_visible(active and out)
+        for line in self.cross:line.set_visible(active and not out)
+        for artist in (self.ring,self.dot,*self.cross):artist.set_alpha(magnitude)
+    def get_visible(self):return self.annotation.get_visible()
+
 class App:
     def __init__(self,root):
         import tkinter as tk
@@ -293,7 +324,7 @@ class App:
             # B direction: solenoid axis convention up for I positive; planar loop
             # positive current enters top plate clockwise (B into page).
             self.bArrow=FancyArrowPatch(bn,bp,arrowstyle="-|>",mutation_scale=12,color=BLUE,lw=2);a.add_patch(self.bArrow)
-            self.bGlyphs=[a.text(x,y,"",color=BLUE,fontsize=18,ha="center",va="center") for x,y in ([(-.30,0),(.30,0)] if p.stage>=3 else [(0,0)])]
+            self.bGlyphs=[BFieldSymbol(a,x,y,17) for x,y in ([(-.30,0),(.30,0)] if p.stage>=3 else [(0,0)])]
             self.bLabel=a.text((bp[0] if p.stage==0 else -.10)+.1,bp[1]+.12,r"$\vec B$",color=BLUE,fontsize=11)
             a.text(0,-1.13,"Rot: E-Feld · Blau: B-Feld · Violett: Strom",ha="center",fontsize=8,color=MUTED)
             self.aFar.clear();self.aFar.axis("off");self.aFar.set_title("Fernfeld (normierte Phase)",fontsize=10,pad=3,color=NAVY)
@@ -307,8 +338,8 @@ class App:
                 self.radArrows=[];self.radB=[]
                 for x in np.linspace(2,5,10):
                     fa=FancyArrowPatch((x,0),(x,.3),arrowstyle="-|>",mutation_scale=10,color=RED,lw=1.3);self.aFar.add_patch(fa);self.radArrows.append((x,fa))
-                    bt=self.aFar.text(x,-.76,"",ha="center",va="center",color=BLUE,fontsize=13);self.radB.append((x,bt))
-                self.aFar.text(1.85,.64,r"$\vec E$",fontsize=10,color=RED);self.aFar.text(1.76,-.76,r"$\vec B$",fontsize=10,color=BLUE)
+                    bt=BFieldSymbol(self.aFar,x,-.76,13);self.radB.append((x,bt))
+                self.aFar.text(1.85,.64,r"$\vec E$",fontsize=10,color=RED);self.aFar.annotate(r"$\vec B$",xy=(2,-.76),xytext=(-10,0),textcoords="offset points",ha="right",va="center",fontsize=10,color=BLUE)
             else:
                 self.aFar.text(.5,.57,"Fernfeld hier nicht berechnet" if not p.dipole else "Strahlungsfeld ausgeblendet",ha="center",va="center",color=MUTED,fontsize=11,transform=self.aFar.transAxes)
                 self.aFar.text(.5,.39,"Beim Öffnen reicht das Feld weiter\nin den Außenraum.\nStrahlung ist auch vorher möglich." if not p.dipole else "Anzeige mit Checkbox aktivieren.",ha="center",va="center",color=MUTED,fontsize=9,transform=self.aFar.transAxes)
@@ -342,13 +373,13 @@ class App:
             # Positive current clockwise around loop: B into plane. Straight
             # conductor upward: left B out of plane, right B into plane.
             out=(i<0) if p.stage<3 else ((i>0) if n==0 else (i<0))
-            g.set_text("⊙" if out else "⊗");g.set_alpha(abs(i));g.set_visible(self.fields.get() and p.stage!=0 and abs(i)>1e-6)
+            g.set_state(out,abs(i),self.fields.get() and p.stage!=0 and abs(i)>1e-6)
         if p.dipole and self.farfields.get():
             e,b,s=far(self.tau,self.farxs);self.farline.set_ydata(.55*e)
             for x,ar in self.radArrows:
                 ev=float(far(self.tau,x)[0]);ar.set_positions((x,0),(x,.55*ev));ar.set_visible(abs(ev)>1e-5)
             for x,g in self.radB:
-                bv=float(far(self.tau,x)[1]);g.set_text("⊙" if bv>=0 else "⊗");g.set_alpha(abs(bv));g.set_visible(abs(bv)>1e-5)
+                bv=float(far(self.tau,x)[1]);g.set_state(bv>=0,abs(bv),abs(bv)>1e-5)
         T=np.linspace(0,self.tau,max(2,int(220*self.tau)+2));u=local(p,T)
         self.qline.set_data(T,u["q"]);self.iline.set_data(T,u["i"]);self.qdot.set_data([self.tau],[q]);self.idot.set_data([self.tau],[i])
         if p.lumped:
@@ -369,7 +400,7 @@ class App:
         if self.read.get()!=read:self.read.set(read)
         self.live.set(live);self.phase.set(f"$t/T$ = {fmt(self.tau)}"+(f"  ·  $t$ = {fmt(self.tau*p.period*1e9)} ns" if p.period else "  ·  nur Phase"))
         self.busy=True;self.phasevar.set(self.tau);self.busy=False
-        self.status.set("Fernfeld: E und B in Phase und senkrecht; ⊙ aus der Ebene, ⊗ hinein; periodische Vorgeschichte." if p.dipole else "Lokale Feldstärken wechseln phasenversetzt. Beide Felder können zugleich ungleich null sein.")
+        self.status.set("Fernfeld: E und B in Phase und senkrecht; Kreis mit Punkt: aus der Ebene, Kreuz: hinein; periodische Vorgeschichte." if p.dipole else "Lokale Feldstärken wechseln phasenversetzt. Beide Felder können zugleich ungleich null sein.")
         if synchronous:self.canvas.draw()
         else:self.canvas.draw_idle()
 
