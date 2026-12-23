@@ -1,0 +1,86 @@
+OK Eigenständiger Offline-Start und Startwerte 
+OK Standardansicht: Lastmodulation und Beispielfolge vollständig ausgeblendet 
+OK Geschlossener Senderschaltkreis (Quellenanschlüsse) 
+OK Keine zukünftigen HF-Kurven 
+OK Grafische Leistungsbilanz: Quelle und gestapelte Abgabe gleich lang 
+OK Python-Parität 324 Kombinationen × 11 Ergebnisgrößen plus 4 Parameterwerte 1.4210854715202004e-14
+OK Unabhängige gekoppelte Kirchhoff-Matrix 324 Kombinationen 2.4260811130817042e-14
+OK Numerische HF-Wirkleistungsquadratur und Bilanz 324 Kombinationen 5.551115123125783e-17
+OK HF-Rekonstruktion 10368 Momentanwerte 3.276045700917463e-15
+OK Ideal erkannte Beispielfolge und Kontrast gegen Python 
+OK Zeitbasis an Bitgrenzen gegen Python 
+OK Abstand direkt synchron 
+OK Winkel direkt synchron 
+OK Abstimmung direkt synchron 
+OK Last direkt synchron 
+OK Tempo direkt synchron 
+OK Ungültige Eingabe abgefangen 
+OK Regler distance synchron 
+OK Regler angle synchron 
+OK Regler f0 synchron 
+OK Regler load synchron 
+OK Regler tempo synchron 
+OK Exakt 13,56 MHz 
+OK Reale HF-Animation und progressive Kurven 
+OK Pause hält die Zeit 
+OK Tempoänderung lässt Zeit unverändert 
+OK Fortsetzen 
+OK Sender aus: Lastleistung null und Neustart 
+OK Sender wieder ein 
+OK Orthogonale Spulen: keine Kopplung 
+OK Verstimmung reduziert Lastleistung 
+OK Zum Anfang behält Parameter 
+OK Optionaler Lastmodulationsbereich sichtbar 
+OK Verständliche Erklärung: frei erfundene Bits, beide Lasten, Rückinformation, kein Protokoll 
+OK Tatsächlich gezeichnete Last1 
+OK Beispielfolge gewählt und Last0 
+OK Echter Ablauf über Bitgrenze 
+OK Beispielfolge vollständig erkannt, Versuch stoppt 
+OK Kein Leistungskontrast bei entkoppelten Spulen 
+OK Abwählen blendet Zusatzbereich und Beispielfolge aus, stellt Leistungsbilanz her 
+OK Versuchsende stoppt 
+OK Start nach Ende beginnt neu 
+OK Vollständiger Reset, Zusatz ausgeblendet 
+OK Layout Energie 1920×1080 DPR 1 
+OK Layout Lastmodulation 1920×1080 DPR 1 
+OK Layout Energie 1920×1080 DPR 1.25 
+OK Layout Lastmodulation 1920×1080 DPR 1.25 
+OK Layout Energie 1920×1080 DPR 1.5 
+OK Layout Lastmodulation 1920×1080 DPR 1.5 
+OK Layout Energie 1920×1080 DPR 2 
+OK Layout Lastmodulation 1920×1080 DPR 2 
+OK Layout Energie 1366×768 DPR 1 
+OK Layout Lastmodulation 1366×768 DPR 1 
+OK Layout Energie 1366×768 DPR 1.25 
+OK Layout Lastmodulation 1366×768 DPR 1.25 
+OK Layout Energie 1366×768 DPR 1.5 
+OK Layout Lastmodulation 1366×768 DPR 1.5 
+OK Layout Energie 1366×768 DPR 2 
+OK Layout Lastmodulation 1366×768 DPR 2 
+OK Layout Energie 1024×768 DPR 1 
+OK Layout Lastmodulation 1024×768 DPR 1 
+OK Layout Energie 1024×768 DPR 1.25 
+OK Layout Lastmodulation 1024×768 DPR 1.25 
+OK Layout Energie 1024×768 DPR 1.5 
+OK Layout Lastmodulation 1024×768 DPR 1.5 
+OK Layout Energie 1024×768 DPR 2 
+OK Layout Lastmodulation 1024×768 DPR 2 
+OK Layout Energie 1000×660 DPR 1 
+OK Layout Lastmodulation 1000×660 DPR 1 
+OK Layout Energie 1000×660 DPR 1.25 
+OK Layout Lastmodulation 1000×660 DPR 1.25 
+OK Layout Energie 1000×660 DPR 1.5 
+OK Layout Lastmodulation 1000×660 DPR 1.5 
+OK Layout Energie 1000×660 DPR 2 
+OK Layout Lastmodulation 1000×660 DPR 2 
+OK Layout Energie 390×844 DPR 1 
+OK Layout Lastmodulation 390×844 DPR 1 
+OK Layout Energie 390×844 DPR 1.25 
+OK Layout Lastmodulation 390×844 DPR 1.25 
+OK Layout Energie 390×844 DPR 1.5 
+OK Layout Lastmodulation 390×844 DPR 1.5 
+OK Layout Energie 390×844 DPR 2 
+OK Layout Lastmodulation 390×844 DPR 2 
+OK Keine JavaScript-/Konsolenfehler [[], []]
+OK Keine Netzwerkzugriffe {'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html10/simulation.html'}
+FINAL 85 / 85

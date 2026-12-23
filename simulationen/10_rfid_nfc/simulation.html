@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10 – RFID und NFC | Physik Kursstufe</title>
+<style>
+:root{font:15px/1.35 Arial,"DejaVu Sans",sans-serif;color:#253946;background:#f5f7fa;--ink:#253946;--navy:#193c58;--blue:#1759a7;--green:#16805d;--red:#b6383d;--purple:#805ca4;--orange:#b87520;--muted:#536477;--grid:#dce4ec;--border:#d4dfe8}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0}header{background:#193c58;color:white;padding:.55rem clamp(.8rem,2.7vw,2rem) .6rem}header a{color:#c5eafa;font-size:.81rem}h1{font-size:clamp(1.25rem,2vw,1.8rem);line-height:1.16;margin:.18rem 0 0;font-weight:650}header small{font-size:.77rem}main{max-width:1800px;margin:.6rem auto;padding:0 .85rem}
+button,input,select{font:inherit;color:inherit}button{border:1px solid #afc2d0;background:#eef5fa;border-radius:5px;padding:.4rem .42rem;cursor:pointer;line-height:1.2}button:hover{background:#dcebf4}button.primary{color:white;background:var(--blue);border-color:var(--blue)}button.primary:hover{background:#124a8b}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}input[type=range]{accent-color:var(--blue);width:100%;margin:0;min-width:0}input[type=checkbox]{accent-color:var(--blue)}input[type=text],select{border:1px solid #afc2d0;border-radius:4px;padding:.17rem .3rem;background:white;text-align:right;width:100%;min-width:0;font-variant-numeric:tabular-nums}select{text-align:left}i{font-style:italic;font-weight:normal}sub,sup{font-size:.72em;line-height:0}sub{vertical-align:-.28em}sup{vertical-align:.48em}h2{font-size:1.02rem;line-height:1.25;margin:0;color:var(--navy);font-weight:bold}.layout{display:grid;grid-template-columns:minmax(275px,24fr) minmax(0,76fr);gap:.55rem;align-items:stretch}.side,.right{min-width:0;display:flex;flex-direction:column;gap:.45rem}.panel{background:white;border:1px solid var(--border);border-radius:8px;min-width:0;padding:.48rem .6rem;display:flex;flex-direction:column;gap:.2rem}.row{display:grid;grid-template-columns:6rem minmax(0,1fr) 4.7rem;align-items:center;gap:.35rem;margin:.11rem 0}.seqrow{display:grid;grid-template-columns:6rem 1fr;align-items:center;gap:.35rem}.buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.3rem;margin-top:.14rem}.flags{display:flex;justify-content:space-between;align-items:center;gap:.3rem;flex-wrap:wrap}.hint{font-size:.79rem;color:var(--muted);margin:0;line-height:1.3}.read{font-weight:normal;font-variant-numeric:tabular-nums;line-height:1.4}.green{color:var(--green)}.formula{font-size:.89rem;line-height:1.36;color:var(--muted)}.plot{display:block;width:100%;min-height:0;flex:1}.chartPanel{min-height:0;overflow:hidden}.legend{display:flex;justify-content:center;gap:.35rem .7rem;flex-wrap:wrap;font-size:.79rem;color:var(--muted);line-height:1.2}.legend span{white-space:nowrap}.legend b{display:inline-block;width:1.25em;border-top:2px solid currentColor;margin-right:.25em;vertical-align:middle}.legend .blue{color:var(--blue)}.legend .purple{color:var(--purple)}.legend .orange{color:var(--orange)}.legend .green{color:var(--green)}.legend .dash b{border-top-style:dashed}.wide{grid-column:1/-1}.headrow{display:flex;justify-content:space-between;align-items:baseline;gap:.3rem;flex-wrap:wrap}svg text{user-select:none;pointer-events:none;font-family:Arial,"DejaVu Sans",sans-serif}footer{margin-top:.4rem;background:#e6eef4;color:var(--muted);padding:.31rem .55rem;font-size:.79rem}
+@media(min-width:881px){.layout{height:calc(100vh - 151px);min-height:530px}.right{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,.9fr) minmax(0,1.05fr) minmax(0,.82fr);height:100%;min-height:0}.side{min-height:0}.plot{height:0}}
+@media(min-width:881px) and (max-height:850px){:root{font-size:14px}header{padding:.35rem 1rem}main{margin:.4rem auto}.layout{height:calc(100vh - 123px);min-height:505px;gap:.42rem}.side,.right{gap:.36rem}.panel{padding:.3rem .5rem;gap:.12rem}.row{margin:.035rem 0}button{padding:.24rem .36rem}.side input[type=text],.side select{padding:.09rem .27rem}footer{margin-top:.3rem}}
+@media(min-width:881px) and (max-height:740px){:root{font-size:13px}header{padding:.3rem 1rem}main{margin:.35rem auto}.layout{height:calc(100vh - 108px);min-height:500px;grid-template-columns:minmax(255px,25fr) minmax(0,75fr)}.panel{padding:.24rem .43rem;gap:.08rem}.row{margin:0}button{padding:.17rem .3rem}.side input[type=text],.side select{padding:.04rem .25rem}.side .hint{font-size:.74rem}}
+@media(max-width:880px){.layout{grid-template-columns:1fr;height:auto;min-height:0}.right{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.plot{height:205px;flex:none}.row{grid-template-columns:6rem minmax(0,1fr) 5rem}.circuit{height:190px}}
+@media(max-width:620px){main{padding:0 .45rem}.panel{padding:.45rem}.right{grid-template-columns:1fr}.plot{height:200px}.circuit{height:165px}.row{grid-template-columns:5.7rem minmax(0,1fr) 4.5rem}.buttons button{font-size:.88rem}}
+</style></head>
+<body><header><a href="https://kn-rbg.github.io/Physik_Simulationen/" rel="noopener">← Physik-Simulationen</a><h1>10 – RFID und NFC</h1><small>Elektromagnetische Wellen · Kursstufe JG1/JG2 · Magnetische Kopplung und Resonanz</small></header>
+<main><div class="layout"><aside class="side" aria-label="Versuchssteuerung">
+<section class="panel"><h2>Versuchseinstellungen</h2><label><input id="modulate" type="checkbox"> Lastmodulation anzeigen (Zusatz)</label><div id="parameters"></div><div class="seqrow" id="seqRow" hidden><label for="sequence">Beispielfolge</label><select id="sequence" aria-label="Frei erfundene Beispielfolge"><option>101100</option><option>010011</option><option>110010</option></select></div><div class="flags"><label><input id="active" type="checkbox" checked> Sender aktiv</label><button id="resonance">Abstimmen</button></div><div class="buttons"><button id="play" class="primary">Start</button><button id="rewind">Anfang</button><button id="reset">Startwerte</button></div></section>
+<section class="panel"><h2>Modellwerte · reale HF-Größen</h2><output class="read green" id="readout"></output></section>
+<section class="panel"><h2>Interpretation</h2><p id="noteEnergy" class="formula">Induktives Nahfeld, kein Fernfeldmodell. Idealer Senderstrom, stationäre HF. LED: relative Lastleistung. Resonanz bei 13,56 MHz.</p><div id="noteMod" class="formula" hidden>Frei erfundene Bits: 0 = Grundlast, 1 = doppelte Last. <span id="modMeaning"></span> Kein echtes RFID-/NFC-Protokoll.<p class="hint">Verkürzte stationäre HF-Fenster, keine echten Daten.</p></div></section>
+</aside><div class="right">
+<section class="panel chartPanel wide"><h2>Magnetische Kopplung</h2><svg id="circuit" class="plot circuit" role="img" aria-label="Zwei magnetisch gekoppelte Serien-LC-Kreise und relative Lastanzeige"></svg><p class="hint">Abstand und Orientierung sind schematische Modellgrößen, keine quantitative Reichweitenberechnung.</p></section>
+<section class="panel chartPanel"><h2>HF-Stromverläufe</h2><svg id="currents" class="plot" role="img" aria-label="Hochfrequenzströme I1 und I2 als Funktion der realen Zeit in Nanosekunden"></svg><div class="legend"><span class="blue"><b></b><i>I</i><sub>1</sub></span><span class="green"><b></b><i>I</i><sub>2</sub></span></div></section>
+<section class="panel chartPanel"><h2>HF-Spannungsverläufe</h2><svg id="voltages" class="plot" role="img" aria-label="Induzierte Spannung und Lastspannung als Funktion der realen Zeit"></svg><div class="legend"><span class="purple"><b></b><i>U</i><sub>ind</sub></span><span class="orange"><b></b><i>U</i><sub>L</sub></span></div></section>
+<section class="panel chartPanel wide"><div class="headrow"><h2 id="lowTitle">Leistungsbilanz · Mittelwerte</h2><output class="read green" id="decoded" hidden></output></div><svg id="low" class="plot" role="img" aria-label="Leistungsbilanz oder optionaler Lastmodulationsverlauf"></svg><div id="powerLegend" class="legend"><span><b></b>Senderverlust</span><span class="purple"><b></b>Empfängerverlust</span><span class="green"><b></b>Nutzlast</span></div><div id="modLegend" class="legend" hidden><span class="dash"><b></b>0: Grundlast</span><span class="green dash"><b></b>1: doppelte Last</span><span class="blue"><b></b>Rücksignal</span></div></section>
+</div></div><footer id="status">Bereit. Start: Zeitlupe der HF-Schwingung.</footer></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),BLUE="#1759a7",RED="#b6383d",GREEN="#16805d",NAVY="#193c58",INK="#253946",MUTED="#536477",GRID="#dce4ec",BORDER="#d4dfe8",PURPLE="#805ca4",ORANGE="#b87520",F=13.56e6,W=2*Math.PI*F,L1=1e-6,L2=1e-6,R1=2,R2=.8,I1RMS=.03,C1=1/(W*W*L1),WINDOW=4,CYCLES_PER_SECOND=1.5;
+const MODES=["Energieübertragung","Lastmodulation"],SEQUENCES=["101100","010011","110010"],DEFAULT=Object.freeze({distance:2,angle:0,f0:13.56,load:6,mode:MODES[0],sequence:SEQUENCES[0],active:true}),LIMITS={distance:[0,10,.2],angle:[0,90,5],f0:[10,18,.05],load:[2,20,.5],tempo:[.25,2,.05]};
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v)),mi=s=>'<tspan font-style="italic">'+s+'</tspan>',sub=s=>'<tspan font-size="75%" baseline-shift="sub">'+s+'</tspan>';
+function fmt(v,n=3){if(Math.abs(v)<.5*10**(-n))v=0;let s=v.toFixed(n);if(n)s=s.replace(/\.?0+$/,"");return s.replace(".",",").replace("-","−")}
+function num(v,n=3){if(v===0)return "0";if(Math.abs(v)>=1e5||Math.abs(v)<.0005){let e=Math.floor(Math.log10(Math.abs(v)));return fmt(v/10**e,2)+" · 10<sup>"+String(e).replace("-","−")+"</sup>"}return fmt(v,n)}
+function parse(s){let q=String(s).trim().replace(",",".").replace("−","-");if(!q||!/^[-+]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][-+]?\d+)?$/.test(q))throw Error("Ungültige Zahl");let x=Number(q);if(!Number.isFinite(x))throw Error("Ungültige Zahl");return x}
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1]],scale=(a,r)=>[a[0]*r,a[1]*r],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],abs2=a=>a[0]*a[0]+a[1]*a[1],abs=a=>Math.hypot(a[0],a[1]),div=(a,b)=>scale([a[0]*b[0]+a[1]*b[1],a[1]*b[0]-a[0]*b[1]],1/abs2(b));
+function info(p){let k=p.angle>=90?0:.25*Math.cos(p.angle*Math.PI/180)/(1+(p.distance/3)**2)**1.5,M=k*Math.sqrt(L1*L2),c2=1/((2*Math.PI*p.f0*1e6)**2*L2);return {k,M,c2,totalCycles:WINDOW*(p.mode===MODES[1]?p.sequence.length:1)}}
+function solve(p=DEFAULT,bit=0){let z=info(p),RL=p.load*(bit?2:1),z2=[R2+RL,W*L2-1/(W*z.c2)],I1=[p.active?I1RMS:0,0],Uind=mul([0,-W*z.M],I1),I2=div(Uind,z2),Zref=div([(W*z.M)**2,0],z2),U1=mul(add([R1,W*L1-1/(W*C1)],Zref),I1),UL=scale(I2,RL);return {I1,I2,Uind,U1,UL,PL:abs2(I2)*RL,P1:abs2(I1)*R1,P2:abs2(I2)*R2,Psource:U1[0]*I1[0]+U1[1]*I1[1],Zref,RL}}
+function wave(z,cycles){return Math.SQRT2*(z[0]*Math.cos(2*Math.PI*cycles)-z[1]*Math.sin(2*Math.PI*cycles))}
+function samples(p,count){let a=solve(p,0).Psource,b=solve(p,1).Psource,contrast=Math.abs(a-b),bits=p.sequence.slice(0,count),vals=[...bits].map(q=>solve(p,Number(q)).Psource),read=(!p.active||contrast<1e-12)?"–".repeat(bits.length):vals.map(v=>Math.abs(v-a)<Math.abs(v-b)?"0":"1").join("");return {vals,read,contrast}}
+function local(p,cycles){if(p.mode===MODES[0])return {j:0,t:Math.min(WINDOW,cycles),completed:0};let j=Math.min(p.sequence.length-1,Math.floor(cycles/WINDOW));return {j,t:Math.min(WINDOW,Math.max(0,cycles-j*WINDOW)),completed:Math.min(p.sequence.length,Math.floor((cycles+1e-10)/WINDOW))}}
+let p={...DEFAULT},cycles=0,tempo=1,running=false,paused=false,last=0,raf=0,lastDraw=0;const keys=["distance","angle","f0","load","tempo"],geos={};
+function row(k,lab,aria){return '<div class="row"><label for="'+k+'-field">'+lab+'</label><input id="'+k+'-range" type="range" aria-label="'+aria+' Schieberegler"><input id="'+k+'-field" type="text" inputmode="decimal" aria-label="'+aria+' als Zahl"></div>'}
+$("parameters").innerHTML=[["distance","<i>d</i> / cm","Modellabstand"],["angle","<i>θ</i> / °","Winkel"],["f0","<i>f</i><sub>0,2</sub> / MHz","Empfänger-Eigenfrequenz"],["load","<i>R</i><sub>L</sub> / Ω","Lastwiderstand"],["tempo","Tempo ×","Wiedergabetempo"]].map(x=>row(...x)).join("");
+function value(k){return k==="tempo"?tempo:p[k]}
+function setStatus(s){$("status").textContent=s}
+function sync(){for(const k of keys){let range=$(k+"-range"),field=$(k+"-field"),lim=LIMITS[k],v=value(k);range.min=lim[0];range.max=lim[1];range.step="any";range.value=v;if(document.activeElement!==field)field.value=fmt(v)}let mod=p.mode===MODES[1];$("modulate").checked=mod;$("active").checked=p.active;$("sequence").value=p.sequence;$("seqRow").hidden=!mod;$("noteEnergy").hidden=mod;$("noteMod").hidden=!mod;$("decoded").hidden=!mod;$("powerLegend").hidden=mod;$("modLegend").hidden=!mod;$("lowTitle").textContent=mod?"Lastmodulation · Rücksignal":"Leistungsbilanz · Mittelwerte";$("play").textContent=running?"Pause":paused?"Weiter":"Start"}
+function stop(){running=false;if(raf)cancelAnimationFrame(raf);raf=0}
+function rewind(){stop();cycles=0;paused=false;last=performance.now();setStatus("Bereit. Start: Zeitlupe der HF-Schwingung.");sync();render()}
+function advance(now){if(running)cycles=Math.min(info(p).totalCycles,cycles+Math.min(.2,Math.max(0,(now-last)/1000))*tempo*CYCLES_PER_SECOND);last=now}
+function frame(now){raf=0;if(!running)return;advance(now);if(cycles>=info(p).totalCycles){stop();paused=false;setStatus("Versuch beendet. Start wiederholt den Versuch.");sync()}if(!running||now-lastDraw>=55){lastDraw=now;render()}if(running)raf=requestAnimationFrame(frame)}
+function roundEven(x){let f=Math.floor(x),frac=x-f;if(Math.abs(frac-.5)<1e-10)return f%2===0?f:f+1;return Math.round(x)}
+function setParameter(k,v){let [lo,hi,step]=LIMITS[k];if(!Number.isFinite(v)||v<lo||v>hi)throw Error("Ungültige Eingabe");v=k==="f0"&&Math.abs(v-13.56)<1e-9?13.56:Number((roundEven(v/step)*step).toFixed(6));if(k==="tempo"){tempo=v;sync();return}if(p[k]!==v){p={...p,[k]:v};rewind()}else sync()}
+for(const k of keys){let r=$(k+"-range"),f=$(k+"-field");r.addEventListener("input",()=>setParameter(k,Number(r.value)));const commit=()=>{try{setParameter(k,parse(f.value))}catch(e){setStatus("Ungültige Eingabe: Bitte einen Wert im Reglerbereich wählen.")}f.value=fmt(value(k));sync()};f.addEventListener("change",commit);f.addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();commit();f.blur()}})}
+$("modulate").addEventListener("change",e=>{p={...p,mode:e.target.checked?MODES[1]:MODES[0]};rewind()});$("active").addEventListener("change",e=>{p={...p,active:e.target.checked};rewind()});$("sequence").addEventListener("change",e=>{p={...p,sequence:e.target.value};rewind()});
+$("resonance").addEventListener("click",()=>setParameter("f0",13.56));$("rewind").addEventListener("click",rewind);
+$("reset").addEventListener("click",()=>{p={...DEFAULT};tempo=1;document.activeElement?.blur();rewind()});
+$("play").addEventListener("click",()=>{if(cycles>=info(p).totalCycles)rewind();if(running){advance(performance.now());stop();paused=true;setStatus("Simulation pausiert.");sync();render()}else{running=true;paused=false;last=performance.now();setStatus("HF-Zeitlupe läuft.");sync();raf=requestAnimationFrame(frame)}});
+const line=(x,y,x2,y2,c=GRID,w=1,dash="",extra="")=>'<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+w+'" '+(dash?'stroke-dasharray="'+dash+'"':'')+' '+extra+'/>';
+const circle=(x,y,r,c,stroke="none",w=1,extra="")=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="'+stroke+'" stroke-width="'+w+'" '+extra+'/>';
+const rect=(x,y,w,h,fill,stroke="none",sw=1,extra="")=>'<rect x="'+x+'" y="'+y+'" width="'+Math.max(0,w)+'" height="'+Math.max(0,h)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+sw+'" '+extra+'/>';
+const txt=(x,y,s,c=INK,size=12,anchor="middle",extra="")=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'" '+extra+'>'+s+'</text>';
+const path=(d,c,w=1.6,dash="",extra="")=>'<path d="'+d+'" stroke="'+c+'" fill="none" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" '+(dash?'stroke-dasharray="'+dash+'"':'')+' '+extra+'/>';
+function poly(points){return points.map((a,i)=>(i?"L":"M")+a[0].toFixed(2)+" "+a[1].toFixed(2)).join(" ")}
+function size(svg){let r=svg.getBoundingClientRect(),w=Math.max(50,Math.round(r.width)),h=Math.max(50,Math.round(r.height));svg.setAttribute("viewBox","0 0 "+w+" "+h);return [w,h]}
+function arrow(x,y,x2,y2,c,w=1.5){let a=Math.atan2(y2-y,x2-x),l=7;return line(x,y,x2,y2,c,w)+'<path d="M'+x2+' '+y2+' L'+(x2-l*Math.cos(a-.48))+' '+(y2-l*Math.sin(a-.48))+' L'+(x2-l*Math.cos(a+.48))+' '+(y2-l*Math.sin(a+.48))+' Z" fill="'+c+'"/>'}
+function ticks(min,max,count=5){let raw=(max-min)/count,pow=10**Math.floor(Math.log10(raw)),n=raw/pow,step=(n<=1?1:n<=2?2:n<=2.5?2.5:n<=5?5:10)*pow;let out=[];for(let i=Math.ceil(min/step-1e-10);i*step<=max+1e-10;i++)out.push(i*step);return out}
+function grid(svg,id,minX,maxX,minY,maxY,xLabel,yLabel,xt=true){
+ let [w,h]=size(svg),small=w<350,fs=small?10:12,l=small?40:48,r=12,top=8,b=34,gw=Math.max(10,w-l-r),gh=Math.max(10,h-top-b),X=x=>l+(x-minX)/(maxX-minX)*gw,Y=y=>top+(maxY-y)/(maxY-minY)*gh;
+ geos[id]={w,h,l,r,top,b,gw,gh,minX,maxX,minY,maxY,X,Y};let html=rect(l,top,gw,gh,"#fff",BORDER);
+ for(const y of ticks(minY,maxY,4))html+=line(l,Y(y),l+gw,Y(y),Math.abs(y)<1e-12?MUTED:GRID,.8)+txt(l-7,Y(y)+4,fmt(y,Math.abs(maxY-minY)<.1?4:2),INK,fs,"end");
+ if(xt)for(const x of ticks(minX,maxX,small?4:5))html+=line(X(x),top,X(x),top+gh,GRID,.8)+txt(X(x),top+gh+13,fmt(x,2),INK,fs);
+ html+=txt(11,top+gh/2,yLabel,INK,fs,"middle",'transform="rotate(-90 11 '+(top+gh/2)+')"')+txt(l+gw/2,h-7,xLabel,INK,fs,"middle",'data-axis-x="1"');
+ return {html,X,Y,w,h,top,l,gw,gh,fs};
+}
+function drawCircuit(s,bit){
+ let svg=$("circuit"),[w,h]=size(svg),fs=w<500?10:12,sx=(w-14)/12.1,sy=(h-6)/4.2,X=x=>7+x*sx,Y=y=>h-3-y*sy;
+ const L=(x,y,xx,yy,c=INK,lw=1.5)=>line(X(x),Y(y),X(xx),Y(yy),c,lw);
+ const T=(x,y,v,c=INK,size=fs,ha="middle")=>txt(X(x),Y(y)+3,v,c,size,ha);
+ const A=(x,y,xx,yy,c=BLUE,lw=1.6)=>arrow(X(x),Y(y),X(xx),Y(yy),c,lw);
+ const R=(x1,y1,x2,y2)=>rect(X(x1),Y(y2),X(x2)-X(x1),Y(y1)-Y(y2),"#fff",INK,1.4);
+ let html="",lx=3,rx=7.7+.18*p.distance;
+ for(const [x,side] of [[lx,-1],[rx,1]]){let outer=x+2.25*side,mid=(x+outer)/2;
+  html+=L(x,3,x,2.7)+L(x,1.3,x,.92)+L(x,.92,mid-.13*side,.92)+L(mid+.13*side,.92,outer,.92)+L(mid-.13,.72,mid-.13,1.12)+L(mid+.13,.72,mid+.13,1.12);
+  if(side<0)html+=L(outer,3,mid-.34,3)+L(mid+.34,3,x,3)+R(mid-.34,2.88,mid+.34,3.12)+T(mid,2.63,mi("R")+sub("1"),MUTED,fs-1);
+  else html+=L(outer,3,x,3);
+  html+=path(poly(Array.from({length:101},(_,i)=>[X(x+.13*Math.sin(8*Math.PI*i/100)),Y(2.7-1.4*i/100)])),INK,1.6)+L(outer,.92,outer,1.55)+L(outer,2.35,outer,3);
+  html+=T(mid,.5,mi("C")+sub(side<0?"1":"2"))+T(x+.28*side,side<0?2:1.58,mi("L")+sub(side<0?"1":"2"),INK,fs,side<0?"end":"start");
+  if(side<0){let cr=Math.min(.39*sx,.39*sy);html+=line(X(outer),Y(2.35),X(outer),Y(1.95)-cr,INK,1.5,"",'data-source-connect="upper"')+line(X(outer),Y(1.95)+cr,X(outer),Y(1.55),INK,1.5,"",'data-source-connect="lower"');html+=circle(X(outer),Y(1.95),cr,"#fff",INK,1.4)+path(poly(Array.from({length:51},(_,i)=>{let q=i/50;return [X(outer)+cr*.68*(2*q-1),Y(1.95)+cr*.33*Math.sin(2*Math.PI*q)]})),BLUE,1.2);html+=T(mid,3.45,p.active?"Sender (aktiv)":"Sender aus",BLUE,fs+1)+T(outer+.47,1.95,mi("I")+sub("1"),BLUE,fs,"start")}
+  else{html+=R(outer-.17,1.55,outer+.17,2.35)+T(outer-.27,2.63,mi("R")+sub("2")+"+"+(bit?"2":"")+mi("R")+sub("L"),INK,fs-1,"end")+T(mid,3.45,"Passiver Empfänger",GREEN,fs+1)}
+ }
+ let z=info(p),col=p.active&&z.k>0?BLUE:"#aab9c4",cx=(lx+rx)/2,theta=p.angle*Math.PI/180;
+ html+=A(lx+.35,2.28,rx-.35,2.28,col,1.8)+T(cx,2.70,mi("M")+" · induktive Kopplung",col,fs)+T(cx,1.82,mi("d")+" = "+fmt(p.distance,1)+" cm",MUTED,fs-1)+A(cx-.75,1.17,cx+.02,1.17,MUTED,1.2)+A(cx-.75,1.17,cx-.75+.77*Math.cos(theta),1.17+.77*Math.sin(theta),GREEN,1.4)+T(cx+.24,1.02,mi("θ")+" = "+fmt(p.angle,0)+"°",MUTED,fs-1,"start");
+ const brightness=Math.min(1,Math.sqrt(s.PL/.105)),led="rgb(255,"+Math.round(255*(.95-.68*brightness))+","+Math.round(255*(.91-.68*brightness))+")";html+=circle(X(rx+2.03),Y(.42),Math.min(.30*sx,.30*sy),led,RED,1.2,'data-led="'+brightness+'"')+T(rx+2.03,.42,"LED",INK,fs-2);
+ svg.innerHTML=html;
+}
+function drawHF(s,t){
+ let full=WINDOW/F*1e9,n=Math.max(2,Math.floor(t*100)+1),xx=Array.from({length:n},(_,i)=>t*i/(n-1)),imax=Math.max(I1RMS,abs(s.I2))*Math.SQRT2*1e3*1.15,umax=Math.max(.05,abs(s.Uind),abs(s.UL))*Math.SQRT2*1.15;
+ let g=grid($("currents"),"currents",0,full,-imax,imax,mi("t")+sub("HF")+" / ns",mi("I")+" / mA");
+ $("currents").innerHTML=g.html+path(poly(xx.map(x=>[g.X(x/F*1e9),g.Y(wave(s.I1,x)*1e3)])),BLUE,1.9,"",'data-curve="I1"')+path(poly(xx.map(x=>[g.X(x/F*1e9),g.Y(wave(s.I2,x)*1e3)])),GREEN,1.9,"",'data-curve="I2"');
+ g=grid($("voltages"),"voltages",0,full,-umax,umax,mi("t")+sub("HF")+" / ns",mi("U")+" / V");
+ $("voltages").innerHTML=g.html+path(poly(xx.map(x=>[g.X(x/F*1e9),g.Y(wave(s.Uind,x))])),PURPLE,1.9,"",'data-curve="Uind"')+path(poly(xx.map(x=>[g.X(x/F*1e9),g.Y(wave(s.UL,x))])),ORANGE,1.9,"",'data-curve="UL"');
+}
+function drawPower(s){
+ let svg=$("low"),[w,h]=size(svg),l=65,r=14,top=9,b=28,gw=w-l-r,gh=h-top-b,max=Math.max(2.5,s.Psource*1e3*1.12),X=x=>l+x/max*gw,fs=w<500?10:12,y1=top+gh*.25,y2=top+gh*.75,bh=Math.min(23,gh*.28);
+ let html=rect(l,top,gw,gh,"#fff",BORDER);
+ for(const x of ticks(0,max,5))html+=line(X(x),top,X(x),top+gh,GRID,.8)+txt(X(x),top+gh+13,fmt(x,2),INK,fs);
+ html+=txt(l-6,y1+4,"Quelle",MUTED,fs,"end")+txt(l-6,y2+4,"Abgabe",MUTED,fs,"end")+txt(l+gw/2,h-2,mi("P")+" / mW",INK,fs)+rect(l,y1-bh/2,X(s.Psource*1e3)-l,bh,BLUE,"none",1,'data-power="source"');
+ let start=0;for(const [v,col,name] of [[s.P1,MUTED,"P1"],[s.P2,PURPLE,"P2"],[s.PL,GREEN,"PL"]]){html+=rect(X(start),y2-bh/2,X(start+v*1e3)-X(start),bh,col,"none",1,'data-power="'+name+'"');start+=v*1e3}
+ svg.innerHTML=html;geos.low={w,h,max,X};
+}
+function drawMod(j,completed){
+ let sample=samples(p,completed),all0=solve(p,0).Psource*1e3,all1=solve(p,1).Psource*1e3,span=Math.max(.005,Math.abs(all0-all1)),lo=Math.min(all0,all1)-.2*span,hi=Math.max(all0,all1)+.6*span,g=grid($("low"),"low",0,p.sequence.length,lo,hi,"Abschnitt der Beispielfolge",mi("P")+sub("Quelle")+" / mW",false),X=g.X,Y=g.Y;
+ let h=g.html+rect(X(j),g.top,X(j+1)-X(j),g.gh,"#eaf2fa","none",1,'opacity=".65"')+line(X(0),Y(all0),X(p.sequence.length),Y(all0),MUTED,1,"5 3",'data-level="0"')+line(X(0),Y(all1),X(p.sequence.length),Y(all1),GREEN,1,"5 3",'data-level="1"');
+ if(sample.contrast>=1e-12&&p.active){let y0=Y(all0),y1=Y(all1),close=Math.abs(y0-y1)<12;h+=txt(X(p.sequence.length)-3,y0-3,"0",MUTED,g.fs-1,"end")+txt(X(p.sequence.length)-3,y1+(close?g.fs+2:-3),"1",GREEN,g.fs-1,"end")}
+ sample.vals.forEach((v,i)=>{h+=line(X(i+.12),Y(v*1e3),X(i+.88),Y(v*1e3),BLUE,2.5,"",'data-bit="'+i+'"')+txt(X(i+.5),Y(hi-.08*(hi-lo))+3,sample.read[i],sample.read[i]==="–"?MUTED:GREEN,g.fs)});
+ for(let i=0;i<p.sequence.length;i++)h+=txt(X(i+.5),g.top+g.gh+13,String(i+1),INK,g.fs);
+ $("low").innerHTML=h;$("decoded").textContent="Erkannt: "+(sample.read||"–");$("modMeaning").textContent=(!p.active||sample.contrast<1e-12)?"Kein unterscheidbares Signal am Sender.":"Empfänger schaltet; Sender erkennt die Leistungsänderung.";
+}
+function render(){
+ let z=info(p),q=local(p,cycles),bit=p.mode===MODES[1]?Number(p.sequence[q.j]):0,s=solve(p,bit);
+ $("readout").innerHTML="<i>f</i> = 13,56 MHz &nbsp; <i>k</i> = "+num(z.k)+"<br><i>M</i> = "+num(z.M*1e6)+" µH<br><i>U</i><sub>ind,eff</sub> = "+num(abs(s.Uind))+" V<br><i>I</i><sub>2,eff</sub> = "+num(abs(s.I2)*1e3)+" mA<br><i>P</i><sub>L</sub> = "+num(s.PL*1e3)+" mW &nbsp; <i>P</i><sub>Quelle</sub> = "+num(s.Psource*1e3)+" mW";
+ drawCircuit(s,bit);drawHF(s,q.t);if(p.mode===MODES[1])drawMod(q.j,q.completed);else drawPower(s);
+}
+new ResizeObserver(()=>render()).observe(document.querySelector(".right"));
+window.EW10={model:{info,solve,wave,samples,local},snapshot:()=>({p:{...p},cycles,tempo,running,paused}),current:()=>{let q=local(p,cycles);return {...q,bit:p.mode===MODES[1]?Number(p.sequence[q.j]):0}},geometry:id=>geos[id]};
+sync();render();
+</script></body></html>

@@ -1,0 +1,427 @@
+[
+  {
+    "name": "Eigenständiger Offline-Start und Startwerte",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Standardansicht: Lastmodulation und Beispielfolge vollständig ausgeblendet",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Geschlossener Senderschaltkreis (Quellenanschlüsse)",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine zukünftigen HF-Kurven",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Grafische Leistungsbilanz: Quelle und gestapelte Abgabe gleich lang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Python-Parität 324 Kombinationen × 11 Ergebnisgrößen plus 4 Parameterwerte",
+    "passed": true,
+    "details": "1.4210854715202004e-14"
+  },
+  {
+    "name": "Unabhängige gekoppelte Kirchhoff-Matrix 324 Kombinationen",
+    "passed": true,
+    "details": "2.4260811130817042e-14"
+  },
+  {
+    "name": "Numerische HF-Wirkleistungsquadratur und Bilanz 324 Kombinationen",
+    "passed": true,
+    "details": "5.551115123125783e-17"
+  },
+  {
+    "name": "HF-Rekonstruktion 10368 Momentanwerte",
+    "passed": true,
+    "details": "3.276045700917463e-15"
+  },
+  {
+    "name": "Ideal erkannte Beispielfolge und Kontrast gegen Python",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitbasis an Bitgrenzen gegen Python",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Abstand direkt synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Winkel direkt synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Abstimmung direkt synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Last direkt synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tempo direkt synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültige Eingabe abgefangen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Regler distance synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Regler angle synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Regler f0 synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Regler load synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Regler tempo synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Exakt 13,56 MHz",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Reale HF-Animation und progressive Kurven",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Pause hält die Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tempoänderung lässt Zeit unverändert",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Fortsetzen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sender aus: Lastleistung null und Neustart",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sender wieder ein",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Orthogonale Spulen: keine Kopplung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Verstimmung reduziert Lastleistung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zum Anfang behält Parameter",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Optionaler Lastmodulationsbereich sichtbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Verständliche Erklärung: frei erfundene Bits, beide Lasten, Rückinformation, kein Protokoll",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tatsächlich gezeichnete Last1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Beispielfolge gewählt und Last0",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Echter Ablauf über Bitgrenze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Beispielfolge vollständig erkannt, Versuch stoppt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Kein Leistungskontrast bei entkoppelten Spulen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Abwählen blendet Zusatzbereich und Beispielfolge aus, stellt Leistungsbilanz her",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Versuchsende stoppt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Start nach Ende beginnt neu",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständiger Reset, Zusatz ausgeblendet",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1920×1080 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1920×1080 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1920×1080 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1920×1080 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1920×1080 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1920×1080 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1920×1080 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1920×1080 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1366×768 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1366×768 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1366×768 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1366×768 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1366×768 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1366×768 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1366×768 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1366×768 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1024×768 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1024×768 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1024×768 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1024×768 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1024×768 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1024×768 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1024×768 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1024×768 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1000×660 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1000×660 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1000×660 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1000×660 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1000×660 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1000×660 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 1000×660 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 1000×660 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 390×844 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 390×844 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 390×844 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 390×844 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 390×844 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 390×844 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Energie 390×844 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout Lastmodulation 390×844 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine JavaScript-/Konsolenfehler",
+    "passed": true,
+    "details": "[[], []]"
+  },
+  {
+    "name": "Keine Netzwerkzugriffe",
+    "passed": true,
+    "details": "{'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html10/simulation.html'}"
+  }
+]
