@@ -1,0 +1,11 @@
+test_energy (__main__.ModelTests.test_energy) ... ok
+test_orthogonality (__main__.ModelTests.test_orthogonality) ... ok
+test_periods (__main__.ModelTests.test_periods) ... ok
+test_phase (__main__.ModelTests.test_phase) ... ok
+test_vacuum (__main__.ModelTests.test_vacuum) ... ok
+test_water (__main__.ModelTests.test_water) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.022s
+
+OK

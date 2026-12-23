@@ -1,0 +1,36 @@
+OK Startwerte und Vakuum 
+OK E- und B-Kurven synchron und orthogonal 
+OK Startzeit Kurven noch ohne Zukunft 
+OK Poynting-Pfeil bei negativen Feldwerten +x 
+OK Zeitsprung und Nullpunkt am Messort 
+OK Positive Feldprojektionen am Messort 
+OK Zeitkurve endet bei tatsächlicher Zeit 
+OK Frequenz-Regler synchron und normierte Phase erhalten 
+OK Permittivität und Geschwindigkeit 
+OK Permeabilitäts-Regler synchron 
+OK Amplitude 
+OK Ungültige Eingabe verworfen 
+OK Obergrenze 
+OK Wasser-Modell, Frequenz gleich, λ/λ0=1/9 
+OK Vakuum- und Mediumkurven separat 
+OK Messort verschoben 
+OK Messort per Diagrammklick 
+OK Zeitsprung per Diagrammklick 
+OK Poynting auch am rechten Messort 
+OK Tempo synchron 
+OK Anfang behält Einstellungen 
+OK Echte Wiedergabe mit Zeitlupe (0.944812425000066, 0.944812425000066)
+OK Pause hält die Zeit 
+OK Zeitfenster drei Perioden 
+OK Wiederanlauf am Ende 
+OK 3D-Mausrotation tatsächlich bedienbar 
+OK 3D-Drehung bleibt bei Aktualisierung erhalten 
+OK 3D-Ansicht zurücksetzen 
+OK Vakuum-Preset 
+OK Vollständiger Reset 
+OK Bedienelemente sichtbar 1000×660 
+OK Legenden ohne Achsenüberlappung 1000×660 
+OK Bedienelemente sichtbar 1920×1080 
+OK Legenden ohne Achsenüberlappung 1920×1080 
+OK Keine Callbackfehler []
+FINAL 35 / 35

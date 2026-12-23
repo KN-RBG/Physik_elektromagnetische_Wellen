@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Startwerte und Vakuum",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "E- und B-Kurven synchron und orthogonal",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startzeit Kurven noch ohne Zukunft",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Poynting-Pfeil bei negativen Feldwerten +x",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitsprung und Nullpunkt am Messort",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Positive Feldprojektionen am Messort",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitkurve endet bei tatsächlicher Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Frequenz-Regler synchron und normierte Phase erhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Permittivität und Geschwindigkeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Permeabilitäts-Regler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Amplitude",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültige Eingabe verworfen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Obergrenze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Wasser-Modell, Frequenz gleich, λ/λ0=1/9",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vakuum- und Mediumkurven separat",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Messort verschoben",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Messort per Diagrammklick",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitsprung per Diagrammklick",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Poynting auch am rechten Messort",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tempo synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Anfang behält Einstellungen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Echte Wiedergabe mit Zeitlupe",
+    "passed": true,
+    "details": "(0.944812425000066, 0.944812425000066)"
+  },
+  {
+    "name": "Pause hält die Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitfenster drei Perioden",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Wiederanlauf am Ende",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "3D-Mausrotation tatsächlich bedienbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "3D-Drehung bleibt bei Aktualisierung erhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "3D-Ansicht zurücksetzen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vakuum-Preset",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Bedienelemente sichtbar 1000×660",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Legenden ohne Achsenüberlappung 1000×660",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Bedienelemente sichtbar 1920×1080",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Legenden ohne Achsenüberlappung 1920×1080",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Callbackfehler",
+    "passed": true,
+    "details": "[]"
+  }
+]
