@@ -1,0 +1,133 @@
+OK Autonomer Start aus lokaler Datei bei Offline-Browser
+OK Startwerte Faraday
+OK Beide Zeitdiagramme sichtbar
+OK Layout 1366×768 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1366×768 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1366×768 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1366×768 DPR 1: SVG-Beschriftungen vollständig
+OK Faraday/Ampère Python-Parität, unabhängige Integrale, Achse, Rand, Signale
+TEMPORAL {"cases": 7128, "python": 0.0, "independent": 1.6769698190635182e-16, "loop": 2.7755575615628914e-17}
+OK Elektrischer Gauß-Fluss einschließlich Singularität und Null-Ladung
+OK Coulomb-Feld Python-Parität und Singularität
+ELEKTRISCH {"flux_cases": 48, "field_cases": 1350, "relative": 8.150295052961625e-14}
+OK Kugelmagnet exaktes Innen-/Außenfeld, Umpolung und Nullfeld
+OK Magnetische Normalkomponente und Halbkugelfluss Python-Parität
+OK Unabhängige numerische Integration der Browser-Normalkomponente: Nettokugelfluss null, Halbkugelfluss
+INTEGRAL {"cases": 20, "net_Wb": 0.0, "half_relative": 3.655435761773518e-05}
+OK Vier analytische Pfade geschlossen, gespiegelt acht; Feldtangenten und Geometrie
+MAGNETISCH {"field_cases": 1172, "normal_flux_cases": 6020, "field_error_T": 0, "normal_error_T": 1.0842021724855044e-19, "flux_error_Wb": 0.0, "line_error_m": 2.0816681711721685e-16, "min_tangent": 0.9999999998779793}
+OK Direkte Feldamplitude ohne Quantisierung
+OK Bereichsbegrenzung statt Absturz
+OK Ungültige Eingabe abgefangen
+OK Konturradius-Regler Home
+OK Konturradius-Regler synchron
+OK Faraday Viertelperiode: Punktzeichen und kein Wirbelfeld
+OK Faraday Dreiviertelperiode: Kreuzzeichen und kein Wirbelfeld
+OK Faraday Nulldurchgang: axial null, Wirbel im Uhrzeigersinn
+OK Faraday halbe Periode: Wirbel gegen Uhrzeigersinn
+OK Frequenzänderung erhält normierte Phase
+OK Konstantes B-Feld: kein elektrisches Wirbelfeld
+OK Rampe: Feld null, Änderung vorhanden
+OK Rampe am Knick: rechtsseitige Ableitung null
+OK Reale Animation und progressiver Kurvenaufbau
+OK Pause hält Phase
+OK Tempoänderung bewahrt Phase
+OK Anfang behält Einstellungen
+OK Automatisches Ende
+OK Startwerte Faraday
+OK Ampère-Modus, richtige Anfangswerte und Achsschnitt
+OK Ampère positives E: untere Platte positiv, B-Wirbel null
+OK Ampère negatives E: obere Platte positiv
+OK Ampère Start: Spaltenfeld null, positiver Verschiebungsstrom
+OK Konstantes E: kein Verschiebungsstrom, B-Wirbel null
+OK Elektrischer Modus: statische Controls
+OK Dipol-Singularität angezeigt
+OK Dipol beide Ladungen: Fluss null
+OK Dipol negativer Fluss
+OK Statischer Reset
+OK Magnetmodus: acht geschlossene Pfade und N oben
+OK Alle acht Pfade schließen geometrisch
+OK Innenfluss bei kleiner Gauß-Kugel
+OK Magnetumpolung kehrt alle Pfeile und Pole um
+OK Magnetisches Nullfeld ohne Linien und Pole
+OK Magnetischer Reset
+OK Layout 1024×768 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1024×768 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1024×768 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1024×768 DPR 1: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 1 1024×768 DPR 1
+OK Layout 1024×768 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1024×768 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1024×768 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1024×768 DPR 1: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 2 1024×768 DPR 1
+OK Layout 1024×768 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1024×768 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1024×768 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1024×768 DPR 1: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 3 1024×768 DPR 1
+OK Layout 1024×768 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1024×768 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1024×768 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1024×768 DPR 1: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 4 1024×768 DPR 1
+OK Layout 1920×1080 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1920×1080 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1920×1080 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1920×1080 DPR 1: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 1 1920×1080 DPR 1
+OK Layout 1920×1080 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1920×1080 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1920×1080 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1920×1080 DPR 1: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 2 1920×1080 DPR 1
+OK Layout 1920×1080 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1920×1080 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1920×1080 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1920×1080 DPR 1: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 3 1920×1080 DPR 1
+OK Layout 1920×1080 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1920×1080 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1920×1080 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1920×1080 DPR 1: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 4 1920×1080 DPR 1
+OK Layout 1366×768 DPR 1.25: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1366×768 DPR 1.25: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1366×768 DPR 1.25: alles ohne vertikales Scrollen
+OK Layout 1366×768 DPR 1.25: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 2 1366×768 DPR 1.25
+OK Layout 1366×768 DPR 1.25: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1366×768 DPR 1.25: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1366×768 DPR 1.25: alles ohne vertikales Scrollen
+OK Layout 1366×768 DPR 1.25: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 4 1366×768 DPR 1.25
+OK Layout 1280×720 DPR 1.5: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1280×720 DPR 1.5: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1280×720 DPR 1.5: alles ohne vertikales Scrollen
+OK Layout 1280×720 DPR 1.5: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 2 1280×720 DPR 1.5
+OK Layout 1280×720 DPR 1.5: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1280×720 DPR 1.5: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1280×720 DPR 1.5: alles ohne vertikales Scrollen
+OK Layout 1280×720 DPR 1.5: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 3 1280×720 DPR 1.5
+OK Layout 1024×768 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1024×768 DPR 2: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1024×768 DPR 2: alles ohne vertikales Scrollen
+OK Layout 1024×768 DPR 2: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 2 1024×768 DPR 2
+OK Layout 1024×768 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1024×768 DPR 2: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1024×768 DPR 2: alles ohne vertikales Scrollen
+OK Layout 1024×768 DPR 2: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 4 1024×768 DPR 2
+OK Layout 390×844 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 390×844 DPR 2: Hinweise/Messwerte innerhalb der Karten
+OK Layout 390×844 DPR 2: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 3 390×844 DPR 2
+OK Layout 390×844 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 390×844 DPR 2: Hinweise/Messwerte innerhalb der Karten
+OK Layout 390×844 DPR 2: SVG-Beschriftungen vollständig
+OK Darstellung/Geometrie Modus 4 390×844 DPR 2
+OK Keine externen Ressourcen oder JavaScript-Fehler
+RESULT 128/128

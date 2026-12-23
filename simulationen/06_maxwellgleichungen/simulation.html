@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06 – Zeitlich veränderliche Felder und Maxwellgleichungen | Physik Kursstufe</title>
+<style>
+:root{font:15px/1.35 Arial,"DejaVu Sans",sans-serif;color:#253946;background:#f5f7fa;--ink:#253946;--navy:#193c58;--blue:#246da3;--green:#21815e;--red:#c83d42;--muted:#6e8492;--grid:#d9e3eb;--border:#d4dfe8}*{box-sizing:border-box}body{margin:0}header{background:#193c58;color:white;padding:.55rem clamp(.8rem,2.7vw,2rem) .6rem}header a{color:#c5eafa;font-size:.81rem}h1{font-size:clamp(1.3rem,2vw,1.8rem);line-height:1.16;margin:.18rem 0 0;font-weight:650}header small{font-size:.77rem}main{max-width:1600px;margin:.6rem auto;padding:0 .85rem}button,select,input{font:inherit;color:inherit}button{border:1px solid #afc2d0;background:#eef5fa;border-radius:5px;padding:.4rem .55rem;cursor:pointer;line-height:1.25}button:hover:not(:disabled){background:#dcebf4}button.primary{color:white;background:#1759a7;border-color:#1759a7}button.primary:hover{background:#124a8b}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #1759a7;outline-offset:2px}input[type=range]{accent-color:#1759a7;width:100%;margin:0;min-width:0}input[type=text],select{border:1px solid #afc2d0;border-radius:4px;padding:.23rem .36rem;background:white;min-width:0}input[type=text]{text-align:right;width:100%;font-variant-numeric:tabular-nums}i{font-style:italic;font-weight:normal}sub,sup{font-size:.72em;line-height:0}sub{vertical-align:-.28em}sup{vertical-align:.48em}.vec{display:inline-block;position:relative;font-style:italic;line-height:1.15}.vec:before{content:"";position:absolute;left:0;right:0;top:-.12em;border-top:1px solid}.vec:after{content:"";position:absolute;right:0;top:-.23em;width:.22em;height:.22em;border-top:1px solid;border-right:1px solid;transform:rotate(45deg)}.panel{background:white;border:1px solid var(--border);border-radius:8px;min-width:0;padding:.6rem .75rem;display:flex;flex-direction:column;gap:.32rem}h2{font-size:1.03rem;line-height:1.25;margin:0;color:var(--navy);font-weight:bold}.experiment{display:grid;grid-template-columns:minmax(265px,24fr) minmax(0,76fr);gap:.65rem;align-items:stretch;min-height:0}.col{display:flex;flex-direction:column;gap:.65rem;min-width:0;min-height:0}.grow{flex:1;min-height:0}.row{display:grid;grid-template-columns:minmax(0,1fr) 4.7rem;align-items:center;gap:.18rem .45rem;margin:.11rem 0}.row label{grid-column:1/-1}.buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.3rem;margin-top:.18rem}.buttons.single{grid-template-columns:1fr}.hint{font-size:.82rem;color:var(--muted);margin:0;line-height:1.35}.read{font-variant-numeric:tabular-nums;line-height:1.45}.law{font-size:1.15rem;color:var(--navy);margin:.35rem 0 .4rem}.measure{margin:.25rem 0;line-height:1.45}.explain{margin:.3rem 0;line-height:1.45}.graphic{display:block;width:100%;height:0;min-height:120px;flex:1}.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1.22fr) minmax(0,1fr);gap:.65rem;min-height:0}.plots .panel{min-height:0}.plots h2{font-size:.95rem}.mode{width:100%;font-size:.95rem}footer{margin-top:.45rem;background:#e6eef4;color:var(--muted);padding:.35rem .6rem;font-size:.79rem;min-height:2rem}svg text{user-select:none;pointer-events:none}svg{overflow:hidden}[hidden]{display:none!important}.green{color:var(--green)}.blue{color:var(--blue)}.red{color:var(--red)}
+@media(min-width:861px) and (max-height:850px){:root{font-size:14px}header{padding:.35rem 1rem}main{margin:.4rem auto}.panel{padding:.4rem .65rem;gap:.24rem}.experiment,.col,.plots{gap:.45rem}.graphic{min-height:110px}.row{margin:.06rem 0}.buttons{margin-top:.12rem}.hint{font-size:.77rem;line-height:1.3}button{padding:.3rem .35rem}footer{margin-top:.3rem}}
+@media(min-width:861px) and (min-height:681px){body{height:100vh;display:flex;flex-direction:column}header{flex:none}main{display:flex;flex-direction:column;flex:1;min-height:0;width:100%}.experiment{flex:1;min-height:0}footer{flex:none}}
+@media(min-width:861px) and (max-height:680px){.graphic{height:230px;flex:none}}
+@media(max-width:860px){.experiment{grid-template-columns:1fr}.graphic{height:265px;flex:none}.plots{grid-template-rows:auto;gap:.45rem}.grow{flex:none}}
+@media(max-width:540px){main{padding:0 .45rem}.panel{padding:.55rem}.plots{grid-template-columns:1fr}.buttons button{font-size:.86rem}.graphic{height:250px}.law{font-size:1rem}}
+</style></head>
+<body>
+<header><a href="https://kn-rbg.github.io/Physik_Simulationen/" rel="noopener">← Physik-Simulationen</a><h1>06 – Zeitlich veränderliche Felder und Maxwellgleichungen</h1><small>Kursstufe JG1/JG2 · Elektromagnetische Wellen · Vier idealisierte Feldmodelle</small></header>
+<main><section class="experiment">
+<div class="col">
+<section class="panel"><h2>Maxwellgleichung</h2><select id="mode" class="mode" aria-label="Maxwellgleichung"></select><label id="arrLabel" for="arr">Anordnung</label><select id="arr"><option>Einzelladung</option><option>Dipol</option></select><label id="signalLabel" for="signal">Zeitlicher Verlauf</label><select id="signal"><option>Sinus</option><option>Konstant</option><option>Lineare Rampe</option></select></section>
+<section class="panel"><h2>Versuchsparameter</h2><div id="parameters"></div><div id="staticButtons" class="buttons single"><button id="staticReset">Startwerte</button></div><div id="animation"><h2>Animation</h2><div id="animControls"></div><div class="buttons"><button id="play" class="primary">Start</button><button id="rewind">Anfang</button><button id="reset">Startwerte</button></div><p class="hint">Tempo 1: 5 s je Periode. 100 % entspricht einer Periode.</p></div></section>
+<section class="panel grow"><h2>Modellhinweis</h2><p id="info" class="hint green"></p></section>
+</div>
+<section class="plots">
+<section class="panel"><h2 id="titleA"></h2><svg id="field" class="graphic" role="img" aria-label="Feldschnitt und Messkontur"></svg></section>
+<section class="panel"><h2 id="titleB">Gesetz und Messwerte</h2><div id="measure"></div><svg id="capacitor" class="graphic" role="img" aria-label="Kondensator im Achsschnitt" hidden></svg></section>
+<section class="panel"><h2 id="titleC"></h2><svg id="plotC" class="graphic" role="img" aria-label="Messkurve"></svg></section>
+<section class="panel"><h2 id="titleD"></h2><div id="interpretation"></div><svg id="plotD" class="graphic" role="img" aria-label="Wirbelfeld-Zeitdiagramm" hidden></svg></section>
+</section>
+</section><footer id="status" role="status">Bereit · Vier idealisierte Feldmodelle, kein vollständiger Maxwell-Feldlöser.</footer></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),EPS0=8.8541878128e-12,MU0=4*Math.PI*1e-7,BLUE="#246da3",RED="#c83d42",GREEN="#21815e",INK="#253946",GRAY="#6e8492",NAVY="#16384d",GRID="#d9e3eb",BORDER="#d4dfe8";
+const MODES=["1 · Elektrische Quellen","2 · Magnetische Feldlinien","3 · Induktionsgesetz","4 · Verschiebungsstrom"],SIGNALS=["Sinus","Konstant","Lineare Rampe"];
+const PARAMS=[
+ [["q","Ladung","q","nC",-20,20,.5,10],["r","Kugelradius","r","cm",2,28,.5,10]],
+ [["b","Innenfeld","B<sub>0</sub>","mT",-10,10,.5,5],["r","Kugelradius","r","cm",2,24,.5,12]],
+ [["a","Feldamplitude","B<sub>0</sub>","mT",0,100,1,50],["f","Frequenz","f","Hz",.1,3,.1,1],["R","Feldradius","R","cm",3,15,.5,10],["r","Konturradius","r","cm",1,25,.5,12]],
+ [["a","Feldamplitude","E<sub>0</sub>","kV/m",0,200,2,100],["f","Frequenz","f","kHz",.1,20,.1,5],["R","Plattenradius","R","cm",3,15,.5,10],["r","Konturradius","r","cm",1,25,.5,12]]
+];
+const ANIM=[["pos","Zeitfortschritt","","%",0,200,.5,0],["speed","Wiedergabetempo","","×",.25,2,.25,1]];
+const MAGNET_RADIUS=.055,MAGNET_LINES=[.095,.145,.205,.27];
+function fmt(v,d=3){if(!Number.isFinite(v))return "—";if(Math.abs(v)<5e-14)v=0;return Number(v.toFixed(d)).toString().replace(".",",").replace("-","−")}
+function sci(v,d=3){if(!Number.isFinite(v))return "undefiniert";if(v===0)return "0";let e=Math.floor(Math.log10(Math.abs(v)));return e>=-2&&e<=3?fmt(v,d):fmt(v/10**e,d)+" · 10<sup>"+fmt(e,0)+"</sup>"}
+function parse(s){s=String(s).trim().replaceAll("−","-").replaceAll(",",".");if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(s)||!Number.isFinite(Number(s)))throw Error("Ungültige Eingabe");return Number(s)}
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v)),roundEven=q=>{const a=Math.floor(q);return q-a===.5?a+(a%2):Math.round(q)};
+function defaultParams(mode){return Object.fromEntries(PARAMS[mode].map(x=>[x[0],x[7]]))}
+function temporal(a,f,c,signal){if(signal===0){let s=Math.sin(2*Math.PI*c),d=Math.cos(2*Math.PI*c);return [a*(Math.abs(s)<1e-14?0:s),a*2*Math.PI*f*(Math.abs(d)<1e-14?0:d)]}if(signal===1)return [a,0];return [a*(2*clamp(c,0,1)-1),c>=0&&c<1?2*a*f:0]}
+function loopArea(r,R){return Math.PI*Math.min(r,R)**2}
+function loopFactor(r,R){if(r<0||R<=0)throw Error("Radius");return r===0?0:Math.min(r,R)**2/(2*r)}
+function faraday(a,f,r,R,c,s){let [B,dB]=temporal(a,f,c,s);return [B,dB,-dB*loopFactor(r,R),-dB*loopArea(r,R)]}
+function ampere(a,f,r,R,c,s){let [E,dE]=temporal(a,f,c,s),ID=EPS0*dE*Math.PI*R**2,IDr=EPS0*dE*loopArea(r,R),B=MU0*EPS0*dE*loopFactor(r,R);return [E,dE,B,ID,IDr]}
+function gaussCharge(q,positions,cx,r){let t=0;for(let i=0;i<q.length;i++){if(q[i]===0)continue;let d=Math.abs(positions[i]-cx);if(Math.abs(d-r)<=1e-10)return NaN;if(d<r)t+=q[i]}return t}
+function electricField(x,z,positions,charges){let ex=0,ez=0;for(let i=0;i<positions.length;i++){let dx=x-positions[i],rr=dx**2+z**2;if(rr<1e-10)return [NaN,NaN];let f=charges[i]/(4*Math.PI*EPS0)/rr**1.5;ex+=f*dx;ez+=f*z}return [ex,ez]}
+function magneticField(x,z,B0,a=MAGNET_RADIUS){let rr=x*x+z*z;if(rr<=a*a)return [0,B0];let M=B0*a**3/2,den=rr**2.5;return [3*M*x*z/den,M*(2*z*z-x*x)/den]}
+function magneticNormal(theta,r,B0,a=MAGNET_RADIUS){return B0*(r<=a?1:(a/r)**3)*Math.cos(theta)}
+function magneticHemisphereFlux(r,B0,a=MAGNET_RADIUS){return Math.PI*r*r*B0*(r<=a?1:(a/r)**3)}
+function seq(a,b,n){return Array.from({length:n},(_,i)=>a+(b-a)*i/(n-1))}
+function magneticClosedLine(L,a=MAGNET_RADIUS,n=241){if(L<=a)throw Error("exterior equatorial crossing must exceed magnet radius");let t0=Math.asin(Math.sqrt(a/L)),th=seq(t0,Math.PI-t0,n),rad=th.map(t=>L*Math.sin(t)**2),x=rad.map((r,i)=>r*Math.sin(th[i])),z=rad.map((r,i)=>r*Math.cos(th[i])),xc=a*Math.sin(t0),zc=a*Math.cos(t0);x[0]=x[n-1]=xc;z[0]=zc;z[n-1]=-zc;for(let v of seq(-zc,zc,61).slice(1)){x.push(xc);z.push(v)}x[x.length-1]=xc;z[z.length-1]=zc;return [x,z,n]}
+let mode=2,p=defaultParams(mode),signal=0,dipole=false,cycles=0,running=false,speed=1,last=performance.now(),raf=0,invalid=false;
+function value(k){return k==="pos"?cycles*100:k==="speed"?speed:p[k]}
+function specs(){return [...PARAMS[mode],...(mode>=2?ANIM:[])]}
+function row(x){let [k,desc,sym,unit,lo,hi,st]=x,v=value(k);return '<div class="row"><label id="'+k+'-label" for="'+k+'-range">'+desc+(sym?' <i>'+sym+'</i>':'')+' / '+unit+'</label><input id="'+k+'-range" type="range" min="'+lo+'" max="'+hi+'" step="any" value="'+v+'" aria-labelledby="'+k+'-label"><input id="'+k+'-field" type="text" inputmode="decimal" value="'+fmt(v)+'" aria-labelledby="'+k+'-label"></div>'}
+for(let [n,label] of MODES.entries())$("mode").insertAdjacentHTML("beforeend",'<option value="'+n+'">'+label+'</option>');
+function syncTime(){if(mode<2)return;$("pos-range").value=cycles*100;$("pos-field").value=fmt(cycles*100,1)}
+function buildControls(){$("mode").value=mode;$("arrLabel").hidden=$("arr").hidden=mode!==0;$("arr").value=dipole?"Dipol":"Einzelladung";$("signalLabel").hidden=$("signal").hidden=mode<2;$("signal").value=SIGNALS[signal];$("animation").hidden=mode<2;$("staticButtons").hidden=mode>=2;$("parameters").innerHTML=PARAMS[mode].map(row).join("");$("animControls").innerHTML=mode>=2?ANIM.map(row).join(""):"";
+ for(let x of specs()){let [k,,,unit,lo,hi,st]=x,range=$(k+"-range"),field=$(k+"-field");
+ range.addEventListener("input",()=>change(k,clamp(lo+roundEven((Number(range.value)-lo)/st)*st,lo,hi)));
+ range.addEventListener("keydown",ev=>{let v=Number(range.value);if(["ArrowLeft","ArrowDown","ArrowRight","ArrowUp","Home","End","PageUp","PageDown"].includes(ev.key)){ev.preventDefault();let delta=ev.key==="ArrowLeft"||ev.key==="ArrowDown"?-st:ev.key==="ArrowRight"||ev.key==="ArrowUp"?st:ev.key==="PageDown"?-10*st:10*st;change(k,ev.key==="Home"?lo:ev.key==="End"?hi:clamp(lo+roundEven((v+delta-lo)/st)*st,lo,hi))}});
+ field.addEventListener("change",()=>commit(k,lo,hi));field.addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();commit(k,lo,hi)}})
+ }$("play").textContent=running?"Pause":"Start";
+}
+function commit(k,lo,hi){try{let v=clamp(parse($(k+"-field").value),lo,hi);if(Math.abs(v-value(k))<=1e-12){$(k+"-field").value=fmt(v);return}change(k,v)}catch(e){$(k+"-field").value=fmt(value(k));invalid=true;$("info").textContent="Ungültige Eingabe – letzter gültiger Wert bleibt."}}
+function change(k,v){invalid=false;$(k+"-range").value=v;$(k+"-field").value=fmt(v);if(k==="pos"){stop();cycles=v/100}else if(k==="speed")speed=v;else p[k]=v;draw()}
+function stop(){running=false;if(raf)cancelAnimationFrame(raf);raf=0;$("play").textContent="Start"}
+function reset(){invalid=false;stop();cycles=0;speed=1;signal=0;dipole=false;p=defaultParams(mode);buildControls();draw()}
+function rewind(){invalid=false;stop();cycles=0;syncTime();draw()}
+function toggle(){invalid=false;if(running){stop();syncTime();draw();return}if(cycles>=2)cycles=0;running=true;last=performance.now();$("play").textContent="Pause";syncTime();draw();raf=requestAnimationFrame(tick)}
+let prevDraw=0;function tick(now){raf=0;if(!running)return;cycles=Math.min(2,cycles+(now-last)/1000*speed/5);last=now;if(now-prevDraw>=65||cycles>=2){syncTime();draw();prevDraw=now}if(cycles>=2)stop();else raf=requestAnimationFrame(tick)}
+$("mode").addEventListener("change",()=>{mode=Number($("mode").value);reset()});$("arr").addEventListener("change",()=>{dipole=$("arr").value==="Dipol";invalid=false;draw()});$("signal").addEventListener("change",()=>{signal=SIGNALS.indexOf($("signal").value);rewind()});$("reset").addEventListener("click",reset);$("staticReset").addEventListener("click",reset);$("rewind").addEventListener("click",rewind);$("play").addEventListener("click",toggle);
+const v=s=>'<span class="vec">'+s+'</span>',itH=s=>'<i>'+s+'</i>',subH=s=>'<sub>'+s+'</sub>';
+const laws=[()=> '∇ · '+v("E")+' = <i>ρ</i>/<i>ε</i><sub>0</sub>',()=> '∇ · '+v("B")+' = 0',()=> '∇ × '+v("E")+' = −∂'+v("B")+'/∂<i>t</i>',()=> '∇ × '+v("B")+' = <i>μ</i><sub>0</sub>'+v("j")+' + <i>μ</i><sub>0</sub><i>ε</i><sub>0</sub> ∂'+v("E")+'/∂<i>t</i>'];
+function textPanel(lines){$("titleB").textContent="Gesetz und Messwerte";$("capacitor").setAttribute("hidden","");$("measure").innerHTML='<p class="law">'+laws[mode]()+'</p>'+lines.map(([s,c])=>'<p class="measure '+(c||"")+'">'+s+'</p>').join("")}
+function interpretation(lines){$("titleD").textContent="Deutung";$("plotD").setAttribute("hidden","");$("interpretation").hidden=false;$("interpretation").innerHTML=lines.map(s=>'<p class="explain">'+s+'</p>').join("")}
+function dims(svg){return [Math.max(100,svg.clientWidth),Math.max(100,svg.clientHeight)]}
+function txt(x,y,s,c=GRAY,size=11,anchor="middle",extra=""){return '<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+c+'" text-anchor="'+anchor+'" '+extra+'>'+s+'</text>'}
+function it(s){return '<tspan font-style="italic">'+s+'</tspan>'}
+function sub(s){return '<tspan baseline-shift="sub" font-size="9">'+s+'</tspan>'}
+function line(a,b,c=INK,w=1.5,dash=""){return '<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round" '+(dash?'stroke-dasharray="'+dash+'"':'')+'/>'}
+function path(points,c=INK,w=1.5,dash="",fill="none"){return '<path d="'+points.map((a,i)=>(i?'L':'M')+a[0].toFixed(2)+' '+a[1].toFixed(2)).join(' ')+'" fill="'+fill+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linejoin="round" stroke-linecap="round" '+(dash?'stroke-dasharray="'+dash+'"':'')+'/>'}
+function circle(x,y,r,fill="none",stroke=INK,sw=1,dash=""){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+sw+'" '+(dash?'stroke-dasharray="'+dash+'"':'')+'/>'}
+function arrow(a,b,c,w=1.5){let dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy);if(l<.3)return "";let h=Math.min(7,l*.48),q=h*.45,ux=dx/l,uy=dy/l,base=[b[0]-h*ux,b[1]-h*uy];return line(a,base,c,w)+'<polygon points="'+b.join(',')+' '+[base[0]-q*uy,base[1]+q*ux].join(',')+' '+[base[0]+q*uy,base[1]-q*ux].join(',')+'" fill="'+c+'"/>'}
+function marker(x,y,r,sign,c,kind="field"){let s=circle(x,y,r,"none",c,1.05);if(sign>0)s+=circle(x,y,r*.25,c,c,0);else {let d=r*.56;s+=line([x-d,y-d],[x+d,y+d],c,1.05)+line([x-d,y+d],[x+d,y-d],c,1.05)}return '<g class="axial-marker" data-kind="'+kind+'" data-direction="'+(sign>0?"out":"in")+'">'+s+'</g>'}
+function niceStep(span,n){const raw=span/n,e=10**Math.floor(Math.log10(raw));return ([1,2,2.5,5,10].find(a=>a*e>=raw)||10)*e}
+function ticks(lo,hi,n){let step=niceStep(hi-lo,n),a=[];for(let x=Math.ceil((lo-1e-12)/step)*step;x<=hi+1e-10;x+=step){a.push(Math.abs(x)<1e-14?0:x);if(a.length>50)break}return a}
+function graphBase(svg,xlo,xhi,ylo,yhi,xlabel,ylabel,equal=false){let [w,h]=dims(svg),l=47,r=w-16,t=12,b=h-34;if(equal){let scale=Math.min((r-l)/(xhi-xlo),(b-t)/(yhi-ylo)),neww=scale*(xhi-xlo),newh=scale*(yhi-ylo);l+=(r-l-neww)/2;r=l+neww;t+=(b-t-newh)/2;b=t+newh}
+ let X=x=>l+(x-xlo)/(xhi-xlo)*(r-l),Y=y=>b-(y-ylo)/(yhi-ylo)*(b-t);svg.setAttribute("viewBox","0 0 "+w+" "+h);let s="";
+ for(let y of ticks(ylo,yhi,4))s+=line([l,Y(y)],[r,Y(y)],GRID,.8)+txt(l-7,Y(y)+4,fmt(y,3),INK,10,"end");
+ for(let x of ticks(xlo,xhi,5))s+=line([X(x),t],[X(x),b],GRID,.8)+txt(X(x),b+14,fmt(x,3),INK,10);
+ s+=line([l,t],[l,b],"#a7b6c3")+line([l,b],[r,b],"#a7b6c3")+txt((l+r)/2,b+28,xlabel,INK,12)+txt(l-34,(t+b)/2,ylabel,INK,11,"middle",'transform="rotate(-90 '+(l-34)+' '+((t+b)/2)+')"');
+ return {w,h,l,r,t,b,X,Y,s,scale:(r-l)/(xhi-xlo)}
+}
+function drawElectric(){
+ $("titleA").textContent="E-Feld · Kugelschnitt";$("titleC").textContent="Fluss durch Gauß-Kugel";
+ let q=p.q*1e-9,r=p.r/100,pos=dipole?[.08,-.08]:[0],charges=dipole?[q,-q]:[q],cx=pos[0],Q=gaussCharge(charges,pos,cx,r),flux=Q/EPS0,svg=$("field"),g=graphBase(svg,-28,dipole?38:28,-28,28,it("x")+" / cm",it("z")+" / cm",true),{X,Y,scale}=g,s=g.s;
+ s+='<defs><clipPath id="electricClip"><rect x="'+g.l+'" y="'+g.t+'" width="'+(g.r-g.l)+'" height="'+(g.b-g.t)+'"/></clipPath></defs><g clip-path="url(#electricClip)">';for(let x of seq(-.27,.27,15))for(let z of seq(-.27,.27,15)){let [ex,ez]=electricField(x,z,pos,charges),m=Math.hypot(ex,ez);if(m>0&&Number.isFinite(m)){let a=Math.sqrt(Math.min(m,30000)/30000)*5.88;let X0=X(x*100),Y0=Y(z*100);s+=arrow([X0,Y0],[X(x*100+ex/m*a),Y(z*100+ez/m*a)],RED,1)}}
+ s+="</g>";s+=circle(X(cx*100),Y(0),r*100*scale,"none",GREEN,1.8,"5 4");for(let i=0;i<pos.length;i++){let c=charges[i]>0?RED:charges[i]<0?BLUE:GRAY;s+=circle(X(pos[i]*100),Y(0),7,c,c,0)+txt(X(pos[i]*100),Y(0)+4,charges[i]>0?"+":charges[i]<0?"−":"0","white",12,"middle",'font-weight="bold"')}
+ svg.innerHTML=s;svg.dataset.mode=mode;svg.dataset.charge=Q;svg.dataset.flux=flux;svg.dataset.dipole=dipole;
+ textPanel([[ '∮ '+v("E")+' · d'+v("A")+' = <i>Q</i><sub>innen</sub>/<i>ε</i><sub>0</sub>'],['<i>Q</i><sub>innen</sub> = '+sci(Q*1e9)+' nC',"green"],['<i>Φ</i><sub>E</sub> = '+sci(flux)+' N m²/C',"red"],["Grüne Kontur: Schnitt der Gauß-Kugel.<br>Pfeile: Richtung, Länge komprimiert."]]);
+ let m=Math.max(1,Math.abs(q/EPS0)*1.12),a=graphBase($("plotC"),0,28,-m,m,it("r")+" / cm",it("Φ")+sub("E")+" / (N m²/C)"),t=a.s+line([a.l,a.Y(0)],[a.r,a.Y(0)],GRAY,.8)+line([a.X(p.r),a.t],[a.X(p.r),a.b],GREEN,1.2,"5 4");
+ if(dipole&&q!==0){let yy=q/EPS0;t+=path([[a.X(0),a.Y(yy)],[a.X(16),a.Y(yy)]],RED,2)+path([[a.X(16),a.Y(0)],[a.X(28),a.Y(0)]],RED,2)+circle(a.X(16),a.Y(yy),4,"white",RED,1.3)+circle(a.X(16),a.Y(0),4,"white",RED,1.3)}
+ else t+=path([[a.X(0),a.Y(flux)],[a.X(28),a.Y(flux)]],RED,2);
+ if(Number.isFinite(flux))t+=circle(a.X(p.r),a.Y(flux),4,GREEN,GREEN,0);
+ $("plotC").innerHTML=t;$("plotC").dataset.mode="flux";$("plotC").dataset.flux=flux;
+ interpretation(["Feldlinien: aus positiven Ladungen, in negative Ladungen.","Nettofluss: eingeschlossene Ladung, nicht lokale Feldstärke.",dipole?"Kugel um erste Ladung. Über 16 cm: beide Ladungen innen, Fluss null.":"Einzelladung im Inneren: Fluss unabhängig vom Kugelradius."]);
+ if(!invalid)$("info").textContent=Number.isFinite(Q)?"Statisches Modell · elektrischer Fluss ist vorzeichenbehaftet.":"Ladung auf der Kugeloberfläche: Fluss im idealen Punktmodell nicht definiert."
+}
+function drawMagnetic(){
+ $("titleA").textContent="B-Feld · Kugelmagnet";$("titleC").textContent="Normalkomponente";let r=p.r/100,B0=p.b*1e-3,lim=Math.max(14,p.r+2),g=graphBase($("field"),-28,28,-lim,lim,it("x")+" / cm",it("z")+" / cm",true),{X,Y,scale}=g,s=g.s+circle(X(0),Y(0),MAGNET_RADIUS*100*scale,"#e8edf0",GRAY,1.4);
+ if(B0!==0){let poles=B0>0?["N","S"]:["S","N"];s+=txt(X(0),Y(MAGNET_RADIUS*68)+4,poles[0],poles[0]==="N"?RED:BLUE,12,"middle",'font-weight="bold" data-pole="top"')+txt(X(0),Y(-MAGNET_RADIUS*68)+4,poles[1],poles[1]==="N"?RED:BLUE,12,"middle",'font-weight="bold" data-pole="bottom"');
+ for(let [i,L] of MAGNET_LINES.entries()){let [xx,zz,no]=magneticClosedLine(L);for(let side of [-1,1]){let coords=xx.map((x,j)=>[X(side*x*100),Y(zz[j]*100)]);s+='<g class="closed-line" data-equator="'+L+'" data-side="'+side+'">'+path(coords,BLUE,1.35).replace('" fill="none"',' Z" fill="none"')+"</g>";let indices=[Math.floor(no/2)];if(i===MAGNET_LINES.length-1)indices.push(no+Math.floor((xx.length-no)/2));for(let mid of indices){let j=mid-4,k=mid+4;if(B0<0)[j,k]=[k,j];s+='<g class="field-arrow" data-side="'+side+'" data-mid="'+mid+'" data-dy="'+(zz[k]-zz[j])+'">'+arrow(coords[j],coords[k],BLUE,1.4)+"</g>"}}}}
+ else s+=txt(X(0),Y(0)+4,it("B")+sub("0")+" = 0",GRAY,12);
+ s+=circle(X(0),Y(0),r*100*scale,"none",GREEN,1.8,"5 4");$("field").innerHTML=s;$("field").dataset.mode=mode;$("field").dataset.closedLines=$("field").querySelectorAll(".closed-line").length;$("field").dataset.b0=B0;
+ let phi=magneticHemisphereFlux(r,B0);
+ textPanel([['∮ '+v("B")+' · d'+v("A")+' = 0'],['<i>Φ</i><sub>oben</sub> = '+sci(phi*1e6)+' µWb',"blue"],['<i>Φ</i><sub>unten</sub> = '+sci(-phi*1e6)+' µWb',"blue"],["Summe: 0 · kein magnetischer Monopol.<br>Magnetisierte Kugel: innen homogen.","green"]]);
+ let bn=seq(0,180,301).map(t=>[t,magneticNormal(t*Math.PI/180,r,B0)*1e3]),max=Math.max(.001,...bn.map(x=>Math.abs(x[1])))*1.1,a=graphBase($("plotC"),0,180,-max,max,it("θ")+" / Grad",it("B")+sub("n")+" / mT"),t=a.s;
+ for(let [lo,hi,color] of [[0,90,B0>=0?BLUE:RED],[90,180,B0>=0?RED:BLUE]]){let points=bn.filter(x=>x[0]>=lo&&x[0]<=hi).map(x=>[a.X(x[0]),a.Y(x[1])]);points.unshift([a.X(lo),a.Y(0)]);points.push([a.X(hi),a.Y(0)]);t+='<g opacity=".18">'+path(points,"none",0,"",color)+"</g>"}
+ t+=path(bn.map(x=>[a.X(x[0]),a.Y(x[1])]),BLUE,2)+line([a.l,a.Y(0)],[a.r,a.Y(0)],GRAY,.8);$("plotC").innerHTML=t;$("plotC").dataset.mode="magnetic";$("plotC").dataset.phi=phi;
+ interpretation(["Grau: Kugelmagnet (Radius 5,5 cm). Gestrichelt: Gauß-Kugel.","Magnetische Feldlinien schließen sich. Keine Quellen oder Senken.","Oberer und unterer Halbkugelfluss: gleich groß, entgegengesetzt.","Nettofluss null, nicht überall Feld null."]);
+ if(!invalid)$("info").textContent="Statisches Modell · homogen magnetisierte Kugel. Feldlinien schließen sich durch den Magneten."
+}
+function plotCircles(axial,circ,R,r,ampereMode){let svg=$("field"),g=graphBase(svg,-28,28,-28,28,it("x")+" / cm",it("y")+" / cm",true),{X,Y,scale}=g,ac=ampereMode?RED:BLUE,cc=ampereMode?BLUE:RED,s=g.s+'<g opacity=".11">'+circle(X(0),Y(0),R*scale,ac,ac,1.4)+"</g>"+circle(X(0),Y(0),R*scale,"none",ac,1.5);
+ if(Math.abs(axial)>1e-14){let count=R<5?1:R<8?3:5,mr=Math.max(.9,Math.min(1.15,R*.105)),coords=count===1?[0]:seq(-R*.75,R*.75,count);for(let x of coords)for(let y of coords)if(Math.hypot(x,y)+mr<R)s+=marker(X(x),Y(y),mr*scale,Math.sign(axial),ac)}
+ let sign=Math.sign(circ);if(sign)for(let rad of [...new Set([Math.max(2,R*.5),R*1.35,r])].sort((a,b)=>a-b)){if(rad>27)continue;s+=circle(X(0),Y(0),rad*scale,"none",cc,1.3);for(let ang of [.55,2.1,3.55,5.1]){let end=ang+sign*.17;s+='<g class="circulation-arrow" data-direction="'+(sign>0?"ccw":"cw")+'">'+arrow([X(rad*Math.cos(ang)),Y(rad*Math.sin(ang))],[X(rad*Math.cos(end)),Y(rad*Math.sin(end))],cc,1.5)+"</g>"}}
+ s+=circle(X(0),Y(0),r*scale,"none",GREEN,1.6,"5 4");
+ // Dedicated legend outside the field region, with true geometric symbols.
+ let yy=g.t+12,xx=g.l+7;s+='<rect x="'+(g.l+2)+'" y="'+(g.t+1)+'" width="'+(g.r-g.l-4)+'" height="23" fill="white" opacity=".92"/>'+marker(xx+4,yy,5,1,GRAY,"legend")+txt(xx+13,yy+4,"aus Ebene",GRAY,10,"start")+marker(g.r-75,yy,5,-1,GRAY,"legend")+txt(g.r-66,yy+4,"in Ebene",GRAY,10,"start");
+ svg.innerHTML=s;svg.dataset.mode=mode;svg.dataset.axial=axial;svg.dataset.circ=circ;svg.dataset.markerCount=svg.querySelectorAll('.axial-marker[data-kind="field"]').length;
+}
+function trace(id,tt,vals,current,curval,color,label,yl,ms){let svg=$(id),mx=Math.max(...vals.map(v=>Math.abs(v)*1.12),Math.abs(curval)*1.12,mode===2?.02:.001),a=graphBase(svg,tt[0],tt.at(-1),-mx,mx,it("t")+" / "+(ms?"ms":"s"),yl),s=a.s+line([a.l,a.Y(0)],[a.r,a.Y(0)],GRAY,.7)+line([a.X(current),a.t],[a.X(current),a.b],GREEN,1,"4 4"),points=[];
+ for(let i=0;i<tt.length;i++)if(tt[i]<=current+1e-12)points.push([a.X(tt[i]),a.Y(vals[i])]);
+ if(!points.length||Math.abs(tt[Math.max(0,points.length-1)]-current)>1e-12)points.push([a.X(current),a.Y(curval)]);
+ if(points.length)s+=path(points,color,2);s+=circle(a.X(current),a.Y(curval),3.7,color,color,0);
+ s+='<rect x="'+(a.r-66)+'" y="'+(a.t+3)+'" width="64" height="20" rx="3" fill="white" stroke="'+BORDER+'"/>'+line([a.r-61,a.t+13],[a.r-43,a.t+13],color,2)+txt(a.r-37,a.t+17,label,INK,11,"start");
+ svg.innerHTML=s;svg.dataset.mode="trace";svg.dataset.points=points.length;svg.dataset.time=current;svg.dataset.value=curval
+}
+function capacitor(E,ID,IDr,dE){$("titleB").textContent="Kondensator · Achsschnitt";$("measure").innerHTML='<p class="law">'+laws[3]()+'</p><p class="measure">∮ '+v("B")+' · d'+v("l")+' = <i>μ</i><sub>0</sub><i>I</i><sub>D</sub>(<i>r</i>)</p><p class="measure blue"><i>I</i><sub>L</sub> = <i>I</i><sub>D,gesamt</sub> = '+sci(ID*1e3)+' mA</p>';
+ let svg=$("capacitor");svg.removeAttribute("hidden");let [w,h]=dims(svg),X=x=>w/2+x*w*.33,Y=y=>h*.43-y*h*.51,s="";svg.setAttribute("viewBox","0 0 "+w+" "+h);
+ for(let y of [-.39,.10]){let pos=(y<0)===(E>0),c=Math.abs(E)<1e-12?GRAY:pos?RED:BLUE;s+=line([X(-.50),Y(y)],[X(.50),Y(y)],c,5);if(Math.abs(E)>=1e-12)s+=txt(X(.6),Y(y)+4,pos?"+":"−",c,14)}
+ for(let [y1,y2] of [[-.39,-.61],[.10,.32]]){s+=line([X(0),Y(y1)],[X(0),Y(y2)],INK,2);if(Math.abs(ID)>1e-14){let m=(y1+y2)/2,d=.09*Math.sign(ID);s+=arrow([X(0),Y(m-d)],[X(0),Y(m+d)],BLUE,2)}}
+ if(Math.abs(E)>1e-12)for(let x of [-.38,-.20,.20,.38]){let d=.17*Math.sign(E);s+=arrow([X(x),Y(-.145-d)],[X(x),Y(-.145+d)],RED,1.5)}
+ svg.innerHTML=s;svg.dataset.e=E;svg.dataset.id=ID;svg.dataset.plates=E===0?"zero":E>0?"bottom-positive":"top-positive";
+ $("measure").insertAdjacentHTML("beforeend",'<p class="measure blue"><i>I</i><sub>D</sub>(<i>r</i>) = '+sci(IDr*1e3)+' mA</p><p class="measure red">d<i>E</i><sub>z</sub>/d<i>t</i> = '+sci(dE)+' V/(m s)</p>');
+}
+function drawTemporal(){
+ let am=mode===3,f=p.f*(am?1000:1),a=p.a*(am?1000:.001),R=p.R/100,r=p.r/100,cc=seq(0,2,401),tt=cc.map(c=>c/f*(am?1000:1)),ct=cycles/f*(am?1000:1),fn=am?ampere:faraday,z=fn(a,f,r,R,cycles,signal),vs=cc.map(c=>fn(a,f,r,R,c,signal));
+ $("titleA").textContent=am?"Querschnitt · E-Feld und magnetisches Wirbelfeld":"Querschnitt · B-Feld und elektrisches Wirbelfeld";$("titleC").textContent=am?"E-Feld im Plattenspalt":"Magnetfeld im Zylinder";$("titleD").textContent=am?"Magnetisches Wirbelfeld":"Elektrisches Wirbelfeld";$("interpretation").hidden=true;$("plotD").removeAttribute("hidden");
+ plotCircles(z[0],z[2],p.R,p.r,am);
+ if(am){capacitor(z[0],z[3],z[4],z[1]);trace("plotC",tt,vs.map(v=>v[0]/1000),ct,z[0]/1000,RED,it("E")+sub("z"),it("E")+sub("z")+" / (kV/m)",true);trace("plotD",tt,vs.map(v=>v[2]*1e9),ct,z[2]*1e9,BLUE,it("B")+sub("φ"),it("B")+sub("φ")+" / nT",true)}
+ else{textPanel([['∮ '+v("E")+' · d'+v("l")+' = −d<i>Φ</i><sub>B</sub>/d<i>t</i>'],['d<i>B</i><sub>z</sub>/d<i>t</i> = '+sci(z[1]*1e3)+' mT/s',"blue"],['<i>U</i><sub>ind</sub> = '+sci(z[3]*1000)+' mV',"red"],['<i>E</i><sub>φ</sub> = '+sci(z[2]*1000)+' mV/m',"red"],["Grüne Kontur: Messradius.","green"]]);trace("plotC",tt,vs.map(v=>v[0]*1000),ct,z[0]*1000,BLUE,it("B")+sub("z"),it("B")+sub("z")+" / mT",false);trace("plotD",tt,vs.map(v=>v[2]*1000),ct,z[2]*1000,RED,it("E")+sub("φ"),it("E")+sub("φ")+" / (mV/m)",false)}
+ let info=am?"Leitungsstrom in Zuleitungen, Verschiebungsstrom im Spalt. Gesamter Strom bei Kontur außerhalb der Platten.":"Positiver Umlauf: gegen Uhrzeigersinn. Minuszeichen: Lenz'sche Regel.";if(signal===2)info+=" Rampe: ab 100 % konstant (rechtsseitige Ableitung).";else if(signal===1)info+=" Konstantes Feld: Ableitungsterm null.";if(!invalid)$("info").textContent=info
+}
+function draw(){if(mode===0)drawElectric();else if(mode===1)drawMagnetic();else drawTemporal()}
+new ResizeObserver(draw).observe($("field"));new ResizeObserver(draw).observe($("plotC"));buildControls();draw();
+window.ew06={temporal,loopArea,loopFactor,faraday,ampere,gaussCharge,electricField,magneticField,magneticNormal,magneticHemisphereFlux,magneticClosedLine,snapshot:()=>({mode,p:{...p},signal,dipole,cycles,speed,running})};
+</script></body></html>
