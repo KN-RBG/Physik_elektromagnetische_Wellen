@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Startwerte und Sperrbereich",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Nur Symbol- und Spannungspfeil bei Sperre",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Grafik nach Initialisierung innerhalb Canvas",
+    "passed": true,
+    "details": "(np.float64(1028.2), 1060)"
+  },
+  {
+    "name": "Verstärker-Arbeitspunkt aktiv",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Fünf Pfeile bei Leitung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Stromrichtung B aufwärts, C und E abwärts",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Elektronenfluss kehrt drei Strompfeile um",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "npn-Schaltsymbol und Spannungsrichtung unverändert",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Schalten erreicht Sättigung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sperren schaltet Strom aus",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Eingang Dezimalkomma und Regler",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Basiswiderstand Eingabe",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Lastregler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Stromverstärkung Eingabe",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Versorgung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültige Eingabe verworfen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Untergrenze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Obergrenze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Kennlinie über 0–10 V",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Stromkennlinie anklickbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Spannungskennlinie anklickbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sättigung außerhalb Eingabebereich klar ausgewiesen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Schmaler aktiver Bereich wird automatisch gezoomt",
+    "passed": true,
+    "details": "(np.float64(0.6995199999999999), np.float64(0.70168))"
+  },
+  {
+    "name": "Bedienelemente sichtbar 1000×660",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Legende ohne Überlappung 1000×660",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Bedienelemente sichtbar 1920×1080",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Legende ohne Überlappung 1920×1080",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Auch bei unerreichbarer Sättigung alle Bedienelemente sichtbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Callbackfehler",
+    "passed": true,
+    "details": "[]"
+  }
+]
