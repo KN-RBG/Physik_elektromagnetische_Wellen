@@ -1,6 +1,6 @@
 # 10 – RFID und NFC
 
-**Status:** Python-Prototyp nach persönlicher Rückmeldung überarbeitet und erneut getestet; persönliche Freigabe ausstehend. HTML und Veröffentlichung stehen aus.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 ## Unterrichtsbezug
 
@@ -44,3 +44,5 @@ Selbsttest: `python rfid_nfc.py --test`. Unabhängiger Test mit SciPy: `python t
 - [Python-Prototyp](rfid_nfc.py)
 - [Testbericht](Testbericht.md), [PDF](tests/EW10_Testbericht.pdf)
 - [Energieübertragung](tests/EW10_Energie_1366x768.png), [entkoppelte Spulen](tests/EW10_Entkoppelt_1366x768.png), [Zusatz Lastmodulation](tests/EW10_Lastmodulation_1366x768.png), [Start der Zusatzdarstellung](tests/EW10_Lastmodulation_Start_1366x768.png), [kompaktes PC-Fenster](tests/EW10_Lastmodulation_1000x660.png)
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/10_rfid_nfc/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/10_rfid_nfc/rfid_nfc.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/10_rfid_nfc/rfid_nfc.py)

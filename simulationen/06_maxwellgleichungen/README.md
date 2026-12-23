@@ -1,6 +1,6 @@
 # EW06 – Zeitlich veränderliche Felder und Maxwellgleichungen
 
-**Entwicklungsstand:** Python-Prototyp zur persönlichen Prüfung, noch nicht zur HTML-Umsetzung oder offiziellen Veröffentlichung freigegeben.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Unterrichtskapitel Elektromagnetische Wellen, Kursstufe JG1/JG2, Skript 1.4 (PDF S. 29–31). Die vier Maxwellgleichungen werden in jeweils geeigneten idealisierten Teilmodellen sichtbar. Die zeitlichen Modelle bauen die Diagramme bis zum aktuellen Zeitpunkt auf; sie sind keine vollständigen gekoppelten Maxwell-Lösungen und zeigen noch keine Wellenausbreitung.
 
@@ -36,3 +36,5 @@ python test_gui.py
 ```
 
 Zweiter Befehl benötigt ein laufendes grafisches X11-Display (Pillow ImageGrab für Screenshots). Siehe `TESTBERICHT.md`, `model-tests.log`, `gui-tests.log` und Screenshots.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/06_maxwellgleichungen/maxwellgleichungen.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/maxwellgleichungen.py)

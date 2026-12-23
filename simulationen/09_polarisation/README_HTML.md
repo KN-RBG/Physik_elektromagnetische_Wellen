@@ -1,6 +1,6 @@
-# EW09 – HTML-Testversion: Polarisation elektromagnetischer Wellen
+# EW09 – HTML-Version: Polarisation elektromagnetischer Wellen
 
-**Entwicklungsstand:** Python persönlich freigegeben, HTML-Testversion zur persönlichen Prüfung, keine offizielle Veröffentlichung.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 [simulation.html](simulation.html) direkt im Browser öffnen; keine Installation und keine Netzverbindung erforderlich.
 
@@ -13,3 +13,5 @@
 Die beiden idealen Gitter werden als Einzeldurchgänge ohne Mehrfachreflexion modelliert. Änderungen der Winkel erhalten die Phase, berechnen aber das stationäre Modell neu, keine transiente Umschaltung. Die Wellenfelder sind grafisch relativ zur Einfallsamplitude normiert.
 
 [Testbericht](TESTBERICHT_HTML.md) · [Schrägansicht](tests/EW09_HTML_ZweiGitter_1366x768.png) · [Frontalansicht](tests/EW09_HTML_Frontal_1366x768.png)
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/09_polarisation/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/09_polarisation/polarisation.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/09_polarisation/polarisation.py)

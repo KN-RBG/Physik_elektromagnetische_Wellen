@@ -1,6 +1,6 @@
-# 11 – Amplituden- und Frequenzmodulation – HTML-Testversion (JG1/JG2)
+# 11 – Amplituden- und Frequenzmodulation – HTML-Version (JG1/JG2)
 
-**Status:** HTML getestet, persönliche HTML-/Veröffentlichungsfreigabe ausstehend.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Datei `simulation.html` lokal speichern und in einem modernen Browser öffnen. Keine Installation oder Netzwerkverbindung erforderlich. Nur bei Anklicken des Portal-Links wird ein Internetzugriff benötigt.
 
@@ -31,3 +31,5 @@ CHROMIUM_PATH=/pfad/zu/chromium python kapitel-em-wellen/html11/tests/test_html.
 ```
 
 Der Referenzcode liegt im benachbarten Python-Ordner bzw. kann unter `am_fm.py` oder dem ursprünglichen Dateinamen neben die HTML-Datei gelegt werden. Er wird bytegenau per SHA-256 überprüft. Weitere Informationen in TESTBERICHT_HTML.md.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/11_modulation/11_AM_FM.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/11_AM_FM.py)

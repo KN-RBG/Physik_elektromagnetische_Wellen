@@ -1,6 +1,6 @@
 # 07 – Ausbreitung elektromagnetischer Wellen
 
-**Entwicklungsstand:** Python getestet; persönliche Prüfung und Freigabe ausstehend. Noch keine HTML-Version und keine offizielle Veröffentlichung.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Grundlage: Unterrichtsskript *Elektromagnetische Wellen*, § 1.5 und 1.6 (PDF-Seiten 32–33).
 
@@ -41,3 +41,5 @@ python tests/test_gui.py  # grafische Oberfläche; mindestens 1920 × 1080 für 
 ```
 
 Siehe [TESTBERICHT.md](TESTBERICHT.md).
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/07_em_wellenausbreitung/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/07_em_wellenausbreitung/ausbreitung.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/07_em_wellenausbreitung/ausbreitung.py)

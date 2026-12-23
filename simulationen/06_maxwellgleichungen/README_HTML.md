@@ -1,6 +1,6 @@
-# EW06 – Zeitlich veränderliche Felder und Maxwellgleichungen (HTML-Testversion)
+# EW06 – Zeitlich veränderliche Felder und Maxwellgleichungen (HTML-Version)
 
-**Stand:** Python persönlich freigegeben; HTML-Testversion eigenständig lauffähig. Persönliche Veröffentlichungsfreigabe ausstehend.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Datei `simulation.html` lokal im Browser öffnen; keine Installation, aktive Netzwerkverbindung oder externe Bibliothek erforderlich. Die vollständigen vier Teilmodelle des freigegebenen Python-Prototyps sind erhalten. Die geometrischen axialen Punkt-/Kreuz-Zeichen sowie das korrigierte exakte Kugelmagnet-Modell sind enthalten.
 
@@ -23,10 +23,12 @@ Vier Maxwellgleichungen, Einzelladung/Dipol bzw. Sinus/Konstant/lineare Rampe. S
 
 HTML SHA-256: 88796aa290fab02462740bdbf8d845ba05b31fe57f1c8af74e867c7257c97fb6
 
-- [HTML-Testversion](simulation.html)
+- [HTML-Version](simulation.html)
 - [HTML-Testbericht](TESTBERICHT_HTML.md), [PDF](tests/EW06_HTML_Testbericht.pdf), [Testprotokoll](tests/html-tests.log)
 - [Faraday](tests/EW06_HTML_Faraday_1366x768.png), [Ampère-Maxwell](tests/EW06_HTML_Ampere_1366x768.png), [Dipol](tests/EW06_HTML_Dipol_1366x768.png), [Kugelmagnet](tests/EW06_HTML_Magnetisch_1366x768.png), [Umpolung](tests/EW06_HTML_Magnetisch_Umpolung_1366x768.png)
 
 Test reproduzieren: `python -m pip install playwright numpy matplotlib`, `python -m playwright install chromium`, `python tests/test_html.py` (optional CHROMIUM_EXECUTABLE für vorhandenes Chromium; --html, --python und --output).
 
-Keine offizielle Veröffentlichung und keine Änderung des zentralen Portals vorgenommen.
+Offizielle Veröffentlichung am 23.12.2026 freigegeben.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/06_maxwellgleichungen/maxwellgleichungen.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/maxwellgleichungen.py)

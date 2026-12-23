@@ -2,6 +2,8 @@
 
 Plan persönlich freigegeben am 23.12.2026. Grundlage: *Phy_Kurs_5std_G8 - 06_Elektromagnetische_Wellen_Lehrer_KI.pdf*, Kapitel 1.1–1.9 (Skriptseiten 1-1 bis 1-36; PDF 42 Seiten). Kursstufe JG1/JG2 (G8). 01 und 02 sind ausdrücklich Exkurse als Wiederholung; das Hauptthema beginnt mit 03. Das Lehrerskript bleibt privat.
 
+**Stand 23.12.2026:** Alle elf Simulationen (01/02 Exkurse, 03–11 Kernkapitel) persönlich freigegeben und offiziell veröffentlicht. [HTML und Python](README.md#unterrichtsreihenfolge).
+
 ## Unterrichtsreihenfolge
 
 | Nr. | Simulation | Skript | Didaktisches Ziel |

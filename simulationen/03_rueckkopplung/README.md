@@ -1,6 +1,6 @@
 # EW03 – Elektromagnetische Schwingungen durch Rückkopplung
 
-**Entwicklungsstand: Python entwickelt und getestet; persönliche Python-Freigabe ausstehend. Nicht veröffentlicht.**
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Bezug: Unterrichtsskript „Elektromagnetische Wellen“, § 1.1, PDF-Seiten 18–23 (Skriptseiten 1-12 bis 1-17), Meißnersche Rückkopplung und Dreipunktschaltung. Veranschaulichung der Überwindung von Schwingkreisdämpfung durch phasenrichtige Rückkopplungsimpulse.
 
@@ -19,4 +19,6 @@ Einstellbar: Induktivität, Kapazität, effektiver Verlustwiderstand, Rückkoppl
 
 Python 3 mit NumPy, Matplotlib, Pillow und Tkinter. Eigenständig lauffähige Python-Datei; Modellselbsttest: `python rueckkopplung.py --test`. Keine externe Datenversorgung.
 
-11/11 Modelltests, 40/40 tatsächliche Tk-GUI-Prüfgruppen und 12 unabhängige adaptive DOP853-Referenzfälle (49.164 Zeitpunkte) bestanden. Persönlicher Windows-Praxistest und HTML-Fassung ausstehend.
+11/11 Modelltests, 40/40 tatsächliche Tk-GUI-Prüfgruppen und 12 unabhängige adaptive DOP853-Referenzfälle (49.164 Zeitpunkte) bestanden. Die aktuelle HTML-Version ist freigegeben; ein nativer Windows-Test ist nicht durch den automatisierten Linux-Test abgedeckt.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/03_rueckkopplung/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/03_rueckkopplung/rueckkopplung.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/03_rueckkopplung/rueckkopplung.py)

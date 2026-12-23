@@ -1,6 +1,6 @@
-# 10 – RFID und NFC (HTML-Testversion)
+# 10 – RFID und NFC (HTML-Version)
 
-**Entwicklungsstand:** überarbeiteter Python-Prototyp persönlich freigegeben; HTML eigenständig getestet und zur persönlichen Prüfung bereit. Keine offizielle Veröffentlichung.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 [simulation.html](simulation.html) herunterladen und direkt per Doppelklick im Browser öffnen. HTML, CSS, SVG und JavaScript befinden sich in einer einzigen Datei ohne externe Bibliotheken. Für die Simulation ist keine Internetverbindung erforderlich. Der optionale Portal-Link ist für den lokalen Betrieb nicht erforderlich.
 
@@ -23,3 +23,5 @@ Der Quellwirkleistung entsprechen die Summe aus Senderverlust, Empfängerverlust
 Siehe [TESTBERICHT_HTML.md](TESTBERICHT_HTML.md) und [tests](tests/).
 
 Die zugrundeliegende Python-Datei bleibt unverändert. Persönliche Prüfung der HTML-Fassung steht aus.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/10_rfid_nfc/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/10_rfid_nfc/rfid_nfc.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/10_rfid_nfc/rfid_nfc.py)

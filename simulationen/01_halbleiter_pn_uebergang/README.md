@@ -1,6 +1,6 @@
 # 01 – Exkurs: Halbleiter und pn-Übergang
 
-**Status:** Überarbeiteter Python-Prototyp zur persönlichen Prüfung. HTML und Veröffentlichung stehen aus.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 ## Unterrichtsbezug
 
@@ -60,3 +60,5 @@ Selbsttest: `python halbleiter_pn_uebergang.py --test`. Unabhängige Prüfung mi
 - [Diodenkennlinie Durchlass](tests/EW01_pn_Durchlass_1366x768.png), [Sperrrichtung](tests/EW01_pn_Sperrrichtung_1366x768.png), [Gleichgewicht](tests/EW01_pn_Gleichgewicht_1366x768.png)
 - [Einweggleichrichter](tests/EW01_Gleichrichter_1366x768.png), [kompaktes PC-Fenster](tests/EW01_Gleichrichter_1000x660.png)
 - [Eigenleitung](tests/EW01_Eigenleitung_1366x768.png), [n-Dotierung](tests/EW01_n_Dotierung_1366x768.png), [p-Dotierung](tests/EW01_p_Dotierung_1366x768.png)
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/01_halbleiter_pn_uebergang/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/01_halbleiter_pn_uebergang/halbleiter_pn_uebergang.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/01_halbleiter_pn_uebergang/halbleiter_pn_uebergang.py)

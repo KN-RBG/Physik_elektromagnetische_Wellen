@@ -1,6 +1,6 @@
 # 02 – Exkurs: Der Transistor als Schalter und Verstärker
 
-**Entwicklungsstand:** Python nach persönlicher Rückmeldung überarbeitet; persönliche Prüfung und Freigabe ausstehend. Noch keine HTML-Version und keine offizielle Veröffentlichung.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Grundlage: Unterrichtsskript *Elektromagnetische Wellen*, § 1.1, PDF-Seiten 16–17 (Arbeitsblatt „Funktionsweise Transistor“); NPN-Bipolartransistor in Emitterschaltung.
 
@@ -47,3 +47,5 @@ python tests/test_gui.py  # grafische Sitzung
 - [Testbericht](TESTBERICHT.md).
 
 **Testergebnis:** 9/9 interne Modell-, 3/3 unabhängige Referenz- und 53/53 tatsächliche GUI-Prüfgruppen bestanden. Zwölf Bildschirmbelege (darunter zwei aktualisierte Aliasdateien) und fünf Fenstergrößen visuell überprüft. Persönlicher Windows-Praxistest steht aus.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/02_transistor/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/02_transistor/transistor.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/02_transistor/transistor.py)

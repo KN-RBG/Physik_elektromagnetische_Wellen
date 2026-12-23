@@ -1,6 +1,6 @@
-# 05 – Hertzscher Dipol: Ladungs- und Stromverteilung – HTML-Testversion
+# 05 – Hertzscher Dipol: Ladungs- und Stromverteilung – HTML-Version
 
-**Status:** HTML getestet, persönliche HTML-/Veröffentlichungsfreigabe ausstehend.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Datei `simulation.html` lokal speichern und in einem modernen Browser öffnen. Keine Installation oder Netzwerkverbindung erforderlich. Der Portal-Link wird nur bei ausdrücklichem Anklicken aufgerufen.
 
@@ -26,3 +26,5 @@ CHROMIUM_PATH=/pfad/zu/chromium python kapitel-em-wellen/html05/tests/test_html.
 ```
 
 Die Referenz liegt im benachbarten Python-Ordner bzw. kann unter `hertzscher_dipol.py` oder dem ursprünglichen Dateinamen neben die HTML-Datei gelegt werden. Sie wird bytegenau per SHA-256 überprüft. Weitere Informationen in TESTBERICHT_HTML.md.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/05_hertzscher_dipol/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/05_hertzscher_dipol/05_Hertzscher_Dipol.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/05_hertzscher_dipol/05_Hertzscher_Dipol.py)

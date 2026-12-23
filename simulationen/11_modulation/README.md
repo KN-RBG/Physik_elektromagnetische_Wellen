@@ -1,6 +1,6 @@
 # 11 – Amplituden- und Frequenzmodulation (JG1/JG2)
 
-**Entwicklungsstand:** Python-Prototyp getestet, persönliche Freigabe ausstehend. Die HTML-Version und offizielle Veröffentlichung sind noch nicht freigegeben.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 ## Start
 
@@ -36,3 +36,5 @@ FFT: 8 vollständige Nutzperioden, 16384 gleichmäßig verteilte Werte ohne dopp
 `bash run_gui_tests.sh` (Linux-Testumgebung, virtuelles Display; 43 GUI-Prüfungen).
 `bash test_entrypoint.sh` (direkter Start unter virtuellem Display).
 Details: TESTBERICHT.md.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/11_modulation/11_AM_FM.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/11_AM_FM.py)

@@ -1,6 +1,6 @@
 # 02 – Exkurs: Der Transistor als Schalter und Verstärker
 
-**Entwicklungsstand:** Python persönlich freigegeben; HTML-Testfassung entwickelt und geprüft, persönliche HTML-/Veröffentlichungsfreigabe ausstehend.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Datei `simulation.html` lokal per Doppelklick öffnen. Alle Grafik-, Style- und Programmteile sind eingebettet; keine Installation, Internetverbindung oder externen Bibliotheken nötig. Optimiert für Unterrichts-PCs; schmale Displays werden vertikal angeordnet.
 
@@ -20,3 +20,5 @@ Das Modell ist idealisiert: $U_\mathrm{BE}=0{,}70\,\mathrm V$ bei Leitung, $U_\m
 Testprogramm `tests/test_html.py` (Python, NumPy, Matplotlib, Playwright, Chromium; die Simulationsdatei selbst benötigt diese **nicht**). Protokolle und Screenshots im Ordner `tests`. Persönlicher Windows-/Unterrichts-PC-Browsertest steht aus; Portal, QR-Code und offizielle Übersicht bleiben unverändert.
 
 **Testergebnis:** 77/77 tatsächliche Offline-Browserprüfgruppen bestanden. 8.449 statische und 30.375 sinusförmige Python-Vergleichsproben, 1.215 Clipping-/Verstärkungsfälle, 64 zusätzliche Layout-Randfälle und 21 tatsächliche Screenshots.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/02_transistor/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/02_transistor/transistor.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/02_transistor/transistor.py)

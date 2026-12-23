@@ -1,6 +1,6 @@
 # 04 – Vom geschlossenen Schwingkreis zum Dipol
 
-**Entwicklungsstand:** Python-Prototyp zur persönlichen Prüfung, noch nicht offiziell veröffentlicht.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Skriptbezug: Kapitel 1.1, S. 1-18 bis 1-20 (PDF-Seiten 24–26).
 
@@ -23,3 +23,5 @@ Sechs direkt anwählbare Stufen visualisieren den Übergang: klassischer LC-Schw
 Python 3 mit NumPy, Matplotlib, Tkinter und Pillow; keine Netzwerkverbindung erforderlich. Start: Datei ausführen, z. B. `python vom_schwingkreis_zum_dipol.py`. Prüfungen: `python vom_schwingkreis_zum_dipol.py --test`, `python tests/test_reference.py`, `python tests/test_gui.py` (grafische Sitzung).
 
 **Testergebnis:** 6/6 interne Modell-, 2/2 unabhängige Referenz- und 46/46 tatsächliche GUI-Prüfgruppen bestanden. Elf Screenshots bei drei Fenstergrößen visuell überprüft; persönliche Windows-Prüfung steht aus.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/04_schwingkreis_dipol/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/04_schwingkreis_dipol/vom_schwingkreis_zum_dipol.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/04_schwingkreis_dipol/vom_schwingkreis_zum_dipol.py)

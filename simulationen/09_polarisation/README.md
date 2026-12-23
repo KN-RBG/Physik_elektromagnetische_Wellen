@@ -1,6 +1,6 @@
 # 09 – Polarisation elektromagnetischer Wellen
 
-**Entwicklungsstand:** Python-Prototyp nach persönlicher Rückmeldung grafisch überarbeitet, noch nicht als HTML umgesetzt oder offiziell veröffentlicht.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Skriptbezug: Kapitel 1.7, Polarisation, S. 1-28/29 (PDF-Seiten 34–35). Frequenz 9,46 GHz, wie im Skriptversuch.
 
@@ -23,3 +23,5 @@ Das Modell behandelt zwei aufeinanderfolgende Einzelübergänge; Rückkopplung, 
 Python 3 mit NumPy, Matplotlib, Tkinter und Pillow; keine Netzwerkverbindung erforderlich. Start: Datei ausführen, z. B. `python polarisation.py`. Prüfungen: `python polarisation.py --test`, `python tests/test_reference.py`, `python tests/test_gui.py` (grafische Sitzung).
 
 **Testergebnis:** 6/6 interne Modell-, 4/4 unabhängige Referenz- und 47/47 tatsächliche GUI-Prüfgruppen bestanden. Acht Screenshots bei drei Fenstergrößen visuell überprüft; persönliche Windows-Prüfung steht aus.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/09_polarisation/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/09_polarisation/polarisation.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/09_polarisation/polarisation.py)

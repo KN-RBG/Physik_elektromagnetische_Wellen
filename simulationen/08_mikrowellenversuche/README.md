@@ -1,6 +1,6 @@
 # EW08 – Mikrowellenversuche: Reflexion, Transmission und Brechung
 
-**Entwicklungsstand: Python entwickelt und getestet; persönliche Python-Freigabe ausstehend. Nicht veröffentlicht.**
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 Bezug: Unterrichtsskript „Elektromagnetische Wellen“, Abschnitte 1.5–1.7, PDF-Seiten 32–35. Drei miteinander verknüpfte ideale Modelle mit gemeinsamer Mikrowellenfrequenz (Startwert 9,46 GHz) und physikalischen Wellengrößen.
 
@@ -18,4 +18,6 @@ Bezug: Unterrichtsskript „Elektromagnetische Wellen“, Abschnitte 1.5–1.7, 
 
 Schieberegler und direkte Zahleneingaben; Start/Pause, Anfang, Zeitregler und Wiedergabetempo in den beiden Wellenmodi; statischer Strahlenmodus; vollständige Rücksetzfunktion. Python 3 mit NumPy, Matplotlib, Pillow und Tkinter. Eigenständig lauffähige Python-Datei; Modellselbsttest: `python mikrowellenversuche.py --test`. Keine externe Datenversorgung.
 
-10/10 Modelltests, 40/40 tatsächliche Tk-GUI-Prüfgruppen und je 750 unabhängige Fresnel-, Detektor- und Prisma-Vergleichsfälle bestanden. Persönlicher Windows-Praxistest und HTML-Fassung ausstehend.
+10/10 Modelltests, 40/40 tatsächliche Tk-GUI-Prüfgruppen und je 750 unabhängige Fresnel-, Detektor- und Prisma-Vergleichsfälle bestanden. Die aktuelle HTML-Version ist freigegeben; ein nativer Windows-Test ist nicht durch den automatisierten Linux-Test abgedeckt.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/08_mikrowellenversuche/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/08_mikrowellenversuche/mikrowellenversuche.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/08_mikrowellenversuche/mikrowellenversuche.py)

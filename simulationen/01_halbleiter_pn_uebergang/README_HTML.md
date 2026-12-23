@@ -1,6 +1,6 @@
 # EW01 – Exkurs: Halbleiter und pn-Übergang (HTML-Prüffassung)
 
-**Status:** HTML-Testversion auf Grundlage des persönlich freigegebenen Python-Prototyps. Die persönliche HTML-Prüfung und die Veröffentlichungsfreigabe stehen aus.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 ## Start
 
@@ -37,3 +37,5 @@ Keine reale Bauteilmessung oder Kalibrierung, kein Durchbruch, keine Sperrschich
 - Bildschirmanpassung, Zeichen- und Animationsrate sind browserabhängig. Die Zeitwerte nutzen weiterhin die gleiche normierte Zeit/Tempo-Konvention.
 
 Python-Referenz: SHA-256 `7a6f875eec50d479b1bb536d463ab5b4c674dddb3f2b5f44733d659cd644fd86`. **78/78 Prüfgruppen bestanden**, einschließlich 28 tatsächlicher Screenshots. Prüfergebnisse siehe [TESTBERICHT_HTML.md](TESTBERICHT_HTML.md).
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/01_halbleiter_pn_uebergang/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/01_halbleiter_pn_uebergang/halbleiter_pn_uebergang.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/01_halbleiter_pn_uebergang/halbleiter_pn_uebergang.py)

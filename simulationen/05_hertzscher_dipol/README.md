@@ -1,6 +1,6 @@
 # 05 – Hertzscher Dipol: Ladungs- und Stromverteilung
 
-Kursstufe JG1/JG2, Elektromagnetische Wellen, Unterrichtsskript §1.2–1.3 (PDF S. 27–29; Skript S. 1-21–1-23). Eigenständig ausführbarer Python-Prototyp zur persönlichen Freigabe. Noch keine HTML-Version.
+Kursstufe JG1/JG2, Elektromagnetische Wellen, Unterrichtsskript §1.2–1.3 (PDF S. 27–29; Skript S. 1-21–1-23). Eigenständig ausführbare Python-Version. Veröffentlichung am 23.12.2026 freigegeben.
 
 ## Start
 
@@ -37,3 +37,5 @@ Ein zweiter idealer Empfänger in seiner Grundmode mit Gesamtlänge L_R hat f_R 
 Länge L, Empfängerlänge L_R, Stromamplitude Î, Orientierung α und relative Messpunktposition x_P/L per Regler und direkter Zahleneingabe. Abstimmbutton setzt L_R = λ/2, Orientierungsbutton schaltet zwischen parallel und senkrecht. Ortsdiagramme für I und λ_q mit optionalen Amplitudenhüllen; Messpunkt über Regler oder Klick in Ortsdiagramme. Zwei synchrone progressive Zeitdiagramme am Messpunkt und frei wählbare Zeitfenster (1, 2, 4 Perioden). Start/Pause, Anfang, Startwerte sowie direkte Phasenmomente T/4, T/2 und 3T/4. Tempo 1: eine Periode in zwei realen Sekunden; die Achsen zeigen weiterhin physikalische Zeit in ns. Änderung von Sendermode, Senderlänge oder Stromamplitude setzt die Zeit zurück; Messpunkt-/Empfängeränderungen behalten die Phase.
 
 Deutsche Oberfläche, Dezimalkomma, Zehnerpotenzen, echte Indizes und einheitliche Sans-Schrift. Optimiert für Unterrichts-PCs; Bildschirm- und Funktionstests im Testbericht.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/05_hertzscher_dipol/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/05_hertzscher_dipol/05_Hertzscher_Dipol.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/05_hertzscher_dipol/05_Hertzscher_Dipol.py)

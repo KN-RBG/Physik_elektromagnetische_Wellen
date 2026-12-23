@@ -1,6 +1,6 @@
-# 07 – Ausbreitung elektromagnetischer Wellen (HTML-Testversion)
+# 07 – Ausbreitung elektromagnetischer Wellen (HTML-Version)
 
-**Entwicklungsstand:** Python persönlich freigegeben; HTML eigenständig getestet, wartet auf persönliche Prüfung und ausdrückliche Veröffentlichungsfreigabe. Keine offizielle Veröffentlichung.
+**Veröffentlicht:** Python- und HTML-Version persönlich freigegeben am 23.12.2026.
 
 [simulation.html](simulation.html) herunterladen und direkt per Doppelklick im Browser öffnen. HTML, CSS, SVG und JavaScript befinden sich in einer einzigen Datei. Die Simulation benötigt keine externe Bibliothek oder Internetverbindung. Der optionale Portal-Link ist für den lokalen Betrieb nicht erforderlich.
 
@@ -22,3 +22,5 @@ Die HTML-Version folgt dem freigegebenen Python-Prototyp: ideale, nach +x laufen
 Siehe [TESTBERICHT_HTML.md](TESTBERICHT_HTML.md) und [tests](tests/).
 
 Die zugrundeliegende Python-Datei bleibt unverändert. Persönliche Prüfung der HTML-Fassung steht aus.
+
+[HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/07_em_wellenausbreitung/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/07_em_wellenausbreitung/ausbreitung.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/07_em_wellenausbreitung/ausbreitung.py)
