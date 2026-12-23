@@ -1,0 +1,197 @@
+[
+  {
+    "name": "Tk-Start, alle Startparameter und Resonanz",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vier Diagramme und keine Zukunftskurven am Anfang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Anfangsphase: Strombauch, Ladung null",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vier Achsenbeschriftungen passen im Standardfenster",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe L",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe LR",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe Ihat",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe alpha",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe xi",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültiger Wert abgelehnt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "NaN abgelehnt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Längenregler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Messpunktregler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Exaktes Abstimmen des Empfängers",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "90°: Polarisationsfaktor null",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "0°: volle Helligkeit bei Resonanz",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Viertelperiode: Ladungsbäuche, Strom null",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Halbe Periode: umgekehrter Strom",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Dreiviertelperiode: umgekehrte Ladung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Amplitudenhülle ausgeblendet",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Hüllen wieder sichtbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Klick im Ortsdiagramm wählt Messpunkt in Mitte",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Empfängeränderung erhält Senderphase",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Messpunkt am Ende, Stromknoten und Ladungsbauch",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitfenster geändert",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Dritte Mode – Frequenz verdreifacht, Stromknoten Enden",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Empfänger auch bei dritter Mode abgestimmt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Fünfte Mode anwählbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Resonanz bei sehr kurzer Empfängerlänge",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Echter Start/Pause, progressive Kurve",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Pause hält Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Anfang setzt Zeit zurück",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tempo 0,5 angewandt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Alle Hauptbedienelemente in 1000×690 sichtbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Achsenbeschriftungen in 1000×690 innerhalb des Diagramms",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Alle Hauptbedienelemente in 1880×1020 sichtbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Achsenbeschriftungen in 1880×1020 innerhalb des Diagramms",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Tk-Callback-Ausnahme",
+    "passed": true,
+    "details": "[]"
+  }
+]

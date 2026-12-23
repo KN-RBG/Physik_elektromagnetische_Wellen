@@ -1,0 +1,63 @@
+OK Faraday initial
+GEOM 1336 738 1068 649 1068.0 649.0 262 83
+OK Axes fit standard
+SCREEN EW06_Faraday_1336x738.png 1336 738
+OK Progressive at t0
+OK entry a
+OK entry f
+OK entry R
+OK entry r
+OK entry speed
+OK entry pos
+OK Progressive to 50%
+OK Invalid input retained
+OK Clamped input to max
+OK Slider synchronizes rounded input
+OK Constant mode and rewind
+OK Ramp plateau
+ANIM 1.5594657412500055 1.6413435634500047 True
+OK Animation advances
+OK Pause
+OK Reset all Faraday
+OK Ampère initial
+OK Quarter cycle real derivative near zero
+OK Half cycle magnetic reversal
+OK Inside capacitor radius
+SCREEN EW06_Ampere_1336x738.png 1336 738
+GEOM 1336 738 1068 649 1068.0 649.0 262 83
+OK Ampère axes fit
+OK DC field zero displacement contribution
+SCREEN EW06_Ampere_Konstant.png 1336 738
+OK Gauss electric default
+OK Dipole selected
+OK Both charges enclosed
+SCREEN EW06_Dipol_1336x738.png 1336 738
+OK Charge on surface warning
+OK One charge flux positive
+OK Charge reversal flux negative
+OK Magnetic mode
+SCREEN EW06_Magnetisch_1336x738.png 1336 738
+OK Magnetic reversal
+OK Zero field
+GEOM 1000 690 732 601 732.0 601.0 262 83
+OK Elektrisch compact axes
+OK Elektrisch compact settings fit
+SCREEN EW06_Elektrisch_1000x690.png 1000 690
+GEOM 1000 690 732 601 732.0 601.0 262 83
+OK Magnetisch compact axes
+OK Magnetisch compact settings fit
+SCREEN EW06_Magnetisch_1000x690.png 1000 690
+GEOM 1000 690 732 601 732.0 601.0 262 83
+OK Faraday compact axes
+OK Faraday compact settings fit
+SCREEN EW06_Faraday_1000x690.png 1000 690
+GEOM 1000 690 732 601 732.0 601.0 262 83
+OK Ampere compact axes
+OK Ampere compact settings fit
+SCREEN EW06_Ampere_1000x690.png 1000 690
+GEOM 1600 900 1332 811 1332.0 811.0 262 83
+OK Wide axes
+SCREEN EW06_Faraday_1600x900.png 1600 900
+OK No Tk callback exceptions
+ERRORS []
+FINAL 43 / 43

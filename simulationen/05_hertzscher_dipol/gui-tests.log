@@ -1,0 +1,46 @@
+OK Tk-Start, alle Startparameter und Resonanz 
+OK Vier Diagramme und keine Zukunftskurven am Anfang 
+OK Anfangsphase: Strombauch, Ladung null 
+SCREEN EW05_Start_1366x768.png 1326 722
+OK Vier Achsenbeschriftungen passen im Standardfenster 
+OK Zahleingabe L 
+OK Zahleingabe LR 
+OK Zahleingabe Ihat 
+OK Zahleingabe alpha 
+OK Zahleingabe xi 
+OK Ungültiger Wert abgelehnt 
+OK NaN abgelehnt 
+OK Längenregler synchron 
+OK Messpunktregler synchron 
+OK Exaktes Abstimmen des Empfängers 
+OK 90°: Polarisationsfaktor null 
+OK 0°: volle Helligkeit bei Resonanz 
+OK Viertelperiode: Ladungsbäuche, Strom null 
+SCREEN EW05_Ladungsbauch_1366x768.png 1326 722
+OK Halbe Periode: umgekehrter Strom 
+OK Dreiviertelperiode: umgekehrte Ladung 
+OK Amplitudenhülle ausgeblendet 
+OK Hüllen wieder sichtbar 
+OK Klick im Ortsdiagramm wählt Messpunkt in Mitte 
+OK Empfängeränderung erhält Senderphase 
+OK Messpunkt am Ende, Stromknoten und Ladungsbauch 
+OK Zeitfenster geändert 
+OK Dritte Mode – Frequenz verdreifacht, Stromknoten Enden 
+OK Empfänger auch bei dritter Mode abgestimmt 
+SCREEN EW05_Dritte_Mode_1366x768.png 1326 722
+OK Fünfte Mode anwählbar 
+OK Resonanz bei sehr kurzer Empfängerlänge 
+SCREEN EW05_Empfaenger_90Grad_1366x768.png 1326 722
+OK Vollständiger Reset 
+OK Echter Start/Pause, progressive Kurve 
+OK Pause hält Zeit 
+OK Anfang setzt Zeit zurück 
+OK Tempo 0,5 angewandt 
+SCREEN EW05_Kompakt_1000x690.png 1000 690
+OK Alle Hauptbedienelemente in 1000×690 sichtbar 
+OK Achsenbeschriftungen in 1000×690 innerhalb des Diagramms 
+SCREEN EW05_Breit_1920x1080.png 1880 1020
+OK Alle Hauptbedienelemente in 1880×1020 sichtbar 
+OK Achsenbeschriftungen in 1880×1020 innerhalb des Diagramms 
+OK Keine Tk-Callback-Ausnahme []
+FINAL 39 / 39

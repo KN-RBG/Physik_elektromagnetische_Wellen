@@ -1,0 +1,15 @@
+test_charge_antinodes (__main__.ModelTests.test_charge_antinodes) ... ok
+test_continuity_finite_difference (__main__.ModelTests.test_continuity_finite_difference) ... ok
+test_half_charge_derivative (__main__.ModelTests.test_half_charge_derivative) ... ok
+test_integral_charge (__main__.ModelTests.test_integral_charge) ... ok
+test_invalid (__main__.ModelTests.test_invalid) ... ok
+test_local_indicators (__main__.ModelTests.test_local_indicators) ... ok
+test_nodes (__main__.ModelTests.test_nodes) ... ok
+test_quadrature (__main__.ModelTests.test_quadrature) ... ok
+test_receiver_polarization (__main__.ModelTests.test_receiver_polarization) ... ok
+test_resonance (__main__.ModelTests.test_resonance) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.039s
+
+OK
