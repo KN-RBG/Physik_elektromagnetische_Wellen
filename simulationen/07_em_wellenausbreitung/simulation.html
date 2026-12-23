@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>07 – Ausbreitung elektromagnetischer Wellen | Physik Kursstufe</title>
+<style>
+:root{font:15px/1.35 Arial,"DejaVu Sans",sans-serif;color:#253946;background:#f5f7fa;--ink:#253946;--navy:#193c58;--blue:#1759a7;--green:#16805d;--red:#b6383d;--muted:#536477;--grid:#dce4ec;--border:#d4dfe8}*{box-sizing:border-box}body{margin:0}header{background:#193c58;color:white;padding:.55rem clamp(.8rem,2.7vw,2rem) .6rem}header a{color:#c5eafa;font-size:.81rem}h1{font-size:clamp(1.25rem,2vw,1.8rem);line-height:1.16;margin:.18rem 0 0;font-weight:650}header small{font-size:.77rem}main{max-width:1800px;margin:.6rem auto;padding:0 .85rem}
+button,input{font:inherit;color:inherit}button{border:1px solid #afc2d0;background:#eef5fa;border-radius:5px;padding:.4rem .42rem;cursor:pointer;line-height:1.2}button:hover{background:#dcebf4}button.primary{color:white;background:var(--blue);border-color:var(--blue)}button.primary:hover{background:#124a8b}button:focus-visible,input:focus-visible,svg:focus-visible{outline:2px solid var(--blue);outline-offset:2px}input[type=range]{accent-color:var(--blue);width:100%;margin:0;min-width:0}input[type=text]{border:1px solid #afc2d0;border-radius:4px;padding:.17rem .3rem;background:white;text-align:right;width:100%;min-width:0;font-variant-numeric:tabular-nums}
+i{font-style:italic;font-weight:normal}sub,sup{font-size:.72em;line-height:0}sub{vertical-align:-.28em}sup{vertical-align:.48em}h2{font-size:1.02rem;line-height:1.25;margin:0;color:var(--navy);font-weight:bold}.layout{display:grid;grid-template-columns:minmax(275px,24fr) minmax(0,76fr);gap:.55rem;align-items:stretch}.side,.right{min-width:0;display:flex;flex-direction:column;gap:.45rem}.panel{background:white;border:1px solid var(--border);border-radius:8px;min-width:0;padding:.48rem .6rem;display:flex;flex-direction:column;gap:.2rem}.row{display:grid;grid-template-columns:5.7rem minmax(0,1fr) 4.7rem;align-items:center;gap:.35rem;margin:.11rem 0}.buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.3rem;margin-top:.14rem}.buttons.two{grid-template-columns:repeat(2,minmax(0,1fr))}.buttons.one{grid-template-columns:1fr}.hint{font-size:.79rem;color:var(--muted);margin:0;line-height:1.3}.read{font-weight:normal;font-variant-numeric:tabular-nums;line-height:1.4}.green{color:var(--green)}.formula{font-size:.89rem;line-height:1.36;color:var(--muted)}.plot{display:block;width:100%;min-height:0;flex:1;cursor:crosshair;touch-action:manipulation}.chartPanel{min-height:0;overflow:hidden}.legend{display:flex;justify-content:center;gap:.35rem 1rem;flex-wrap:wrap;font-size:.79rem;color:var(--muted);line-height:1.2}.legend span{white-space:nowrap}.legend b{display:inline-block;width:1.3em;border-top:2px solid currentColor;margin-right:.25em;vertical-align:middle}.legend .dash b{border-top-style:dashed}.legend .blue{color:var(--blue)}.legend .red{color:var(--red)}.legend .green{color:var(--green)}.plot3{cursor:grab;touch-action:none}.plot3:active{cursor:grabbing}svg text{user-select:none;pointer-events:none;font-family:Arial,"DejaVu Sans",sans-serif}footer{margin-top:.4rem;background:#e6eef4;color:var(--muted);padding:.31rem .55rem;font-size:.79rem}
+@media(min-width:881px){.layout{height:calc(100vh - 151px);min-height:530px}.right{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1.05fr) minmax(0,1fr);height:100%;min-height:0}.side{min-height:0}.plot{height:0}}
+@media(min-width:881px) and (max-height:850px){:root{font-size:14px}header{padding:.35rem 1rem}main{margin:.4rem auto}.layout{height:calc(100vh - 123px);min-height:505px;gap:.42rem}.side,.right{gap:.36rem}.panel{padding:.3rem .5rem;gap:.12rem}.row{margin:.035rem 0}button{padding:.24rem .36rem}.side input[type=text]{padding:.09rem .27rem}footer{margin-top:.3rem}}
+@media(min-width:881px) and (max-height:740px){:root{font-size:13px}header{padding:.3rem 1rem}main{margin:.35rem auto}.layout{height:calc(100vh - 108px);min-height:500px;grid-template-columns:minmax(255px,25fr) minmax(0,75fr)}.panel{padding:.24rem .43rem;gap:.08rem}.row{margin:0}button{padding:.17rem .3rem}.side input[type=text]{padding:.04rem .25rem}.side .hint{font-size:.74rem}}
+@media(max-width:880px){.layout{grid-template-columns:1fr;height:auto;min-height:0}.right{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.plot{height:230px;flex:none}.row{grid-template-columns:6rem minmax(0,1fr) 5rem}}
+@media(max-width:620px){main{padding:0 .45rem}.panel{padding:.45rem}.right{grid-template-columns:1fr}.plot{height:220px}.row{grid-template-columns:5.7rem minmax(0,1fr) 4.5rem}.buttons button{font-size:.88rem}}
+</style></head>
+<body><header><a href="https://kn-rbg.github.io/Physik_Simulationen/" rel="noopener">← Physik-Simulationen</a><h1>07 – Ausbreitung elektromagnetischer Wellen</h1><small>Elektromagnetische Wellen · Kursstufe JG1/JG2 · Ebene Welle, homogenes und verlustfreies Medium</small></header>
+<main><div class="layout"><aside class="side" aria-label="Versuchssteuerung">
+<section class="panel"><h2>Medium und Welle</h2><div id="parameters"></div><div class="buttons two"><button id="vac">Vakuum</button><button id="water">Wasser-Modell</button></div><p class="hint">Wasser: <i>ε</i><sub>r</sub> = 81 ist ein statischer, idealisierter Modellwert.</p><output class="read green" id="derived"></output></section>
+<section class="panel"><h2>Messort und Zeitlupe</h2><div id="playback"></div><div class="buttons"><button id="play" class="primary">Start</button><button id="rewind">Anfang</button><button id="reset">Startwerte</button></div><div class="buttons one"><button id="viewReset">3D-Ansicht zurücksetzen</button></div><p class="hint">Messort bzw. Zeit im passenden Diagramm anklicken; Wiedergabetempo in simulierten Perioden pro realer Sekunde.</p></section>
+<section class="panel"><h2>Momentanwerte am Messort</h2><output class="read green" id="readout"></output><div class="formula"><i>c</i> = 1/√(<i>ε</i><sub>0</sub><i>ε</i><sub>r</sub><i>µ</i><sub>0</sub><i>µ</i><sub>r</sub>), &nbsp;<i>E</i> = <i>cB</i><br><i>ρ</i><sub>el</sub> = <i>ρ</i><sub>magn</sub>, &nbsp;<i>S</i><sub><i>x</i></sub> = <i>E</i><sub><i>y</i></sub><i>B</i><sub><i>z</i></sub>/(<i>µ</i><sub>0</sub><i>µ</i><sub>r</sub>)</div></section>
+</aside><div class="right">
+<section class="panel chartPanel"><h2>Räumliche Feldvektoren (3D)</h2><svg id="wave3" class="plot plot3" tabindex="0" role="img" aria-label="Drehbare räumliche Feldvektoren; Maus ziehen oder Pfeiltasten"></svg><div class="legend"><span class="blue"><b></b><i>E</i><sub><i>y</i></sub>/<i>Ê</i></span><span class="red"><b></b><i>B</i><sub><i>z</i></sub>/<i>B̂</i></span><span class="green"><b></b><i>S</i> nach +<i>x</i></span></div><p class="hint">Mit gedrückter Maus drehen; Zeiger der Felder separat normiert.</p></section>
+<section class="panel chartPanel"><h2>Momentaufnahme: <i>E</i>(<i>x</i>) und <i>B</i>(<i>x</i>)</h2><svg id="space" class="plot" role="img" aria-label="Normierte räumliche Feldverläufe, anklicken für Messort"></svg><div class="legend"><span class="blue"><b></b><i>E</i><sub><i>y</i></sub>/<i>Ê</i></span><span class="red dash"><b></b><i>B</i><sub><i>z</i></sub>/<i>B̂</i></span><span class="green dash"><b></b>Messort</span></div></section>
+<section class="panel chartPanel"><h2>Vakuum und Medium (kein Übergang)</h2><svg id="compare" class="plot" role="img" aria-label="Normierte Wellenlängen in getrennten Medien bei gleicher Frequenz"></svg><div class="legend"><span><b></b>Vakuum</span><span class="green dash"><b></b>Medium</span></div><p class="hint">Getrennte Medien bei gleichem <i>f</i> und normierter Amplitude; keine Grenzfläche.</p></section>
+<section class="panel chartPanel"><h2>Am Messort: <i>E</i>(<i>t</i>) und <i>B</i>(<i>t</i>)</h2><svg id="temporal" class="plot" role="img" aria-label="Fortschreitende normierte Zeitkurven, anklicken für Zeitsprung"></svg><div class="legend"><span class="blue"><b></b><i>E</i><sub><i>y</i></sub>/<i>Ê</i></span><span class="red dash"><b></b><i>B</i><sub><i>z</i></sub>/<i>B̂</i></span><span class="green dash"><b></b>Zeitpunkt</span></div></section>
+</div></div><footer>Ideale ebene Welle: <i>E</i> und <i>B</i> sind orthogonal und gleichphasig; Energietransport in +<i>x</i>-Richtung. Keine Dispersion, Absorption oder Grenzflächen.</footer></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),BLUE="#1759a7",RED="#b6383d",GREEN="#16805d",NAVY="#193c58",INK="#253946",MUTED="#536477",GRID="#dce4ec",BORDER="#d4dfe8",C0=299792458,MU0=1.25663706212e-6,EPS0=1/(MU0*C0*C0);
+const DEFAULT=Object.freeze({f:434.48,er:1,mr:1,E0:100}),LIMITS={f:[100,1000,.01],er:[1,81,.1],mr:[1,5,.05],E0:[1,1000,1],probe:[0,2,.01],u:[0,3,.01],speed:[.1,2,.05]};
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v)),mi=s=>'<tspan font-style="italic">'+s+'</tspan>',sub=s=>'<tspan font-size="75%" baseline-shift="sub" font-style="italic">'+s+'</tspan>';
+function fmt(v,n=2){if(Math.abs(v)<.5*10**(-n))v=0;return v.toFixed(n).replace(".",",").replace("-","−")}
+function sci(v,n=2){if(v===0)return "0";if(Math.abs(v)>=1e5||Math.abs(v)<.001){let e=Math.floor(Math.log10(Math.abs(v)));return fmt(v/10**e,n)+" · 10<sup>"+String(e).replace("-","−")+"</sup>"}return fmt(v,n)}
+function parse(s){let q=String(s).trim().replace(",",".").replace("−","-");if(!q||!/^[-+]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][-+]?\d+)?$/.test(q))throw Error("Ungültige Zahl");let x=Number(q);if(!Number.isFinite(x))throw Error("Ungültige Zahl");return x}
+function info(p){const eps=EPS0*p.er,mu=MU0*p.mr,c=C0/Math.sqrt(p.er*p.mr),T=1/(p.f*1e6),lam0=C0*T,lam=c*T,B0=p.E0/c,u0=.5*eps*p.E0**2;return {eps,mu,c,T,lam0,lam,B0,u0}}
+function model(p,x,t){const z=info(p),q=Math.sin(2*Math.PI*(t/z.T-x/z.lam)),E=p.E0*q,B=z.B0*q,ue=.5*z.eps*E*E,ub=.5*B*B/z.mu,S=E*B/z.mu;return {q,E,B,ue,ub,S}}
+let p={...DEFAULT},u=0,probe=.25,speed=.5,running=false,last=0,raf=0,lastDraw=0,yaw=35,elev=28,drag=null;const geos={};
+const keys=["f","er","mr","E0","probe","u","speed"];
+function row(k,lab,aria){return '<div class="row"><label for="'+k+'-field">'+lab+'</label><input id="'+k+'-range" type="range" aria-label="'+aria+' Schieberegler"><input id="'+k+'-field" type="text" inputmode="decimal" aria-label="'+aria+' als Zahl"></div>'}
+$("parameters").innerHTML=[["f","<i>f</i> / MHz","Frequenz"],["er","<i>ε</i><sub>r</sub>","Relative Permittivität"],["mr","<i>µ</i><sub>r</sub>","Relative Permeabilität"],["E0","<i>Ê</i> / (V/m)","Elektrische Feldamplitude"]].map(x=>row(...x)).join("");
+$("playback").innerHTML=row("probe","<i>x</i>/<i>λ</i>","Messort")+row("u","<i>t</i>/<i>T</i>","Normierte Zeit")+row("speed","Perioden/s","Wiedergabetempo");
+function value(k){return k==="u"?u:k==="probe"?probe:k==="speed"?speed:p[k]}
+function read(){const z=info(p),d=model(p,probe*z.lam,u*z.T);
+ $("derived").innerHTML="<i>c</i> = "+sci(z.c)+" m/s<br><i>λ</i> = "+fmt(z.lam*100)+" cm &nbsp; <i>λ</i>/<i>λ</i><sub>0</sub> = "+fmt(z.lam/z.lam0,3)+"<br><i>T</i> = "+fmt(z.T*1e9)+" ns &nbsp; <i>B̂</i> = "+fmt(z.B0*1e6,3)+" µT";
+ $("readout").innerHTML="<i>x</i> = "+fmt(probe*z.lam*100)+" cm &nbsp; <i>t</i> = "+fmt(u*z.T*1e9)+" ns<br><i>E</i><sub><i>y</i></sub> = "+fmt(d.E)+" V/m &nbsp; <i>B</i><sub><i>z</i></sub> = "+fmt(d.B*1e6,3)+" µT<br><i>ρ</i><sub>el</sub> = "+sci(d.ue*1e6)+" µJ/m³<br><i>ρ</i><sub>magn</sub> = "+sci(d.ub*1e6)+" µJ/m³<br><i>S</i><sub><i>x</i></sub> = "+sci(d.S)+" W/m²";
+}
+function sync(){for(const k of keys){let range=$(k+"-range"),field=$(k+"-field"),lim=LIMITS[k],v=value(k);range.min=lim[0];range.max=lim[1];range.step=lim[2];range.value=v;if(document.activeElement!==field)field.value=fmt(v,k==="E0"?0:2)}$("play").textContent=running?"Pause":"Start";read()}
+function pause(){running=false;if(raf)cancelAnimationFrame(raf);raf=0}
+function advance(now){if(running){u=Math.min(3,u+Math.max(0,now-last)/1000*speed);if(u>=3)pause()}last=now}
+function frame(now){raf=0;if(!running)return;advance(now);if(!running||now-lastDraw>=30){lastDraw=now;sync();render()}if(running)raf=requestAnimationFrame(frame)}
+function seek(v){pause();u=clamp(v,0,3);sync();render()}
+function setValue(k,v){let [lo,hi,step]=LIMITS[k];v=Number(clamp(lo+Math.round((v-lo)/step)*step,lo,hi).toFixed(3));if(k==="u"){seek(v);return}if(k==="speed"){advance(performance.now());speed=v}else if(k==="probe"){probe=v}else{pause();p={...p,[k]:v}}sync();render()}
+for(const k of keys){let r=$(k+"-range"),f=$(k+"-field");r.addEventListener("input",()=>setValue(k,Number(r.value)));const commit=()=>{try{setValue(k,parse(f.value))}catch(e){}f.value=fmt(value(k),k==="E0"?0:2);sync()};f.addEventListener("change",commit);f.addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();commit();f.blur()}})}
+function medium(er){pause();p={...p,er,mr:1};sync();render()}
+$("vac").addEventListener("click",()=>medium(1));$("water").addEventListener("click",()=>medium(81));
+$("play").addEventListener("click",()=>{if(running){advance(performance.now());pause();sync();render()}else{if(u>=3-1e-8)u=0;running=true;last=performance.now();sync();render();raf=requestAnimationFrame(frame)}});
+$("rewind").addEventListener("click",()=>seek(0));function resetView(){yaw=35;elev=28;draw3()}$("viewReset").addEventListener("click",resetView);
+$("reset").addEventListener("click",()=>{pause();p={...DEFAULT};u=0;probe=.25;speed=.5;yaw=35;elev=28;document.activeElement?.blur();sync();render()});
+const line=(x,y,x2,y2,c=GRID,w=1,dash="",extra="")=>'<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+w+'" '+(dash?'stroke-dasharray="'+dash+'"':'')+' '+extra+'/>';
+const circle=(x,y,r,c,extra="")=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" '+extra+'/>';
+const txt=(x,y,s,c=INK,size=12,anchor="middle",extra="")=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'" '+extra+'>'+s+'</text>';
+const path=(d,c,w=1.6,dash="",extra="")=>'<path d="'+d+'" stroke="'+c+'" fill="none" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" '+(dash?'stroke-dasharray="'+dash+'"':'')+' '+extra+'/>';
+function poly(points){return points.map((a,i)=>(i?"L":"M")+a[0].toFixed(2)+" "+a[1].toFixed(2)).join(" ")}
+function size(svg){let r=svg.getBoundingClientRect(),w=Math.max(50,Math.round(r.width)),h=Math.max(50,Math.round(r.height));svg.setAttribute("viewBox","0 0 "+w+" "+h);return [w,h]}
+function ticks(max,count=5){let raw=max/count,pow=10**Math.floor(Math.log10(raw)),n=raw/pow,step=(n<=1?1:n<=2?2:n<=2.5?2.5:n<=5?5:10)*pow;let out=[];for(let i=0;i*step<=max+1e-8;i++)out.push(i*step);return out}
+function grid(svg,id,maxX,xLabel,yLabel){
+ let [w,h]=size(svg),small=w<350,fs=small?10:12,l=small?39:45,r=11,top=9,b=31,gw=Math.max(10,w-l-r),gh=Math.max(10,h-top-b),X=x=>l+x/maxX*gw,Y=y=>top+(1.22-y)/2.44*gh;
+ geos[id]={w,h,l,r,top,b,gw,gh,maxX,X,Y};
+ let html='<rect x="'+l+'" y="'+top+'" width="'+gw+'" height="'+gh+'" fill="#fff" stroke="'+BORDER+'"/>';
+ for(const y of [-1,0,1])html+=line(l,Y(y),l+gw,Y(y),y===0?MUTED:GRID,y===0?1:.8)+txt(l-7,Y(y)+4,fmt(y,0),INK,fs,"end");
+ for(const x of ticks(maxX,small?4:5)){html+=line(X(x),top,X(x),top+gh,GRID,.8)+txt(X(x),top+gh+13,fmt(x,1),INK,fs)}
+ html+=txt(12,top+gh/2,yLabel,INK,fs,"middle",'transform="rotate(-90 12 '+(top+gh/2)+')"')+txt(l+gw/2,h-2,xLabel,INK,fs);
+ return {html,X,Y,w,h,top,l,gw,gh,fs};
+}
+function drawGraphs(){
+ const z=info(p),d=model(p,probe*z.lam,u*z.T),ys=mi("E")+sub("y")+"/"+mi("Ê")+", "+mi("B")+sub("z")+"/"+mi("B̂");
+ let g=grid($("space"),"space",200*z.lam,mi("x")+" / cm",ys),xs=Array.from({length:301},(_,i)=>2*z.lam*i/300),pts=xs.map(x=>[g.X(x*100),g.Y(model(p,x,u*z.T).q)]),xx=g.X(probe*z.lam*100),h=g.html;
+ h+=path(poly(pts),BLUE,2.2,"",'data-curve="E"')+path(poly(pts),RED,1.6,"5 4",'data-curve="B"')+line(xx,g.top,xx,g.top+g.gh,GREEN,1,"4 3")+circle(xx,g.Y(d.q),4,GREEN,'data-probe="spatial"');$("space").innerHTML=h;
+ g=grid($("temporal"),"temporal",3*z.T*1e9,mi("t")+" / ns",ys);let n=Math.max(2,Math.floor(120*u)+1),tt=Array.from({length:n},(_,i)=>u*z.T*i/(n-1));pts=tt.map(t=>[g.X(t*1e9),g.Y(model(p,probe*z.lam,t).q)]);xx=g.X(u*z.T*1e9);
+ h=g.html+path(poly(pts),BLUE,2.2,"",'data-curve="E"')+path(poly(pts),RED,1.6,"5 4",'data-curve="B"')+line(xx,g.top,xx,g.top+g.gh,GREEN,1,"4 3")+circle(xx,g.Y(d.q),4,GREEN,'data-probe="time"');$("temporal").innerHTML=h;
+ g=grid($("compare"),"compare",z.lam0*100,mi("x")+" / cm",mi("E")+sub("y")+"/"+mi("Ê"));n=Math.max(401,Math.ceil(80*z.lam0/z.lam));xs=Array.from({length:n},(_,i)=>z.lam0*i/(n-1));
+ h=g.html+path(poly(xs.map(x=>[g.X(x*100),g.Y(Math.sin(2*Math.PI*(u-x/z.lam0)))])),MUTED,1.7,"",'data-curve="vac"')+path(poly(xs.map(x=>[g.X(x*100),g.Y(model(p,x,u*z.T).q)])),GREEN,1.6,"5 3",'data-curve="medium"');$("compare").innerHTML=h;
+}
+// True orthographic projection of 3D vectors, in wavelength/field-amplitude units.
+// Camera yaw/elevation are interactive, model and probe coordinates do not change.
+function projection(w,h,yaw,elev){
+ const a=yaw*Math.PI/180,b=elev*Math.PI/180,ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b);
+ function raw([x,y,z]){x=(x-1.125)*1.5;y*=.70;z*=.70;return [ca*x+sa*y,-sa*sb*x+ca*sb*y+cb*z]}
+ const corners=[];for(const x of [0,2.25])for(const y of [-1.12,1.12])for(const z of [-1.12,1.12])corners.push(raw([x,y,z]));
+ let minX=Math.min(...corners.map(x=>x[0])),maxX=Math.max(...corners.map(x=>x[0])),minY=Math.min(...corners.map(x=>x[1])),maxY=Math.max(...corners.map(x=>x[1]));
+ let m=w<350?24:30,scale=Math.max(1,Math.min((w-2*m)/(maxX-minX),(h-2*m)/(maxY-minY))),cx=w/2-(maxX+minX)/2*scale,cy=h/2+(maxY+minY)/2*scale;
+ return q=>{let [x,y]=raw(q);return [cx+x*scale,cy-y*scale]};
+}
+function draw3(){
+ const svg=$("wave3"),[w,h]=size(svg),z=info(p),P=projection(w,h,yaw,elev),fs=w<350?10:12;let html="";
+ const L=(a,b,c=GRID,width=1,dash="",extra="")=>{let [x,y]=P(a),[xx,yy]=P(b);return line(x,y,xx,yy,c,width,dash,extra)};
+ const T=(a,s,c=INK,anchor="middle",dx=0,dy=0)=>{let [x,y]=P(a);return txt(clamp(x+dx,22,w-22),clamp(y+dy,12,h-5),s,c,fs,anchor,'style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round"')};
+ // axis box and transverse-plane grid in x-y and x-z, axes through origin
+ for(const x of [0,1,2]){html+=L([x,-1.06,0],[x,1.06,0],GRID,.8)+L([x,0,-1.06],[x,0,1.06],GRID,.8)}
+ for(const y of [-1,0,1])html+=L([0,y,0],[2.25,y,0],y===0?MUTED:GRID,y===0?1.2:.7);
+ for(const zz of [-1,1])html+=L([0,0,zz],[2.25,0,zz],GRID,.7);
+ html+=L([0,-1.1,0],[0,1.35,0],BLUE,.95)+L([0,0,-1.1],[0,0,1.1],RED,.95);
+ for(const x of [0,1,2])html+=T([x,0,-1.04],fmt(x*z.lam*100,1),MUTED,"middle",0,10);
+ const axisLabels=T([2.25,0,0],mi("x")+" / cm",INK,"middle",0,15)+T([0,1.35,0],mi("E")+sub("y")+"/"+mi("Ê"),BLUE,"middle",14,-12)+T([0,0,1.1],mi("B")+sub("z")+"/"+mi("B̂"),RED,"middle",0,-8);
+ const points=Array.from({length:301},(_,i)=>2*i/300),qAt=x=>model(p,x*z.lam,u*z.T).q;
+ let e=points.map(x=>P([x,qAt(x),0])),b=points.map(x=>P([x,0,qAt(x)]));
+ html+=path(poly(e),BLUE,2.1,"",'data-field="E"')+path(poly(b),RED,2.1,"",'data-field="B"');
+ function arrows(x,q,axis,heavy=false){
+   if(Math.abs(q)<1e-10)return "";
+   const c=axis==="E"?BLUE:RED,width=heavy?2.6:.85,head=Math.min(.15,Math.abs(q)*.35),sgn=Math.sign(q),tip=axis==="E"?[x,q,0]:[x,0,q],a=axis==="E"?[x-.025,q-sgn*head,0]:[x-.025,0,q-sgn*head],bb=axis==="E"?[x+.025,q-sgn*head,0]:[x+.025,0,q-sgn*head],extra=heavy?'data-probe-field="'+axis+'"':"";
+   return L([x,0,0],tip,c,width,"",extra)+L(tip,a,c,width)+L(tip,bb,c,width);
+ }
+ for(let i=0;i<=20;i++){let x=i/10,q=qAt(x);html+=arrows(x,q,"E")+arrows(x,q,"B")}
+ let q=qAt(probe);html+=arrows(probe,q,"E",true)+arrows(probe,q,"B",true);
+ const [px,py]=P([probe,0,0]);html+=circle(px,py,3.8,GREEN,'data-origin="probe"');
+ let len=.25*q*q;if(len>1e-10){let tip=probe+len,head=Math.min(len*.32,.05);
+   html+=L([probe,0,0],[tip,0,0],GREEN,3,"",'data-poynting="positive"')+L([tip,0,0],[tip-head,.10,0],GREEN,2.2)+L([tip,0,0],[tip-head,-.10,0],GREEN,2.2)}
+ svg.innerHTML=html+axisLabels;geos.wave3={w,h,P};
+}
+function render(){draw3();drawGraphs()}
+function coordinate(ev,svg,g){let rect=svg.getBoundingClientRect();return (ev.clientX-rect.left)*g.w/rect.width}
+$("space").addEventListener("click",ev=>{let g=geos.space,x=coordinate(ev,$("space"),g);if(x>=g.l&&x<=g.l+g.gw){probe=clamp(2*(x-g.l)/g.gw,0,2);sync();render()}});
+$("temporal").addEventListener("click",ev=>{let g=geos.temporal,x=coordinate(ev,$("temporal"),g);if(x>=g.l&&x<=g.l+g.gw)seek(3*(x-g.l)/g.gw)});
+const wave3=$("wave3");
+wave3.addEventListener("pointerdown",ev=>{drag={x:ev.clientX,y:ev.clientY,yaw,elev};wave3.setPointerCapture(ev.pointerId)});
+wave3.addEventListener("pointermove",ev=>{if(!drag)return;yaw=(drag.yaw+(ev.clientX-drag.x)*.5)%360;elev=clamp(drag.elev-(ev.clientY-drag.y)*.45,-80,80);draw3()});
+function finish(){drag=null}wave3.addEventListener("pointerup",finish);wave3.addEventListener("pointercancel",finish);
+wave3.addEventListener("keydown",ev=>{if(!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(ev.key))return;ev.preventDefault();if(ev.key==="ArrowLeft")yaw-=8;if(ev.key==="ArrowRight")yaw+=8;if(ev.key==="ArrowUp")elev=clamp(elev+5,-80,80);if(ev.key==="ArrowDown")elev=clamp(elev-5,-80,80);draw3()});
+new ResizeObserver(()=>render()).observe(document.querySelector(".right"));
+window.EW07={model:{info,model},snapshot:()=>({p:{...p},u,probe,speed,running,yaw,elev}),clock:()=>({u,last}),geometry:id=>geos[id]};
+sync();render();
+</script></body></html>

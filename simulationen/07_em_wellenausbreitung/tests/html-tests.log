@@ -1,0 +1,57 @@
+OK Eigenständiger Offline-Start und Startwerte 
+OK Dynamische 3D-Feldkurven und Poynting-Pfeil 
+OK E und B am negativen Start-Messort korrekt 
+OK Tatsächlich gezeichnete 3D-Projektion der negativen Feldvektoren und S nach +x 
+OK Startzeit keine zukünftigen Zeitkurven 
+OK Python-Parität 17901 Raumzeitpunkte ×6 Werte plus 81 Parameter-Sätze 0
+OK Unabhängige komplexe Referenz 17901 Punkte ×6 Werte 3.7793449520697575e-15
+OK Zeitsprung und Nullpunkt 
+OK Positiver Messwert und Poynting 
+OK Zeitkurve endet bei tatsächlichem Zeitpunkt 
+OK Frequenz-Regler und Phase erhalten 
+OK Permittivität 
+OK Permeabilitäts-Regler synchron 
+OK Amplitude 
+OK Ungültige Eingabe verworfen 
+OK Obergrenze 
+OK Wasser-Modell, f gleich, λ/λ0=1/9 
+OK Vakuum und Medium unterschiedlich 
+OK Messort verschoben 
+OK Messort per Diagrammklick 
+OK Zeitsprung per Diagrammklick 
+OK Poynting am rechten Messort 
+OK Tempo synchron 
+OK Anfang behält Einstellungen 
+OK Echte Wiedergabe mit Zeitlupe ({'u': 0.22079999999999972, 'last': 5775.7}, {'u': 1.609649999999965, 'last': 6701.599999999977})
+OK Pause hält die Zeit 
+OK Endbegrenzung 
+OK Wiederanlauf am Ende 
+OK Tatsächliche Mausrotation 
+OK 3D-Drehung bleibt bei Aktualisierung erhalten 
+OK Tastaturrotation 
+OK Ansicht zurücksetzen 
+OK Vakuum-Preset 
+OK Vollständiger Reset 
+OK Layout 1920×1080 DPR 1 
+OK Layout 1920×1080 DPR 1.25 
+OK Layout 1920×1080 DPR 1.5 
+OK Layout 1920×1080 DPR 2 
+OK Layout 1366×768 DPR 1 
+OK Layout 1366×768 DPR 1.25 
+OK Layout 1366×768 DPR 1.5 
+OK Layout 1366×768 DPR 2 
+OK Layout 1024×768 DPR 1 
+OK Layout 1024×768 DPR 1.25 
+OK Layout 1024×768 DPR 1.5 
+OK Layout 1024×768 DPR 2 
+OK Layout 1000×660 DPR 1 
+OK Layout 1000×660 DPR 1.25 
+OK Layout 1000×660 DPR 1.5 
+OK Layout 1000×660 DPR 2 
+OK Layout 390×844 DPR 1 
+OK Layout 390×844 DPR 1.25 
+OK Layout 390×844 DPR 1.5 
+OK Layout 390×844 DPR 2 
+OK Keine JavaScript-/Konsolenfehler [[], []]
+OK Keine Netzwerkzugriffe {'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html07/simulation.html'}
+FINAL 56 / 56

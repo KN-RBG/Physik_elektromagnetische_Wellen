@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Eigenständiger Offline-Start und Startwerte",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Dynamische 3D-Feldkurven und Poynting-Pfeil",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "E und B am negativen Start-Messort korrekt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tatsächlich gezeichnete 3D-Projektion der negativen Feldvektoren und S nach +x",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startzeit keine zukünftigen Zeitkurven",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Python-Parität 17901 Raumzeitpunkte ×6 Werte plus 81 Parameter-Sätze",
+    "passed": true,
+    "details": "0"
+  },
+  {
+    "name": "Unabhängige komplexe Referenz 17901 Punkte ×6 Werte",
+    "passed": true,
+    "details": "3.7793449520697575e-15"
+  },
+  {
+    "name": "Zeitsprung und Nullpunkt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Positiver Messwert und Poynting",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitkurve endet bei tatsächlichem Zeitpunkt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Frequenz-Regler und Phase erhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Permittivität",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Permeabilitäts-Regler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Amplitude",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültige Eingabe verworfen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Obergrenze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Wasser-Modell, f gleich, λ/λ0=1/9",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vakuum und Medium unterschiedlich",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Messort verschoben",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Messort per Diagrammklick",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitsprung per Diagrammklick",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Poynting am rechten Messort",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tempo synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Anfang behält Einstellungen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Echte Wiedergabe mit Zeitlupe",
+    "passed": true,
+    "details": "({'u': 0.22079999999999972, 'last': 5775.7}, {'u': 1.609649999999965, 'last': 6701.599999999977})"
+  },
+  {
+    "name": "Pause hält die Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Endbegrenzung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Wiederanlauf am Ende",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tatsächliche Mausrotation",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "3D-Drehung bleibt bei Aktualisierung erhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tastaturrotation",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ansicht zurücksetzen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vakuum-Preset",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1920×1080 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1920×1080 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1920×1080 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1920×1080 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1024×768 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1024×768 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1024×768 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1024×768 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1000×660 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1000×660 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1000×660 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1000×660 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 390×844 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 390×844 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 390×844 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 390×844 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine JavaScript-/Konsolenfehler",
+    "passed": true,
+    "details": "[[], []]"
+  },
+  {
+    "name": "Keine Netzwerkzugriffe",
+    "passed": true,
+    "details": "{'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html07/simulation.html'}"
+  }
+]
