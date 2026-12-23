@@ -1,0 +1,2 @@
+     0x200063 "11 – Amplituden- und Frequenzmodulation | JG1/JG2": ("tk" "Tk")  1334x722+10+10  +10+10
+PASS: standalone .py entry point opens its actual Tk window.

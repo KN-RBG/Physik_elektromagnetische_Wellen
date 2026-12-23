@@ -1,0 +1,48 @@
+OK Anfangswerte und Startphase 
+OK Ein Gitter: Winkel 2 ausgeblendet 
+OK Start nur Zeitpunkte statt Zukunftskurven 
+OK 45°: 50 % T und R, grafische Intensität 
+OK Alle Vektoren r, t, ein sichtbar 
+SCREEN EW09_Start_1366x768.png 1326 722
+OK alpha synchronisierte Eingabe 
+OK beta1 synchronisierte Eingabe 
+OK E synchronisierte Eingabe 
+OK speed synchronisierte Eingabe 
+OK alpha ungültig verworfen 
+OK beta1 ungültig verworfen 
+OK E ungültig verworfen 
+OK Regler aktualisiert Eingabe 
+OK Parallel-Preset: vollständige Reflexion 
+OK Reflexion gegen parallele Komponente 
+SCREEN EW09_Parallel_1366x768.png 1326 722
+OK Senkrecht-Preset: vollständige Transmission 
+SCREEN EW09_Senkrecht_1366x768.png 1326 722
+OK Viertelperiode: alle momentanen E-/B-Pfeile null 
+OK Intensitäten zeitgemittelt unverändert 
+OK Halbe Periode: E-Richtung kehrt um 
+OK B senkrecht zu E der transmittierten Welle 
+OK Fortschreitende Kurven enden synchron 
+OK Winkeländerung bewahrt Phase 
+OK Zweites Gitter aktiv und Winkel angezeigt 
+OK Zweites Gitter: Malus und Bilanz 
+SCREEN EW09_ZweiGitter_1366x768.png 1326 722
+OK Gekreuzte Gitter: T2 null 
+OK Parallele Gitter: T2=T1 
+OK B-Feld unabhängig ausblendbar 
+OK B-Feld wieder sichtbar 
+OK Phasenschieberegler 
+OK Anfang 
+OK Reale Animation und Pause 
+OK Pause hält Zeit 
+OK Fortsetzen 
+OK Automatisches Ende nach 3 Perioden 
+OK Neustart beginnt neu 
+SCREEN EW09_ZweiGitter_1000x690.png 1000 690
+OK Kompakt: relevante Steuerelemente und Daten sichtbar 
+OK Kompakt: MathText vollständig 
+OK Kompakt: Diagrammbeschriftungen vollständig 
+OK Vollständiger Reset 
+SCREEN EW09_EinGitter_1000x690.png 1000 690
+SCREEN EW09_ZweiGitter_1600x900.png 1600 900
+OK Keine Tk-Callbackfehler []
+FINAL 40/40 bestanden

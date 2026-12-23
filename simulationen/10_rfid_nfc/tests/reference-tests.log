@@ -1,0 +1,1 @@
+Unabhängige komplexe Matrixlösung und HF-Quadratur: 162 Parameter-/Bitkombinationen. Max. absolute Abweichungen (SI-Einheiten): {'I2': np.float64(1.1585895741332338e-15), 'U1': np.float64(2.426081113081704e-14), 'Uind': 0.0, 'PL': 2.0816681711721685e-17, 'Psource': 2.7755575615628914e-17, 'energy': 2.7755575615628914e-17}

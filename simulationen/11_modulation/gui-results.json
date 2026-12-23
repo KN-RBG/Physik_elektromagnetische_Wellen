@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Tk-Start, alle Startparameter und AM-Modus",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Fünf Diagramme und keine Zukunftskurven am Anfang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständiges Zeitfenster und Hülle",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Achsentexte im Standardfenster innerhalb der Figur",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe fm",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe ratio",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe Ac",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe m",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Nichtganzzahliges Verhältnis abgelehnt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Übermodulation abgelehnt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "NaN abgelehnt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Trägerverhältnis-Regler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "AM-Regler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "AM-Hüllen exakt und Seitenbänder in FFT",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Hüllen abwählbar, Modulationssignal bleibt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Hüllen wieder sichtbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "AM m=0: reiner Träger",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "DSB-SC: Trägerunterdrückung und signierter Faktor",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "DSB m=0: kein Signal",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "FM: β aktiv, m gesperrt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "β direkt übernommen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "β Regler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "FM: konstante Amplitude und Momentanfrequenz",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "FM β=0: reiner Träger und konstante Frequenz",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitfenster geändert, Füllen passt sich an",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Echter Start/Pause, progressive Kurve",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Pause hält Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Anfang setzt Zeit zurück",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tempo 0,5 angewandt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Alle Hauptbedienelemente in 1000×690 sichtbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Achsenbeschriftungen in 1000×690 innerhalb des Diagramms",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Alle Hauptbedienelemente in 1880×1020 sichtbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Achsenbeschriftungen in 1880×1020 innerhalb des Diagramms",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Tk-Callback-Ausnahme",
+    "passed": true,
+    "details": "[]"
+  }
+]

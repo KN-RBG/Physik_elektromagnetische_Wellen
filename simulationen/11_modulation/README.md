@@ -1,0 +1,37 @@
+# 11 – Amplituden- und Frequenzmodulation (JG1/JG2)
+
+**Entwicklungsstand:** Python-Prototyp getestet, persönliche Freigabe ausstehend. Die HTML-Version und offizielle Veröffentlichung sind noch nicht freigegeben.
+
+## Start
+
+Datei `11_AM_FM.py` herunterladen und mit Python 3 starten. Benötigt NumPy, Matplotlib sowie Tkinter (unter Linux ggf. separat zu installieren). Keine Netzwerkverbindung, keine weiteren Projektdateien.
+
+```bash
+python 11_AM_FM.py
+```
+
+## Didaktische Nutzung
+
+- Vergleiche zunächst AM mit Träger und FM bei gleicher Träger- und Nutzfrequenz. In FM bleibt die Amplitude konstant.
+- Ändere den Modulationsgrad bei AM. Das Spektrum zeigt den Träger und die beiden Seitenbänder bei f_T ± f_N.
+- Der eigene Modus „AM-Produkt (DSB-SC)“ zeigt das reine Produkt aus dem Skript: Der Träger wird unterdrückt. Die Betragshülle ist nicht das vorzeichenbehaftete Nutzsignal; am Nulldurchgang wechselt die Phase des Trägers.
+- Ändere β bei FM und beobachte den Frequenzhub Δf = β f_N, die Momentanfrequenz und die zusätzlichen Seitenbänder.
+- Die Zeitdiagramme wachsen während des Abspielens synchron. „Ganzes Zeitfenster zeigen“ pausiert und zeigt alle Kurven im gewählten Fenster. „Anfang“ setzt die Zeit zurück; „Startwerte“ setzt sämtliche Einstellungen zurück.
+- Die bewusst kleinen Frequenzen und ganzzahligen Trägerverhältnisse sind ein Lehrmodell. Das separate reale Zahlenbeispiel verwendet typische Trägerfrequenzen, ohne die schnellen Schwingungen tatsächlich abzutasten.
+
+## Fachliches Modell
+
+Nutzsignal n(t)=cos(ω_N t); Träger u_T(t)=Û_T cos(ω_T t).
+Konventionelle AM: u=Û_T[1+m n(t)]cos(ω_T t), 0≤m≤1.
+DSB-SC: u=Û_T m n(t)cos(ω_T t).
+FM: u=Û_T cos(ω_T t+β sin(ω_N t)); f_i=f_T+β f_N cos(ω_N t).
+
+FFT: 8 vollständige Nutzperioden, 16384 gleichmäßig verteilte Werte ohne doppelten Endpunkt, kohärentes Rechteckfenster, einseitiges lineares Spannungsspektrum (Innenbins verdoppelt, DC/Nyquist nicht). Frequenzauflösung f_N/8. Das Spektrum wird unabhängig vom fortschreitenden Zeitbild berechnet; dargestellt werden Spektrallinien ab 0,00001 V. Das Modell stellt keine Leistungsdichtespektren, Übertragungskanäle oder Empfänger dar.
+
+## Prüfungen
+
+`python 11_AM_FM.py --test` (7 Sollwerttests; siehe auch `model-tests.log`).
+`python test_reference.py` (zusätzlich SciPy nötig; 282 Fälle).
+`bash run_gui_tests.sh` (Linux-Testumgebung, virtuelles Display; 35 GUI-Prüfungen).
+`bash test_entrypoint.sh` (direkter Start unter virtuellem Display).
+Details: TESTBERICHT.md.

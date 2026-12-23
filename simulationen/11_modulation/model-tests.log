@@ -1,0 +1,12 @@
+test_am_envelope (__main__.ModelTests.test_am_envelope) ... ok
+test_am_sidebands (__main__.ModelTests.test_am_sidebands) ... ok
+test_dsb (__main__.ModelTests.test_dsb) ... ok
+test_fm_frequency (__main__.ModelTests.test_fm_frequency) ... ok
+test_invalid (__main__.ModelTests.test_invalid) ... ok
+test_sampling (__main__.ModelTests.test_sampling) ... ok
+test_zero_modulation (__main__.ModelTests.test_zero_modulation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.027s
+
+OK

@@ -1,0 +1,11 @@
+test_bits (__main__.Tests.test_bits) ... ok
+test_clock (__main__.Tests.test_clock) ... ok
+test_energy (__main__.Tests.test_energy) ... ok
+test_limit (__main__.Tests.test_limit) ... ok
+test_phasors (__main__.Tests.test_phasors) ... ok
+test_resonance (__main__.Tests.test_resonance) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK

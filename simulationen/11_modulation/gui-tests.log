@@ -1,0 +1,41 @@
+OK Tk-Start, alle Startparameter und AM-Modus 
+OK Fünf Diagramme und keine Zukunftskurven am Anfang 
+OK Vollständiges Zeitfenster und Hülle 
+SCREEN EW11_AM_1366x768.png 1326 722
+OK Achsentexte im Standardfenster innerhalb der Figur 
+OK Zahleingabe fm 
+OK Zahleingabe ratio 
+OK Zahleingabe Ac 
+OK Zahleingabe m 
+OK Nichtganzzahliges Verhältnis abgelehnt 
+OK Übermodulation abgelehnt 
+OK NaN abgelehnt 
+OK Trägerverhältnis-Regler synchron 
+OK AM-Regler synchron 
+OK AM-Hüllen exakt und Seitenbänder in FFT 
+OK Hüllen abwählbar, Modulationssignal bleibt 
+OK Hüllen wieder sichtbar 
+OK AM m=0: reiner Träger 
+OK DSB-SC: Trägerunterdrückung und signierter Faktor 
+SCREEN EW11_DSB_SC_1366x768.png 1326 722
+OK DSB m=0: kein Signal 
+OK FM: β aktiv, m gesperrt 
+OK β direkt übernommen 
+OK β Regler synchron 
+OK FM: konstante Amplitude und Momentanfrequenz 
+SCREEN EW11_FM_1366x768.png 1326 722
+OK FM β=0: reiner Träger und konstante Frequenz 
+OK Zeitfenster geändert, Füllen passt sich an 
+OK Vollständiger Reset 
+OK Echter Start/Pause, progressive Kurve 
+OK Pause hält Zeit 
+OK Anfang setzt Zeit zurück 
+OK Tempo 0,5 angewandt 
+SCREEN EW11_Kompakt_1000x690.png 1000 690
+OK Alle Hauptbedienelemente in 1000×690 sichtbar 
+OK Achsenbeschriftungen in 1000×690 innerhalb des Diagramms 
+SCREEN EW11_Breit_1920x1080.png 1880 1020
+OK Alle Hauptbedienelemente in 1880×1020 sichtbar 
+OK Achsenbeschriftungen in 1880×1020 innerhalb des Diagramms 
+OK Keine Tk-Callback-Ausnahme []
+FINAL 35 / 35
