@@ -1,0 +1,41 @@
+OK Start und Defaultwerte
+OK MathText-Labels und gemeinsame UI-Schrift
+OK Wellenkurven und Grenzfläche korrekt
+OK Diagramm vollständig im Fenster: EW08_Grenzflaeche_1320x716.png
+OK Zahleingabe synchron: f
+OK Zahleingabe synchron: n
+OK Zahleingabe synchron: tempo
+OK Schieberegler synchron: f
+OK Schieberegler synchron: n
+OK Schieberegler synchron: tempo
+OK Ungültiger Wert bleibt unverändert
+OK NaN abgewiesen
+OK Start und echter Fortschritt
+OK Kurven folgen der Phase
+OK Pause hält Phase
+OK Zeitregler synchron
+OK Tempoänderung lässt Phase unverändert
+OK Metall: Transmission verschwindet und n-Regler verborgen
+OK Metall: tangentiales Feld an Grenzfläche Null
+OK Diagramm vollständig im Fenster: EW08_Metall_1320x716.png
+OK Stehende Welle: zwei Diagramme und Detektorregler
+OK Detektor am ersten Maximum
+OK Benachbarte Maxima gemerkt und Lichtgeschwindigkeit bestimmt
+OK Diagramm vollständig im Fenster: EW08_Stehwelle_Messung_1320x716.png
+OK Klick im Diagramm verschiebt Detektor
+OK Messwerte löschbar
+OK Frequenzänderung passt λ an und löscht Messwerte
+OK Detektorbereich bleibt physikalisch gültig
+OK Prisma: Strahlenmodell und statische Bedienung
+OK Normale Brechung beider Flächen
+OK Diagramm vollständig im Fenster: EW08_Prisma_1320x716.png
+OK Totalreflexion an zweiter Fläche
+OK Diagramm vollständig im Fenster: EW08_Totalreflexion_1320x716.png
+OK Diagramm vollständig im Fenster: EW08_Prisma_1800x950.png
+OK Reset vollständig
+OK Diagramm vollständig im Fenster: EW08_Kompakt_1000x645.png
+OK Kompakt: relevante Eingabefelder und Schalter sichtbar
+OK Diagramm vollständig im Fenster: EW08_Stehwelle_1000x645.png
+OK Diagramm vollständig im Fenster: EW08_Prisma_1000x645.png
+OK Keine Callback-Ausnahmen
+FINAL 40 / 40

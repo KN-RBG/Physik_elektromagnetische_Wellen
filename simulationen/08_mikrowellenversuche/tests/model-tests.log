@@ -1,0 +1,15 @@
+test_bounds (__main__.ModelTests.test_bounds) ... ok
+test_continuity (__main__.ModelTests.test_continuity) ... ok
+test_fresnel (__main__.ModelTests.test_fresnel) ... ok
+test_geometry (__main__.ModelTests.test_geometry) ... ok
+test_mean (__main__.ModelTests.test_mean) ... ok
+test_metal (__main__.ModelTests.test_metal) ... ok
+test_n_equal (__main__.ModelTests.test_n_equal) ... ok
+test_snell (__main__.ModelTests.test_snell) ... ok
+test_standing (__main__.ModelTests.test_standing) ... ok
+test_wavelength (__main__.ModelTests.test_wavelength) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.033s
+
+OK
