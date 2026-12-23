@@ -9,7 +9,7 @@ import math,sys,time,unittest
 import numpy as np
 from matplotlib.figure import Figure
 from matplotlib.ticker import FuncFormatter,MaxNLocator
-from matplotlib.patches import FancyArrowPatch,Rectangle
+from matplotlib.patches import FancyArrowPatch,Rectangle,Polygon
 # Embedded in each standalone simulation. Tk's Unicode mathematical alphabet
 # falls back to another font on Windows, so draw math labels with MathText.
 import tkinter as _tk
@@ -131,6 +131,40 @@ def phase(p,tau):
                 r1=np.dot(z["r1"],vec(p.beta1))*a,
                 t2=np.dot(z["t2"],transverse(vec(p.beta2)))*a if p.second else np.dot(z["t1"],transverse(vec(p.beta1)))*a,
                 r2=np.dot(z["r2"],vec(p.beta2))*a)
+# Gitterpositionen in Einheiten der Wellenlänge: zwei volle Wellenlängen
+# Abstand. Deshalb ist die lokale Zeitphase an beiden Gittern identisch.
+GRID2=2.
+def wave_field(p,branch,x,tau):
+    """E-Vektor und cB-Vektor entlang x/lambda, ideale stationäre Einzelwellen.
+    Rückreflexion vom zweiten Gitter endet an Gitter 1 (kein weiterer Durchgang).
+    """
+    z=model(p);back=branch in ("r1","r2");x=np.asarray(x,float)
+    phase=2*np.pi*(np.asarray(tau,float)+x-(2*GRID2 if branch=="r2" else 0)) if back else 2*np.pi*(np.asarray(tau,float)-x)
+    e=np.cos(phase)[...,None]*z[branch]
+    cb=np.stack((-e[...,1],e[...,0]),axis=-1)*(-1 if back else 1)
+    return e,cb
+# Orthografische Schrägprojektion: x nach rechts, y nach oben,
+# z nach rechts unten; Werte in normierten Darstellungskoordinaten.
+ZDX=.30; ZDY=-.29
+def project(x,y,z):
+    return np.asarray(x)+ZDX*np.asarray(z),np.asarray(y)+ZDY*np.asarray(z)
+def angle_at(dx,dy):
+    z=dx/ZDX;y=dy-ZDY*z
+    if math.hypot(y,z)<.06:return None
+    return math.degrees(math.atan2(z,y))%180.
+def wire_segments(beta):
+    """Endpoints of equally spaced wires in square [-1,1]^2 (y,z)."""
+    w=vec(beta);n=transverse(w);out=[]
+    for d in np.linspace(-1.35,1.35,15):
+        base=d*n;lo=-99.;hi=99.
+        for b,v in zip(base,w):
+            if abs(v)<1e-12:
+                if abs(b)>1:lo,hi=1,0
+            else:
+                q0,q1=sorted(((-1-b)/v,(1-b)/v));lo=max(lo,q0);hi=min(hi,q1)
+        if lo<=hi:out.append((base+lo*w,base+hi*w))
+    return out
+
 class App:
     def __init__(self,root):
         import tkinter as tk
@@ -169,14 +203,21 @@ class App:
         phbar=ttk.Frame(anim);phbar.pack(fill="x",pady=2)
         self.phasevar=tk.DoubleVar(value=0);self.phasescale=ttk.Scale(phbar,from_=0,to=3,length=105,variable=self.phasevar,command=self.scrub);self.phasescale.pack(side="left",fill="x",expand=True)
         self.phase=tk.StringVar(value=" ");MathLabel(phbar,textvariable=self.phase,size=9).pack(side="right",padx=(4,0))
-        self.showB=tk.BooleanVar(value=True);self.bcheck=ttk.Checkbutton(anim,text="Magnetisches Feld (skaliert)",variable=self.showB,command=self.render);self.bcheck.pack(anchor="w")
+        views=ttk.Frame(anim);views.pack(fill="x")
+        self.showB=tk.BooleanVar(value=True);self.bcheck=ttk.Checkbutton(views,text="Magnetfeld",variable=self.showB,command=self.render);self.bcheck.pack(side="left")
+        self.front=tk.BooleanVar(value=False);self.frontcheck=ttk.Checkbutton(views,text="Frontalansicht",variable=self.front,command=self.render);self.frontcheck.pack(side="left",padx=4)
+        self.showR=tk.BooleanVar(value=True);self.rcheck=ttk.Checkbutton(views,text="Reflexion",variable=self.showR,command=self.render);self.rcheck.pack(side="left")
         info=ttk.LabelFrame(left,text="Intensitäten (zeitlich gemittelt)",padding=3);info.pack(fill="x")
         self.read=tk.StringVar(value=" ");self.readlabel=MathLabel(info,textvariable=self.read,size=9);self.readlabel.pack(anchor="w")
         self.live=tk.StringVar(value=" ");self.livelabel=MathLabel(info,textvariable=self.live,size=9);self.livelabel.pack(anchor="w",pady=(1,0))
         graph=ttk.Frame(body);graph.grid(row=0,column=1,sticky="nsew")
         self.fig=Figure(figsize=(8,6),dpi=100,facecolor=WHITE);self.fig.subplots_adjust(left=.10,right=.93,top=.92,bottom=.12,hspace=.48,wspace=.31)
-        gs=self.fig.add_gridspec(2,2,height_ratios=[1.10,1.]);self.aG1=self.fig.add_subplot(gs[0,0]);self.aG2=self.fig.add_subplot(gs[0,1]);self.aTime=self.fig.add_subplot(gs[1,0]);self.aInt=self.fig.add_subplot(gs[1,1])
+        gs=self.fig.add_gridspec(2,2,height_ratios=[1.10,1.]);self.aG1=self.fig.add_subplot(gs[0,0]);self.aG2=self.fig.add_subplot(gs[0,1]);self.aScene=self.fig.add_subplot(gs[0,:]);self.aTime=self.fig.add_subplot(gs[1,0]);self.aInt=self.fig.add_subplot(gs[1,1])
         self.canvas=FigureCanvasTkAgg(self.fig,master=graph);self.canvas.get_tk_widget().pack(fill="both",expand=True)
+        self.drag_grid=None
+        self.canvas.mpl_connect("button_press_event",self.press_grid)
+        self.canvas.mpl_connect("motion_notify_event",self.drag_motion)
+        self.canvas.mpl_connect("button_release_event",self.release_grid)
         root.protocol("WM_DELETE_WINDOW",self.close);self.sync();self.render()
     def sync(self):
         p=self.p;self.busy=True
@@ -226,7 +267,7 @@ class App:
         else:self.job=self.root.after(55,self.tick)
     def rewind(self):self.stop();self.tau=0.;self.render()
     def reset(self):
-        self.stop();self.p=DEFAULT;self.tau=0.;self.speed=1.;self.showB.set(True);self.sync();self.render()
+        self.stop();self.p=DEFAULT;self.tau=0.;self.speed=1.;self.showB.set(True);self.front.set(False);self.showR.set(True);self.sync();self.render()
     def close(self):self.stop();self.root.destroy()
     def axis(self,a,title,xlabel,ylabel,xlim,ylim):
         a.clear();a.set_title(title,fontsize=10,color=NAVY,pad=3);a.set_xlim(xlim);a.set_ylim(ylim);a.set_xlabel(xlabel,fontsize=9,labelpad=1);a.set_ylabel(ylabel,fontsize=9,labelpad=2);a.grid(True,color=GRID,lw=.6)
@@ -257,11 +298,94 @@ class App:
         return arrows
     def update_arrow(self,ar,v):
         ar.set_positions((0,0),(v[1],v[0]));ar.set_visible(np.linalg.norm(v)>1e-8)
+    def press_grid(self,event):
+        if event.button!=1 or event.xdata is None:return
+        if not self.front.get() and event.inaxes is self.aScene:
+            # Hit region matches the projected wire-frame parallelogram.
+            for k,xc in [("beta1",0.)]+([("beta2",GRID2)] if self.p.second else []):
+                z=(event.xdata-xc)/ZDX;y=event.ydata-ZDY*z
+                if abs(z)<=1.18 and abs(y)<=1.18:
+                    self.drag_grid=(k,xc,"scene");self.drag_motion(event);return
+        elif self.front.get():
+            if event.inaxes is self.aG1:self.drag_grid=("beta1",0.,"front")
+            elif event.inaxes is self.aG2 and self.p.second:self.drag_grid=("beta2",0.,"front")
+            if self.drag_grid:self.drag_motion(event)
+    def drag_motion(self,event):
+        if self.drag_grid is None or event.xdata is None:return
+        k,xc,view=self.drag_grid
+        if view=="scene":
+            if event.inaxes is not self.aScene:return
+            a=angle_at(event.xdata-xc,event.ydata)
+        else:
+            if event.inaxes is not (self.aG1 if k=="beta1" else self.aG2):return
+            a=math.degrees(math.atan2(event.xdata,event.ydata))%180. if math.hypot(event.xdata,event.ydata)>.06 else None
+        if a is not None:self.set(k,float(round(a)%180))
+    def release_grid(self,event):self.drag_grid=None
+    def make_scene(self):
+        p=self.p;a=self.aScene;a.clear();a.set_xlim(-2.20,4.24 if p.second else 2.67);a.set_ylim(-1.60,1.60);a.axis("off")
+        a.set_title("Schrägansicht – Feldverlauf entlang der Ausbreitung",fontsize=10,color=NAVY,pad=3)
+        a.plot([-2.08,4.08 if p.second else 2.46],[0,0],color=MUTED,lw=.9,zorder=1)
+        # Coordinate triad and direction reference.
+        x0=-1.98;y0=-1.02
+        for dx,dy,lbl in [( .46,0,r"$+x$"),(0,.40,r"$+y$"),(.25,-.16,r"$+z$")]:
+            a.annotate("",xy=(x0+dx,y0+dy),xytext=(x0,y0),arrowprops={"arrowstyle":"->","color":MUTED,"lw":.8})
+            a.text(x0+dx+.03,y0+dy+.02,lbl,fontsize=8,color=MUTED)
+        # Project the frame and rotate each conducting wire within its own plane.
+        self.gridhandles={}
+        for k,xc,j in [("beta1",0.,1)]+([("beta2",GRID2,2)] if p.second else []):
+            beta=getattr(p,k)
+            corner=np.array([project(xc,y,z) for y,z in [(-1,-1),(1,-1),(1,1),(-1,1)]])
+            a.add_patch(Polygon(corner,closed=True,facecolor="#f5f7fa",edgecolor=MUTED,alpha=.72,lw=1.3,zorder=2))
+            for v,w in wire_segments(beta):
+                xx,yy=project(xc,np.array([v[0],w[0]]),np.array([v[1],w[1]]));a.plot(xx,yy,color="#9baebd",lw=1.1,zorder=3)
+            d=vec(beta);xx,yy=project(xc,np.array([-.96,.96])*d[0],np.array([-.96,.96])*d[1]);a.plot(xx,yy,color=INK,lw=2.1,zorder=4)
+            self.gridhandles[k]=project(xc,.88*d[0],.88*d[1]);a.plot(*self.gridhandles[k],"o",ms=6,mfc=WHITE,mec=INK,mew=1.4,zorder=8)
+            a.text(xc,1.42,f"Gitter {j} · {fmt(beta,1)}°",ha="center",fontsize=9,color=NAVY,weight="bold")
+            a.text(xc,-1.43,"mit Maus drehen",ha="center",fontsize=8,color=MUTED)
+        for x,label,col in [(-1.19,"Einfall 100 %",RED),(.93,f"Hinter 1: {fmt(100*model(p)['T1'],1)} %",GREEN)]+([(3.12,f"Hinter 2: {fmt(100*model(p)['T2'],1)} %",BLUE)] if p.second else []):
+            a.text(x,1.18,label,ha="center",fontsize=9,color=col,weight="bold")
+        self.scene_specs=[("inc",-2,0,RED,"-",2.1),("t1",0,GRID2 if p.second else 2.35,GREEN,"-",2.3)]
+        if p.second:self.scene_specs.append(("t2",GRID2,4,BLUE,"-",2.3))
+        if self.showR.get():
+            self.scene_specs.append(("r1",-2,0,PURPLE,"--",1.5))
+            if p.second:self.scene_specs.append(("r2",0,GRID2,ORANGE,"--",1.5))
+        self.scene_curves={};self.scene_arrows={}
+        for name,xl,xr,c,ls,lw in self.scene_specs:
+            wave,=a.plot([],[],color=c,lw=lw,ls=ls,zorder=5);self.scene_curves[name]=wave
+            # At selected x, draw the vector from the reference propagation axis.
+            x=(xl+xr)/2
+            ar=FancyArrowPatch((x,0),(x,.1),arrowstyle="-|>",mutation_scale=10,color=c,lw=lw,ls=ls,zorder=7,shrinkA=0,shrinkB=0);a.add_patch(ar)
+            br=FancyArrowPatch((x,0),(x,.1),arrowstyle="-|>",mutation_scale=8,color=NAVY,lw=1.4,ls=":",zorder=6,shrinkA=0,shrinkB=0);a.add_patch(br)
+            self.scene_arrows[name]=(x,ar,br)
+        # Position scale and legend (normalized amplitude, real relative phase).
+        for x in range(-2,5 if p.second else 3):
+            if x not in (-2,0,2):a.text(x,-.93,str(x),fontsize=8,color=MUTED,ha="center")
+        a.text(4.10 if p.second else 2.52,-.72,r"$x/\lambda$",fontsize=8,color=MUTED,ha="right")
+        # Legend in axes-relative position to remain stable with one/two grids.
+        from matplotlib.lines import Line2D
+        handles=[Line2D([0],[0],color=RED,lw=2,label="Einfall (+x)"),Line2D([0],[0],color=GREEN,lw=2,label="Gitter 1: T")]
+        if p.second:handles.append(Line2D([0],[0],color=BLUE,lw=2,label="Gitter 2: T"))
+        if self.showR.get():handles.append(Line2D([0],[0],color=PURPLE,lw=1.5,ls="--",label="Gitter 1: R (−x)"))
+        if p.second and self.showR.get():handles.append(Line2D([0],[0],color=ORANGE,lw=1.5,ls="--",label="Gitter 2: R (−x)"))
+        if self.showB.get():handles.append(Line2D([0],[0],color=NAVY,lw=1.4,ls=":",label=r"$c\vec B$"))
+        a.legend(handles=handles,loc="lower center",bbox_to_anchor=(.50,-.22),ncol=3,fontsize=8,frameon=False,columnspacing=.8,handlelength=1.5,labelspacing=.25)
+    def update_scene(self):
+        p=self.p;factor=.48/p.E
+        for name,xl,xr,c,ls,lw in self.scene_specs:
+            x=np.linspace(xl,xr,max(100,int(100*(xr-xl))));e,b=wave_field(p,name,x,self.tau)
+            xx,yy=project(x,e[:,0]*factor,e[:,1]*factor);self.scene_curves[name].set_data(xx,yy)
+            self.scene_curves[name].set_visible(np.linalg.norm(model(p)[name])>1e-8)
+            x,ar,br=self.scene_arrows[name];ev,bv=wave_field(p,name,x,self.tau)
+            for item,v,visible in [(ar,ev,True),(br,bv,self.showB.get())]:
+                end=project(x,v[0]*factor,v[1]*factor);item.set_positions((x,0),end)
+                item.set_visible(visible and np.linalg.norm(v)>1e-8)
     def render(self,synchronous=False):
-        p=self.p;z=model(p);a=math.cos(2*math.pi*self.tau);key=(p,self.showB.get())
+        p=self.p;z=model(p);a=math.cos(2*math.pi*self.tau);key=(p,self.showB.get(),self.front.get(),self.showR.get())
         static=key!=getattr(self,"_key",None)
         if static:
             self._key=key
+            self.aG1.set_visible(self.front.get());self.aG2.set_visible(self.front.get());self.aScene.set_visible(not self.front.get())
+            self.make_scene()
             self.plane(self.aG1,p.beta1,"Gitter 1 – Feldzerlegung (normiert)")
             self.g1=self.add_arrows(self.aG1,[("inc",RED,"-",2.5),("par",ORANGE,"--",1.9),("t",GREEN,"-",2.5),("r",PURPLE,"-",2),("B",BLUE,":",1.8)])
             if p.second:
@@ -287,12 +411,13 @@ class App:
             for j,v in enumerate(vals):self.aInt.text(j,min(105,v+3),fmt(v,1)+" %",ha="center",fontsize=8,color=INK)
             self.aInt.text(.5,-.17,r"$T$: durchgelassen · $R$: reflektiert",ha="center",fontsize=8,color=MUTED,transform=self.aInt.transAxes)
             if p.second:self.aInt.text(.5,-.25,r"$R_1+R_2+T_2=100$ %",ha="center",fontsize=8,color=MUTED,transform=self.aInt.transAxes)
+        self.update_scene()
         g1=self.g1;g2=self.g2;scale=a/p.E
         for k,v in [("inc",z["inc"]),("par",z["par1"]),("t",z["t1"]),("r",z["r1"]),("B",transverse(z["inc"]))]:
-            self.update_arrow(g1[k],v*scale if k!="B" or self.showB.get() else np.zeros(2))
+            self.update_arrow(g1[k],v*scale if (k!="B" or self.showB.get()) and (k!="r" or self.showR.get()) else np.zeros(2))
         if p.second:
             for k,v in [("inc",z["t1"]),("par",z["par2"]),("t",z["t2"]),("r",z["r2"]),("B",transverse(z["t1"]))]:
-                self.update_arrow(g2[k],v*scale if k!="B" or self.showB.get() else np.zeros(2))
+                self.update_arrow(g2[k],v*scale if (k!="B" or self.showB.get()) and (k!="r" or self.showR.get()) else np.zeros(2))
         else:
             self.update_arrow(g2["t"],z["t1"]*scale);self.update_arrow(g2["B"],transverse(z["t1"])*scale if self.showB.get() else np.zeros(2))
         T=np.linspace(0,self.tau,max(2,int(220*self.tau)+2));v=phase(p,T)
@@ -307,7 +432,7 @@ class App:
         if self.live.get()!=live:self.live.set(live)
         self.phase.set(f"$t/T$ = {fmt(self.tau)}  ·  $t$ = {fmt(self.tau/FREQ*1e9)} ns")
         self.busy=True;self.phasevar.set(self.tau);self.busy=False
-        self.status.set("Zwei ideale Gitter: Einzeldurchgänge ohne Mehrfachreflexion. R nach −x, T nach +x." if p.second else "Ideales verlustfreies Gitter: R nach −x (Phasenumkehr π), T nach +x. Blick entlang +x.")
+        self.status.set("Zwei ideale Gitter: Einzelpass ohne Mehrfachreflexion. Gitter mit Maus ziehen; R nach −x, T nach +x." if p.second else "Ideales verlustfreies Gitter: R nach −x (Phasenumkehr π), T nach +x. Gitter mit Maus drehen.")
         if synchronous:self.canvas.draw()
         else:self.canvas.draw_idle()
 

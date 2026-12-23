@@ -14,11 +14,11 @@ cat >/tmp/ew06-fonts.conf <<'XML'
 </fontconfig>
 XML
 export FONTCONFIG_FILE=/tmp/ew06-fonts.conf
-export XAUTHORITY=/tmp/ew06-xauth DISPLAY=127.0.0.1:171
+export XAUTHORITY=/tmp/ew06-xauth DISPLAY=127.0.0.1:173
 : > "$XAUTHORITY"; chmod 600 "$XAUTHORITY"
 cookie=$(python -c 'import secrets;print(secrets.token_hex(16))')
 xauth -f "$XAUTHORITY" add "$DISPLAY" MIT-MAGIC-COOKIE-1 "$cookie"
-sim05-local/tools/xvfb/usr/bin/Xvfb :171 -screen 0 1650x950x24 -listen tcp -nolisten unix -nolisten local -auth "$XAUTHORITY" -noreset > kapitel-em-wellen/06/xvfb.log 2>&1 & pid=$!
+sim05-local/tools/xvfb/usr/bin/Xvfb :173 -screen 0 1650x950x24 -listen tcp -nolisten unix -nolisten local -auth "$XAUTHORITY" -noreset > kapitel-em-wellen/06/xvfb.log 2>&1 & pid=$!
 trap 'kill "$pid" 2>/dev/null || true' EXIT
 sleep 2
 python -u kapitel-em-wellen/06/test_gui.py > kapitel-em-wellen/06/gui-tests.log 2>&1

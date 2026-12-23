@@ -1,9 +1,17 @@
 OK Anfangswerte und Startphase 
+OK Schrägansicht als Startansicht 
 OK Ein Gitter: Winkel 2 ausgeblendet 
 OK Start nur Zeitpunkte statt Zukunftskurven 
 OK 45°: 50 % T und R, grafische Intensität 
 OK Alle Vektoren r, t, ein sichtbar 
 SCREEN EW09_Start_1366x768.png 1326 722
+DRAG press beta1 ('beta1', 0.0, 'scene') 45.0 pixel 497.99128004946215 519.8168447598912 height 651.6557377049179
+DRAG move beta1 ('beta1', 0.0, 'scene') 70.0 target 70 pixel 508.2750466858342 493.6220257103151 height 651.6557377049179
+OK Mausdrag Gitter 1 synchronisiert Winkel und Regler 
+OK Frontalansicht bleibt separat verfügbar 
+OK Mausdrag auch in der Frontalansicht 
+SCREEN EW09_Frontal_1366x768.png 1326 722
+OK Reflexion ausblendbar, Transmission unverändert 
 OK alpha synchronisierte Eingabe 
 OK beta1 synchronisierte Eingabe 
 OK E synchronisierte Eingabe 
@@ -24,6 +32,9 @@ OK B senkrecht zu E der transmittierten Welle
 OK Fortschreitende Kurven enden synchron 
 OK Winkeländerung bewahrt Phase 
 OK Zweites Gitter aktiv und Winkel angezeigt 
+DRAG press beta2 ('beta2', 2.0, 'scene') 90.0 pixel 663.6382478362691 471.8498054695171 height 651.6557377049179
+DRAG move beta2 ('beta2', 2.0, 'scene') 126.0 target 126 pixel 657.2525735857678 439.60714991618045 height 651.6557377049179
+OK Mausdrag Gitter 2 unabhängig 
 OK Zweites Gitter: Malus und Bilanz 
 SCREEN EW09_ZweiGitter_1366x768.png 1326 722
 OK Gekreuzte Gitter: T2 null 
@@ -40,9 +51,12 @@ OK Neustart beginnt neu
 SCREEN EW09_ZweiGitter_1000x690.png 1000 690
 OK Kompakt: relevante Steuerelemente und Daten sichtbar 
 OK Kompakt: MathText vollständig 
+DRAG press beta2 ('beta2', 2.0, 'scene') 90.0 pixel 417.3534409937888 430.10253456221193 height 594.0
+DRAG move beta2 ('beta2', 2.0, 'scene') 16.0 target 15 pixel 401.76836664947984 495.28972997301685 height 594.0
+OK Mausdrag auch im kompakten Fenster 
 OK Kompakt: Diagrammbeschriftungen vollständig 
 OK Vollständiger Reset 
 SCREEN EW09_EinGitter_1000x690.png 1000 690
 SCREEN EW09_ZweiGitter_1600x900.png 1600 900
 OK Keine Tk-Callbackfehler []
-FINAL 40/40 bestanden
+FINAL 47/47 bestanden

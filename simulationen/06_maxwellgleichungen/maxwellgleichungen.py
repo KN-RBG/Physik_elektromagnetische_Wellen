@@ -29,7 +29,7 @@ SIGNALS=("Sinus","Konstant","Lineare Rampe")
 # label, symbol, unit, minimum, maximum, resolution, initial
 PARAMS=(
  (("q","Ladung","q","nC",-20,20,.5,10),("r","Kugelradius","r","cm",2,28,.5,10)),
- (("b","Feldskala","B₀","mT",-10,10,.5,5),("r","Kugelradius","r","cm",2,24,.5,12)),
+ (("b","Innenfeld","B₀","mT",-10,10,.5,5),("r","Kugelradius","r","cm",2,24,.5,12)),
  (("a","Feldamplitude","B₀","mT",0,100,1,50),("f","Frequenz","f","Hz",.1,3,.1,1),
   ("R","Feldradius","R","cm",3,15,.5,10),("r","Konturradius","r","cm",1,25,.5,12)),
  (("a","Feldamplitude","E₀","kV/m",0,200,2,100),("f","Frequenz","f","kHz",.1,20,.1,5),
@@ -86,16 +86,39 @@ def electric_field(x,z,positions,charges):
         dx=x-xp;rr=dx**2+z**2;rr=np.where(rr<1e-10,np.nan,rr)
         ex+=q/(4*math.pi*EPS0)*dx/rr**1.5;ez+=q/(4*math.pi*EPS0)*z/rr**1.5
     return ex,ez
-def magnetic_field(x,z,B0,a=.055):
-    """Smooth axisymmetric dipole-like field from A_phi=M*rho/(r²+a²)^(3/2)."""
-    M=B0*a**3/2;den=(x*x+z*z+a*a)**2.5
-    return 3*M*x*z/den, M*(2*z*z-x*x+2*a*a)/den
-def magnetic_normal(theta,r,B0,a=.055):
+MAGNET_RADIUS=.055
+MAGNET_LINES=(.095,.145,.205,.27)
+def magnetic_field(x,z,B0,a=MAGNET_RADIUS):
+    """Uniformly magnetized sphere; B0 is the signed homogeneous interior B.
+    The exterior point-dipole field is exact for this model. Normal B is
+    continuous at the spherical boundary; the tangential jump is physical.
+    """
+    x,z=np.asarray(x,dtype=float),np.asarray(z,dtype=float)
+    rr=x*x+z*z;inside=rr<=a*a
+    den=np.where(inside,1.,rr**2.5)
     M=B0*a**3/2
-    return 2*M*np.cos(theta)/(r*r+a*a)**1.5
-def magnetic_hemisphere_flux(r,B0,a=.055):
-    M=B0*a**3/2
-    return 2*math.pi*M*r*r/(r*r+a*a)**1.5
+    return np.where(inside,0.,3*M*x*z/den),np.where(inside,B0,M*(2*z*z-x*x)/den)
+def magnetic_normal(theta,r,B0,a=MAGNET_RADIUS):
+    return B0*(1. if r<=a else (a/r)**3)*np.cos(theta)
+def magnetic_hemisphere_flux(r,B0,a=MAGNET_RADIUS):
+    return math.pi*r*r*B0*(1. if r<=a else (a/r)**3)
+def magnetic_closed_line(equator,a=MAGNET_RADIUS,n=241):
+    """Return one analytic closed field line in the x>=0 meridional plane.
+
+    Exterior: radius=equator*sin(theta)^2 (point dipole).
+    Interior: straight line parallel to magnetization, exact uniform B.
+    Sequence follows +B0 orientation. Reflection x->-x gives the other half.
+    """
+    if equator<=a:raise ValueError("exterior equatorial crossing must exceed magnet radius")
+    theta0=math.asin(math.sqrt(a/equator))
+    theta=np.linspace(theta0,math.pi-theta0,n)
+    radial=equator*np.sin(theta)**2
+    x=radial*np.sin(theta);z=radial*np.cos(theta)
+    # Force exact intersection coordinates and exact closure at the spherical surface.
+    xc=a*math.sin(theta0);zc=a*math.cos(theta0)
+    x[0]=x[-1]=xc;z[0]=zc;z[-1]=-zc
+    inner_z=np.linspace(-zc,zc,61)[1:]
+    return np.concatenate([x,np.full_like(inner_z,xc)]),np.concatenate([z,inner_z]),n
 
 class App:
     def __init__(self,root):
@@ -277,29 +300,64 @@ class App:
         self.info.set("Ladung auf der Kugeloberfläche: Fluss im idealen Punktmodell nicht definiert." if not math.isfinite(Q) else "Statisches Modell · elektrischer Fluss ist vorzeichenbehaftet.")
     def draw_magnetic(self):
         a,b,c,d=self.ax;r=self.p["r"]/100;B0=self.p["b"]*1e-3
-        self.field_axes(a,"B-Feld · Kugelschnitt",r"$x$ / cm",r"$z$ / cm")
-        x=np.linspace(-.28,.28,81);z=np.linspace(-.28,.28,81);xx,zz=np.meshgrid(x,z);bx,bz=magnetic_field(xx,zz,B0);mag=np.hypot(bx,bz)
-        if B0!=0:a.streamplot(x*100,z*100,bx,bz,density=1.05,color=BLUE,linewidth=.85,arrowsize=.9)
-        a.add_patch(Circle((0,0),5.5,facecolor="#dceaf5",edgecolor=BLUE,alpha=.45,zorder=0));a.add_patch(Circle((0,0),r*100,fill=False,lw=2,ls="--",ec=GREEN))
+        self.field_axes(a,"B-Feld · Kugelmagnet",r"$x$ / cm",r"$z$ / cm")
+        # Exact closed curves, not a numerically seeded streamplot. Every
+        # exterior segment connects through an interior segment into one path.
+        a.set_xlim(-28,28);a.set_ylim(-max(14.,r*100+2),max(14.,r*100+2))
+        a.add_patch(Circle((0,0),MAGNET_RADIUS*100,facecolor="#e8edf0",edgecolor=GRAY,lw=1.4,zorder=1))
+        if B0!=0:
+            poles=("N","S") if B0>0 else ("S","N")
+            for y,pol in zip((MAGNET_RADIUS*68,-MAGNET_RADIUS*68),poles):
+                a.text(0,y,pol,ha="center",va="center",color=RED if pol=="N" else BLUE,fontweight="bold",fontsize=11,zorder=4)
+            for i,L in enumerate(MAGNET_LINES):
+                xx,zz,no=magnetic_closed_line(L)
+                for side in (-1,1):
+                    x=side*xx*100;z=zz*100
+                    a.plot(x,z,color=BLUE,lw=1.35,zorder=2)
+                    # At the outer equator the field points down for +B0.
+                    # At the inner equator the field points up for +B0.
+                    indices=[no//2]
+                    if i==len(MAGNET_LINES)-1:indices.append(no+(len(x)-no)//2)
+                    for mid in indices:
+                        j,k=mid-4,mid+4
+                        if B0<0:j,k=k,j
+                        a.add_patch(FancyArrowPatch((x[j],z[j]),(x[k],z[k]),arrowstyle="-|>",mutation_scale=12,color=BLUE,lw=1.4,zorder=3))
+        else:
+            a.text(0,0,r"$B_0=0$",ha="center",va="center",color=GRAY,zorder=4)
+        a.add_patch(Circle((0,0),r*100,fill=False,lw=1.8,ls="--",ec=GREEN,zorder=5))
         phi=magnetic_hemisphere_flux(r,B0)
-        self.text_panel(b,[(r"$\oint\vec{B}\cdot\mathrm{d}\vec{A}=0$",INK),(r"$\Phi_\mathrm{oben}="+sci(phi*1e6)+r"\ \mathrm{\mu Wb}$",BLUE),(r"$\Phi_\mathrm{unten}="+sci(-phi*1e6)+r"\ \mathrm{\mu Wb}$",BLUE),("Summe: 0 · kein magnetischer Monopol.\nBlau: dipolähnliches Stromfeld.",GREEN)])
+        self.text_panel(b,[(r"$\oint\vec{B}\cdot\mathrm{d}\vec{A}=0$",INK),(r"$\Phi_\mathrm{oben}="+sci(phi*1e6)+r"\ \mathrm{\mu Wb}$",BLUE),(r"$\Phi_\mathrm{unten}="+sci(-phi*1e6)+r"\ \mathrm{\mu Wb}$",BLUE),("Summe: 0 · kein magnetischer Monopol.\nMagnetisierte Kugel: innen homogen.",GREEN)])
         self.common(c,r"$\theta$ / Grad",r"$B_\mathrm{n}$ / mT")
         th=np.linspace(0,math.pi,301);bn=magnetic_normal(th,r,B0)*1e3
         c.plot(th*180/math.pi,bn,color=BLUE,lw=2);c.fill_between(th*180/math.pi,0,bn,where=bn>=0,color=BLUE,alpha=.18);c.fill_between(th*180/math.pi,0,bn,where=bn<=0,color=RED,alpha=.18);c.set_xlim(0,180);c.axhline(0,color=GRAY,lw=.8);c.set_title("Normalkomponente",color=INK)
         d.clear();d.axis("off");d.set_title("Deutung",color=INK,loc="left")
-        for i,s in enumerate(["Magnetische Feldlinien schließen sich.\nKeine Quellen oder Senken.",
+        for i,s in enumerate(["Grau: Kugelmagnet (Radius 5,5 cm).\nGestrichelt: Gauß-Kugel.",
+                              "Magnetische Feldlinien schließen sich.\nKeine Quellen oder Senken.",
                               "Oberer und unterer Halbkugelfluss:\ngleich groß, entgegengesetzt.",
-                              "Nettofluss null. Das bedeutet nicht,\ndass überall das Feld null ist."]):
-            d.text(.01,.93-i*.30,s,transform=d.transAxes,va="top",fontsize=10,color=INK)
-        self.info.set("Statisches Modell · glattes axialsymmetrisches Stromfeld, keine isolierten magnetischen Pole.")
+                              "Nettofluss null, nicht überall Feld null."]):
+            d.text(.01,.93-i*.23,s,transform=d.transAxes,va="top",fontsize=10,color=INK)
+        self.info.set("Statisches Modell · homogen magnetisierte Kugel. Feldlinien schließen sich durch den Magneten.")
+    def axial_marker(self,ax,x,y,rad,sign,color,transform=None,zorder=3):
+        """Geometric circle with dot or cross; no Unicode/font dependence."""
+        tr=ax.transData if transform is None else transform
+        ax.add_patch(Circle((x,y),rad,fill=False,edgecolor=color,lw=1.05,transform=tr,zorder=zorder))
+        if sign>0:
+            ax.add_patch(Circle((x,y),rad*.25,facecolor=color,edgecolor="none",transform=tr,zorder=zorder+1))
+        else:
+            d=rad*.56
+            for sign2 in (-1,1):
+                ax.plot([x-d,x+d],[y-sign2*d,y+sign2*d],color=color,lw=1.05,transform=tr,zorder=zorder+1,solid_capstyle="round")
     def plot_circles(self,ax,axial,circ,R,r,ampere_mode):
         ac=RED if ampere_mode else BLUE;cc=BLUE if ampere_mode else RED
         self.field_axes(ax,"Querschnitt · Blick aus positiver z-Richtung",r"$x$ / cm",r"$y$ / cm")
         ax.add_patch(Circle((0,0),R,facecolor=ac,edgecolor=ac,alpha=.11,lw=1.4));ax.add_patch(Circle((0,0),R,fill=False,ec=ac,lw=1.5))
         if abs(axial)>1e-14:
-            for x in np.linspace(-R*.8,R*.8,5):
-                for y in np.linspace(-R*.8,R*.8,5):
-                    if x*x+y*y<(R*.91)**2:ax.text(x,y,"⊙" if axial>0 else "⊗",ha="center",va="center",color=ac,fontsize=12)
+            count=1 if R<5 else (3 if R<8 else 5)
+            mr=max(.90,min(1.15,R*.105))
+            coords=[0.] if count==1 else np.linspace(-R*.75,R*.75,count)
+            for x in coords:
+                for y in coords:
+                    if math.hypot(x,y)+mr<R:self.axial_marker(ax,x,y,mr,np.sign(axial),ac)
         sign=np.sign(circ)
         for rad in sorted({max(2.,R*.5),R*1.35,r}):
             if rad>27:continue
@@ -309,7 +367,13 @@ class App:
                     end=angle+sign*.17
                     ax.add_patch(FancyArrowPatch((rad*math.cos(angle),rad*math.sin(angle)),(rad*math.cos(end),rad*math.sin(end)),arrowstyle="-|>",mutation_scale=12,color=cc,lw=1.5))
         ax.add_patch(Circle((0,0),r,fill=False,ls="--",ec=GREEN,lw=1.6))
-        ax.text(.02,.02,"⊙ aus der Ebene · ⊗ in die Ebene",transform=ax.transAxes,fontsize=8,color=GRAY,va="bottom",bbox=dict(fc="white",ec="none",alpha=.85))
+        # Leave space in the middle so the large green test contour is not occluded.
+        for left in (.015,.64):
+            ax.add_patch(Rectangle((left,.012),.345,.062,transform=ax.transAxes,facecolor="white",edgecolor="none",alpha=.93,zorder=6))
+        self.axial_marker(ax,.045,.043,.015,1,GRAY,ax.transAxes,zorder=7)
+        self.axial_marker(ax,.67,.043,.015,-1,GRAY,ax.transAxes,zorder=7)
+        ax.text(.07,.043,"aus Ebene",transform=ax.transAxes,fontsize=8,color=GRAY,va="center",zorder=8)
+        ax.text(.695,.043,"in Ebene",transform=ax.transAxes,fontsize=8,color=GRAY,va="center",zorder=8)
     def trace(self,ax,t,vals,current,curval,color,label,yl,title):
         self.common(ax,r"$t$ / "+("ms" if self.mode==3 else "s"),yl)
         mx=max(np.max(np.abs(vals))*1.12,abs(curval)*1.12,1e-12);mx=max(mx,0.02 if self.mode==2 else .001)
@@ -415,6 +479,37 @@ class ModelTests(unittest.TestCase):
         x=.07;z=.11;h=1e-6;f=lambda x,z:magnetic_field(x,z,.005)
         div=( (x+h)*f(x+h,z)[0]-(x-h)*f(x-h,z)[0])/(2*h*x)+(f(x,z+h)[1]-f(x,z-h)[1])/(2*h)
         self.assertLess(abs(div),1e-9)
+    def test_magnetic_inside_outside(self):
+        a=MAGNET_RADIUS;B0=.005
+        bx,bz=magnetic_field(np.array([0.,a/3,0.,2*a]),np.array([0.,a/2,2*a,0.]),B0)
+        self.assertClose(bx,[0,0,0,0]);self.assertClose(bz,[B0,B0,B0/8,-B0/16])
+    def test_magnetic_boundary_normal(self):
+        a=MAGNET_RADIUS;theta=np.linspace(0,math.pi,15)
+        self.assertClose(magnetic_normal(theta,a,.005),.005*np.cos(theta))
+        self.assertClose(magnetic_normal(theta,a*(1+1e-12),.005),.005*np.cos(theta))
+    def test_magnetic_lines_closed(self):
+        for L in MAGNET_LINES:
+            x,z,n=magnetic_closed_line(L)
+            self.assertClose([x[0],z[0]],[x[-1],z[-1]])
+            self.assertClose(np.hypot(x[[0,n-1]],z[[0,n-1]]),[MAGNET_RADIUS]*2)
+            self.assertClose(x[n:],np.full(len(x)-n,x[0]))
+            self.assertTrue(np.all(np.hypot(x[1:n-1],z[1:n-1])>MAGNET_RADIUS))
+            self.assertTrue(np.all(np.hypot(x[n:-1],z[n:-1])<MAGNET_RADIUS))
+    def test_magnetic_lines_field_tangent(self):
+        for L in MAGNET_LINES:
+            x,z,n=magnetic_closed_line(L)
+            for side in (-1,1):
+                X=side*x
+                for k in (n//4,n//2,3*n//4,n+15,n+30):
+                    dx=X[k+1]-X[k-1];dz=z[k+1]-z[k-1]
+                    bx,bz=magnetic_field(X[k],z[k],.005)
+                    self.assertGreater((dx*bx+dz*bz)/(math.hypot(dx,dz)*math.hypot(bx,bz)),.9999)
+                    bx2,bz2=magnetic_field(X[k],z[k],-.005)
+                    self.assertClose([bx2,bz2],[-bx,-bz])
+    def test_magnetic_flux_inside(self):
+        r=.02;B0=.005
+        self.assertClose(magnetic_hemisphere_flux(r,B0),math.pi*r*r*B0)
+        self.assertClose(magnetic_hemisphere_flux(r,-B0),-math.pi*r*r*B0)
     def test_param_extremes(self):
         for fn,amp,f in ((faraday,.1,3),(ampere,2e5,2e4)):
             for R in (.03,.15):

@@ -32,3 +32,25 @@ for a,b,b2 in itertools.product([0,31,90,135,180],[0,45,82,90,180],[0,45,90,105,
 assert errphase<1e-12
 print(f'OK {cnt} Phasenfälle ×121 Zeitpunkte; max. abs. Abweichung {errphase:.3g} V/m; B senkrecht zu E')
 print('FINAL 2/2 bestanden')
+# Spatial wave fields, continuity and B direction at the actual grid locations.
+cnt=0;worst=0
+for a,b,c,E in itertools.product([0,31,90,175],[0,45,90,133],[0,45,90,131],[1,5,10]):
+ p=m.Params(alpha=a,beta1=b,beta2=c,E=E,second=True);z=m.model(p)
+ t=np.linspace(0,3,121)
+ for name,x,side in [('inc',-.37,1),('t1',.85,1),('t2',2.45,1),('r1',-.63,-1),('r2',1.72,-1)]:
+    Evec,Bvec=m.wave_field(p,name,x,t);shift=x if side==1 else -x+(2*m.GRID2 if name=='r2' else 0)
+    expected=np.real(np.exp(2j*np.pi*(t-shift)))[:,None]*z[name]
+    worst=max(worst,np.max(abs(Evec-expected)),np.max(abs(Bvec[:,0]+side*Evec[:,1])),np.max(abs(Bvec[:,1]-side*Evec[:,0])))
+ for x,n1,n2,n3 in [(0,'inc','r1','t1'),(m.GRID2,'t1','r2','t2')]:
+    E1=m.wave_field(p,n1,x,t)[0];E2=m.wave_field(p,n2,x,t)[0];E3=m.wave_field(p,n3,x,t)[0]
+    assert np.allclose(E1+E2,E3,atol=1e-12)
+ cnt+=1
+assert worst<1e-12
+print(f'OK {cnt} räumliche Feldfälle ×121 Zeitpunkte; Phasenfortschritt, tangentiale Kontinuität an beiden Gittern, B-Richtung, max. abs. Abweichung {worst:.3g}')
+for angle in np.linspace(0,179.5,360):
+ y,z=m.vec(angle);dx,dy=m.project(0,y,z);assert abs(m.angle_at(dx,dy)-angle)<1e-10
+ for v,w in m.wire_segments(angle):
+    assert np.max(np.abs([v,w]))<=1+1e-10
+    assert abs(np.linalg.det(np.stack([v-w,m.vec(angle)])))<1e-10
+print('OK 360 Winkel: inverse Mausprojektion und parallele Drahtgeometrie')
+print('GESAMT FINAL 4/4 bestanden')

@@ -14,9 +14,14 @@ test_gauss_dipole (__main__.ModelTests.test_gauss_dipole) ... ok
 test_gauss_point (__main__.ModelTests.test_gauss_point) ... ok
 test_gauss_sign (__main__.ModelTests.test_gauss_sign) ... ok
 test_gauss_zero_boundary (__main__.ModelTests.test_gauss_zero_boundary) ... ok
+test_magnetic_boundary_normal (__main__.ModelTests.test_magnetic_boundary_normal) ... ok
 test_magnetic_center (__main__.ModelTests.test_magnetic_center) ... ok
 test_magnetic_divergence (__main__.ModelTests.test_magnetic_divergence) ... ok
 test_magnetic_flux (__main__.ModelTests.test_magnetic_flux) ... ok
+test_magnetic_flux_inside (__main__.ModelTests.test_magnetic_flux_inside) ... ok
+test_magnetic_inside_outside (__main__.ModelTests.test_magnetic_inside_outside) ... ok
+test_magnetic_lines_closed (__main__.ModelTests.test_magnetic_lines_closed) ... ok
+test_magnetic_lines_field_tangent (__main__.ModelTests.test_magnetic_lines_field_tangent) ... ok
 test_magnetic_normal (__main__.ModelTests.test_magnetic_normal) ... ok
 test_param_extremes (__main__.ModelTests.test_param_extremes) ... ok
 test_ramp (__main__.ModelTests.test_ramp) ... ok
@@ -25,6 +30,6 @@ test_sin_zero (__main__.ModelTests.test_sin_zero) ... ok
 test_temporal_cardinal_exact (__main__.ModelTests.test_temporal_cardinal_exact) ... ok
 
 ----------------------------------------------------------------------
-Ran 25 tests in 0.017s
+Ran 30 tests in 0.011s
 
 OK

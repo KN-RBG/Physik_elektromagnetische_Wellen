@@ -13,9 +13,14 @@ OK Progressive to 50%
 OK Invalid input retained
 OK Clamped input to max
 OK Slider synchronizes rounded input
+OK Axial smallest radius single readable dot
+OK Axial positive geometric markers
+SCREEN EW06_Faraday_Punkt_1336x738.png 1336 738
+OK Axial negative geometric crosses
+SCREEN EW06_Faraday_Kreuz_1336x738.png 1336 738
 OK Constant mode and rewind
 OK Ramp plateau
-ANIM 1.5594657412500055 1.6413435634500047 True
+ANIM 1.6799511637500018 1.8649124389500058 True
 OK Animation advances
 OK Pause
 OK Reset all Faraday
@@ -36,8 +41,14 @@ OK Charge on surface warning
 OK One charge flux positive
 OK Charge reversal flux negative
 OK Magnetic mode
+OK Magnetic 8 geometric closed curves
+OK Magnetic north above south
 SCREEN EW06_Magnetisch_1336x738.png 1336 738
 OK Magnetic reversal
+OK Pole labels reverse
+SCREEN EW06_Magnetisch_Umpolung_1336x738.png 1336 738
+OK Gauss sphere inside magnet
+SCREEN EW06_Magnetisch_Innen_1336x738.png 1336 738
 OK Zero field
 GEOM 1000 690 732 601 732.0 601.0 262 83
 OK Elektrisch compact axes
@@ -56,8 +67,11 @@ OK Ampere compact axes
 OK Ampere compact settings fit
 SCREEN EW06_Ampere_1000x690.png 1000 690
 GEOM 1600 900 1332 811 1332.0 811.0 262 83
+OK Magnetic wide axes
+SCREEN EW06_Magnetisch_1600x900.png 1600 900
+GEOM 1600 900 1332 811 1332.0 811.0 262 83
 OK Wide axes
 SCREEN EW06_Faraday_1600x900.png 1600 900
 OK No Tk callback exceptions
 ERRORS []
-FINAL 43 / 43
+FINAL 51 / 51

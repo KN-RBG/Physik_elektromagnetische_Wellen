@@ -1,3 +1,6 @@
 OK 7098 Malus- und Vektorfälle: max. Verhältnisabweichung 8.88e-16, Vektorabweichung 4.08e-15 V/m, Bilanz 9.99e-16
 OK 125 Phasenfälle ×121 Zeitpunkte; max. abs. Abweichung 1.33e-15 V/m; B senkrecht zu E
 FINAL 2/2 bestanden
+OK 192 räumliche Feldfälle ×121 Zeitpunkte; Phasenfortschritt, tangentiale Kontinuität an beiden Gittern, B-Richtung, max. abs. Abweichung 3.33e-14
+OK 360 Winkel: inverse Mausprojektion und parallele Drahtgeometrie
+GESAMT FINAL 4/4 bestanden
