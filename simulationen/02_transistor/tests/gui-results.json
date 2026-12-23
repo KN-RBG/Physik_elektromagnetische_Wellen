@@ -1,6 +1,6 @@
 [
   {
-    "name": "Startwerte und Sperrbereich",
+    "name": "Startwerte Schalter: Lampe aus und Sperre",
     "passed": true,
     "details": ""
   },
@@ -10,12 +10,7 @@
     "details": ""
   },
   {
-    "name": "Grafik nach Initialisierung innerhalb Canvas",
-    "passed": true,
-    "details": "(np.float64(1028.2), 1060)"
-  },
-  {
-    "name": "Verstärker-Arbeitspunkt aktiv",
+    "name": "Aktiver Bereich mit teilweise leuchtender Lampe",
     "passed": true,
     "details": ""
   },
@@ -40,7 +35,7 @@
     "details": ""
   },
   {
-    "name": "Schalten erreicht Sättigung",
+    "name": "Schalten erreicht Sättigung und volle Lampenleistung",
     "passed": true,
     "details": ""
   },
@@ -105,7 +100,7 @@
     "details": ""
   },
   {
-    "name": "Vollständiger Reset",
+    "name": "Vollständiger Reset Schalter",
     "passed": true,
     "details": ""
   },
@@ -115,32 +110,152 @@
     "details": ""
   },
   {
-    "name": "Schmaler aktiver Bereich wird automatisch gezoomt",
+    "name": "Verstärkermodus und mittiger Arbeitspunkt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitdiagramme beginnen bei null",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinusquelle als Schaltsymbol gezeichnet",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinusverstärkung invertiert −10, korrekt fortschreitend",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Übersteuerung oben/unten, harte Modellgrenzen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Clipping-Zeitanteile angezeigt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Arbeitspunkt einstellbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Arbeitspunkt-Preset wieder mittig",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Wechselamplitude bei Null",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Statische Kennlinien im Verstärkermodus wieder verfügbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Arbeitspunkt über statische Kennlinie anklickbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zurück zu Zeitdiagrammen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Phasenregler",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Anfang setzt Zeit auf null",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Reale Animation und Pause",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Pause hält Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Fortsetzen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Automatisches Ende nach 3 Perioden",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Neustart beginnt neu",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Verstärker Steuerelemente sichtbar 1000×690",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Livewerte vollständig 1000×690",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Verstärker Steuerelemente sichtbar 1000×660",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Livewerte vollständig 1000×660",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Verstärker Steuerelemente sichtbar 1600×900",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Livewerte vollständig 1600×900",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Verstärker Steuerelemente sichtbar 1920×1080",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Livewerte vollständig 1920×1080",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Schalter kompakt alle sichtbaren Steuerelemente",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Schmaler aktiver Bereich wird weiterhin automatisch gezoomt",
     "passed": true,
     "details": "(np.float64(0.6995199999999999), np.float64(0.70168))"
   },
   {
-    "name": "Bedienelemente sichtbar 1000×660",
-    "passed": true,
-    "details": ""
-  },
-  {
-    "name": "Legende ohne Überlappung 1000×660",
-    "passed": true,
-    "details": ""
-  },
-  {
-    "name": "Bedienelemente sichtbar 1920×1080",
-    "passed": true,
-    "details": ""
-  },
-  {
-    "name": "Legende ohne Überlappung 1920×1080",
-    "passed": true,
-    "details": ""
-  },
-  {
-    "name": "Auch bei unerreichbarer Sättigung alle Bedienelemente sichtbar",
+    "name": "Vollständiger Reset aller Einstellungen",
     "passed": true,
     "details": ""
   },

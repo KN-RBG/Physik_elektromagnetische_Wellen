@@ -1,12 +1,11 @@
-OK Startwerte und Sperrbereich 
+OK Startwerte Schalter: Lampe aus und Sperre 
 OK Nur Symbol- und Spannungspfeil bei Sperre 
-OK Grafik nach Initialisierung innerhalb Canvas (np.float64(1028.2), 1060)
-OK Verstärker-Arbeitspunkt aktiv 
+OK Aktiver Bereich mit teilweise leuchtender Lampe 
 OK Fünf Pfeile bei Leitung 
 OK Stromrichtung B aufwärts, C und E abwärts 
 OK Elektronenfluss kehrt drei Strompfeile um 
 OK npn-Schaltsymbol und Spannungsrichtung unverändert 
-OK Schalten erreicht Sättigung 
+OK Schalten erreicht Sättigung und volle Lampenleistung 
 OK Sperren schaltet Strom aus 
 OK Eingang Dezimalkomma und Regler 
 OK Basiswiderstand Eingabe 
@@ -19,13 +18,37 @@ OK Obergrenze
 OK Kennlinie über 0–10 V 
 OK Stromkennlinie anklickbar 
 OK Spannungskennlinie anklickbar 
-OK Vollständiger Reset 
+OK Vollständiger Reset Schalter 
 OK Sättigung außerhalb Eingabebereich klar ausgewiesen 
-OK Schmaler aktiver Bereich wird automatisch gezoomt (np.float64(0.6995199999999999), np.float64(0.70168))
-OK Bedienelemente sichtbar 1000×660 
-OK Legende ohne Überlappung 1000×660 
-OK Bedienelemente sichtbar 1920×1080 
-OK Legende ohne Überlappung 1920×1080 
-OK Auch bei unerreichbarer Sättigung alle Bedienelemente sichtbar 
+OK Verstärkermodus und mittiger Arbeitspunkt 
+OK Zeitdiagramme beginnen bei null 
+OK Sinusquelle als Schaltsymbol gezeichnet 
+OK Sinusverstärkung invertiert −10, korrekt fortschreitend 
+OK Übersteuerung oben/unten, harte Modellgrenzen 
+OK Clipping-Zeitanteile angezeigt 
+OK Arbeitspunkt einstellbar 
+OK Arbeitspunkt-Preset wieder mittig 
+OK Keine Wechselamplitude bei Null 
+OK Statische Kennlinien im Verstärkermodus wieder verfügbar 
+OK Arbeitspunkt über statische Kennlinie anklickbar 
+OK Zurück zu Zeitdiagrammen 
+OK Phasenregler 
+OK Anfang setzt Zeit auf null 
+OK Reale Animation und Pause 
+OK Pause hält Zeit 
+OK Fortsetzen 
+OK Automatisches Ende nach 3 Perioden 
+OK Neustart beginnt neu 
+OK Verstärker Steuerelemente sichtbar 1000×690 
+OK Livewerte vollständig 1000×690 
+OK Verstärker Steuerelemente sichtbar 1000×660 
+OK Livewerte vollständig 1000×660 
+OK Verstärker Steuerelemente sichtbar 1600×900 
+OK Livewerte vollständig 1600×900 
+OK Verstärker Steuerelemente sichtbar 1920×1080 
+OK Livewerte vollständig 1920×1080 
+OK Schalter kompakt alle sichtbaren Steuerelemente 
+OK Schmaler aktiver Bereich wird weiterhin automatisch gezoomt (np.float64(0.6995199999999999), np.float64(0.70168))
+OK Vollständiger Reset aller Einstellungen 
 OK Keine Callbackfehler []
-FINAL 30 / 30
+FINAL 53 / 53

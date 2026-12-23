@@ -1,31 +1,13 @@
-# Testbericht – EW02 Exkurs Transistor (Python)
+# Testbericht – EW02 Transistor als Schalter und Verstärker
 
-## Durchgeführt
+**Fachliche Konzeption.** Nach persönlicher Rückmeldung zwei konkrete Betriebsarten umgesetzt: NPN-Schalter mit symbolisch leuchtender Lampe und quasistatischer NPN-Verstärker in Emitterschaltung. Das bisherige stückweise statische Modell bleibt unverändert. Lampenhelligkeit ist keine quantitative Photonenzahl oder reale Glühfadenkennlinie, sondern symbolisch auf die Leistung der ohmschen Ersatzlast normiert. Die sinusförmige Eingangsquelle mit Gleichspannungsarbeitspunkt ist im Schaltbild dargestellt. Ausgangsspannung ist am Kollektor gegen gemeinsamen Emitter gemessen; die aktive Spannungssteigung ist negativ. In Sperre bzw. Sättigung wird die Ausgangsspannung oben bei Versorgung und unten bei 0,20 V begrenzt. Das Verhältnis Ausgangs-/Eingangshub wird separat von der aktiven linearen Steigung angezeigt. Exakt aus der Sinusphase berechnete Zeitanteile der Betriebsgrenzen und Farbmarkierung der bereits dargestellten Zeitintervalle. Die statischen Kennlinien und technische/Elektronenflussrichtung bleiben wählbar, ebenso Anklickbarkeit, Zoom und vollständiger Reset.
 
-- **6/6 Modelltests:** Sperrung, aktiver Bereich, Sättigung, Übergangskontinuität, Kirchhoffsche Knoten-/Maschengleichungen, Lastleistung und Strom-/Spannungsverstärkung geprüft.
-- **8.449 unabhängig berechnete Betriebspunkte × 5 Größen:** 81 Parametersätze aus Versorgung, R_B, R_C und β, je Eingangsbereich 0–10 V samt Schaltschwelle und Sättigungsgrenze. Referenzlösung enumeriert drei lineare Betriebszustände und löst die jeweilige Kirchhoff-Matrix mittels NumPy-LGS; Vergleich von I_B, I_C, I_E, U_BE und U_CE. Maximale absolute Abweichung 5,69·10⁻¹⁴ in den jeweiligen Anzeigeeinheiten.
-- **30/30 tatsächliche GUI-Interaktionstests** mit Tkinter/Matplotlib und virtueller X11-Anzeige: Startwerte und Sperre, sichtbare Grafikgrenzen, Verstärker-Arbeitspunkt, fünf Pfeile bei Leitung, korrekter technischer Strom und umgekehrte Elektronenflussanzeige, unveränderte NPN- und Spannungspfeile, Sättigung und Rückkehr zur Sperre, Eingabe- und Reglerprüfungen, Fehler-/Grenzwertbehandlung, Kennlinienbereich, anklickbare Kurven, vollständiger Reset, nicht erreichbare Sättigung bei Extremwerten, automatische Vergrößerung eines schmalen aktiven Bereichs, Sichtbarkeit der Bedienelemente bei 1000×660/1920×1080 auch bei ergänztem Warnhinweis, keine Callback-Fehler, kein Überlappen der Legende.
-- Fünf echte Screenshots (Sperre/aktiver Bereich/Sättigung bei 1366×768, zusätzlich 1000×660 und 1920×1080) wurden tatsächlich erstellt und einzeln visuell geprüft. Erkannte Anfangsfehler bei Indizes, zu eng stehenden Beschriftungen, Achsenpräzision und der initialen Diagrammbreite wurden korrigiert und alle Modell-/GUI-Tests anschließend wiederholt.
+**Tatsächlich durchgeführte Modellprüfungen.** 9/9 interne Prüfgruppen (bisherige 6 statische Modelltests sowie 3 Signal-, Clipping- und Nullamplitudentests). Unabhängige numerische Referenz 3/3 Prüfgruppen: 8.449 statische Betriebspunkte ×5 Größen gegen unabhängige Kirchhoff-Zweiglösung (max. absolute Abweichung 5,68 · 10⁻¹⁴). Weitere 30.375 sinusförmige Proben ×3 Größen gegen Zweiglösung (max. abs. Abweichung 5,40 · 10⁻¹⁴); Zeitanteile der Übersteuerung gegen dichte unabhängige Phasenabtastung sowie Hubverhältnis geprüft. Sollwerte des mittigen Arbeitspunktes 0,94 V/2,60 V, aktive Verstärkung −10, Übersteuerung auf 0,20/5,00 V bei Wechselamplitude 0,50 V und symmetrische Clippinganteile bestätigt.
 
-## Fachlich/theoretisch geprüft
+**GUI-Prüfung.** 53/53 tatsächliche Tkinter-/Matplotlib-Prüfgruppen unter Linux/Xvfb. Lampenschaltung (Sperre/aktiv/Sättigung, Leuchtfarbe), Strom-/Elektronenflussrichtung, synchrone Eingaben/Regler, Grenzwerte, Kennlinien-Klicks, Sättigung außerhalb Eingabebereich, mittiger Arbeitspunkt, Eingangssinus und invertierte Ausgabe, Übersteuerung und Nullamplitude, DC-Arbeitspunkt, Kennlinienoption, Phasenregler, Start/Pause/Fortsetzung, automatischer Stopp, Reset. Tatsächliche Screenshots bei 1326 × 722 (1366 × 768 Desktop), 1000 × 660, 1000 × 690, 1600 × 900 und 1920 × 1080. Zunächst verdeckter Livewertbereich bei kompakter Fenstergröße; Bedienbereich verkürzt, sinusförmige Quelle eingeführt, Eingangsskala optimiert und Tests komplett wiederholt. Persönlicher Windows-Unterrichts-PC-Test ausstehend.
 
-Stromkonvention: positive technische Ströme in Basis und Kollektor hinein, aus Emitter hinaus. Elektronenfluss auf den Leitungen wird umgekehrt dargestellt, das NPN-Symbol (Pfeil vom p- zum n-Gebiet) bleibt unverändert. Spannungspfeil U_CE vom Kollektor gegen Emitter; gemeinsame Masse und beide Spannungsquellen haben korrekte Polung. In Sättigung Begrenzung auf lastabhängigen Kollektorstrom; kein fälschlicher linearer Stromgewinn in Sättigung. Kennlinie U_CE(U_ein) fällt im aktiven Bereich: invertierende Spannungsverstärkung. Die Modellreduktion (feste Schwellspannungen, stationär, ohne reale Grenzwerte) ist explizit dokumentiert.
+**Grenzen/ausstehend.** Idealisiertes statisches NPN-Modell, keine realen temperatur-, zeit-, frequenz- oder spannungsabhängigen Bauteilkennwerte, Durchbruch, Verzerrung außerhalb der stückweisen Linearisierung oder Glühfadenthermik. Keine HTML-Version und keine offizielle Veröffentlichung.
 
-## Noch ausstehend
+**Empfohlener nächster Schritt:** Python-Prototyp persönlich prüfen.
 
-Persönlicher Unterrichtstest auf dem Windows-PC, Python-Freigabe; erst dann HTML-Version und Browserprüfungen. Kein Commit, keine Portal- oder QR-Änderung.
-
-## Reproduzierbare Ergebnisse
-
-- `tests/model-tests.log`
-- `tests/reference-tests.log` / `tests/test_reference.py`
-- `tests/gui-tests.log` / `tests/gui-results.json` / `tests/test_gui.py` / `tests/run_gui_tests.sh`
-- `tests/EW02_Sperre_1366x768.png`
-- `tests/EW02_Aktiv_1366x768.png`
-- `tests/EW02_Saettigung_1366x768.png`
-- `tests/EW02_1000x660.png`
-- `tests/EW02_1920x1080.png`
-
-Geprüfte Python-Datei SHA-256: `43c60830ffcda271d6eb40a33970760625ae7296888c0b8847787b85e8a9ed8d`.
-
-**Empfohlener nächster Schritt:** persönliche Prüfung und Python-Freigabe.
+Nachvollziehbarkeit: `tests/model-tests.log`, `tests/reference-tests.log`, `tests/gui-tests.log`, `tests/test_reference.py`, `tests/test_gui.py`, `tests/EW02_*.png`.

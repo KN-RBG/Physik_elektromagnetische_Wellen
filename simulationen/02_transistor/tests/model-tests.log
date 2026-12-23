@@ -2,10 +2,13 @@ test_active (__main__.ModelTests.test_active) ... ok
 test_boundary (__main__.ModelTests.test_boundary) ... ok
 test_conservation (__main__.ModelTests.test_conservation) ... ok
 test_cutoff (__main__.ModelTests.test_cutoff) ... ok
+test_dc_and_zero_amplitude (__main__.ModelTests.test_dc_and_zero_amplitude) ... ok
 test_gain (__main__.ModelTests.test_gain) ... ok
 test_saturated (__main__.ModelTests.test_saturated) ... ok
+test_sine_clipping (__main__.ModelTests.test_sine_clipping) ... ok
+test_sine_gain (__main__.ModelTests.test_sine_gain) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.004s
+Ran 9 tests in 0.005s
 
 OK

@@ -1,1 +1,4 @@
 OK 8449 Betriebspunkte × 5 Größen; maximale absolute Abweichung 5.684341886080802e-14
+OK 30375 sinusförmige Proben ×3 Größen; maximale absolute Abweichung 5.395683899678261e-14
+OK Sollwerte: invertiert −10, Übersteuerung 0,2/5 V, symmetrisches Clipping
+FINAL 3/3 bestanden
