@@ -1,0 +1,11 @@
+test_field_and_charge (__main__.Tests.test_field_and_charge) ... ok
+test_intrinsic (__main__.Tests.test_intrinsic) ... ok
+test_ions_static (__main__.Tests.test_ions_static) ... ok
+test_neutrality_mass_action (__main__.Tests.test_neutrality_mass_action) ... ok
+test_validation (__main__.Tests.test_validation) ... ok
+test_width_bias (__main__.Tests.test_width_bias) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.008s
+
+OK

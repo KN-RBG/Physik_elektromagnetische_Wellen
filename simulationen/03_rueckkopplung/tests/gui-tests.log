@@ -1,0 +1,41 @@
+OK Start und Defaultwerte
+OK MathText-Labels und gemeinsame UI-Schrift
+OK Zeitkurven starten beim ersten Datenpunkt
+OK Anfangsphase: positive Induktion, Transistor leitend
+OK Diagramm vollständig im Fenster: EW03_Start_1320x716.png
+OK Zahleingabe synchron: L
+OK Zahleingabe synchron: C
+OK Zahleingabe synchron: R
+OK Zahleingabe synchron: gain
+OK Zahleingabe synchron: tempo
+OK Schieberegler synchron: L
+OK Schieberegler synchron: C
+OK Schieberegler synchron: R
+OK Schieberegler synchron: gain
+OK Schieberegler synchron: tempo
+OK Ungültiger Wert bleibt unverändert
+OK NaN abgewiesen
+OK Start und echter Fortschritt
+OK Nur bis aktuelle Zeit aufgebaut
+OK Pause hält Zeit
+OK Zeitregler und gespeicherte Energie
+OK Alle Leistungs- und Arbeitswerte sichtbar
+OK Diagramm vollständig im Fenster: EW03_Mitkopplung_1320x716.png
+OK Phasenansicht zeigt die letzten zwei idealen Perioden
+OK Diagramm vollständig im Fenster: EW03_Phase_1320x716.png
+OK Tempoänderung lässt Phase unverändert
+OK Dreipunkt-Prinzipschaltbild und Phase bleiben
+OK Diagramm vollständig im Fenster: EW03_Dreipunkt_1320x716.png
+OK Ohne Rückkopplung startet bei null und schaltet Speisestrom ab
+OK Diagramm vollständig im Fenster: EW03_Ohne_Rueckkopplung_1320x716.png
+OK Gegenkopplung startet bei null und ist netto dämpfend
+OK Diagramm vollständig im Fenster: EW03_Gegenkopplung_1320x716.png
+OK Diagramm vollständig im Fenster: EW03_Mitkopplung_1800x950.png
+OK Automatisches Ende
+OK Start am Ende beginnt erneut
+OK Anfang stoppt und setzt Zeit 0
+OK Reset vollständig
+OK Diagramm vollständig im Fenster: EW03_Kompakt_1000x645.png
+OK Kompakt: alle Eingabefelder und Schalter sichtbar
+OK Keine Callback-Ausnahmen
+FINAL 40 / 40

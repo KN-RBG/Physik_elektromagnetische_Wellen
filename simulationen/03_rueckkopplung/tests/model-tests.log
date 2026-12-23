@@ -1,0 +1,16 @@
+test_bounds (__main__.ModelTests.test_bounds) ... ok
+test_damping (__main__.ModelTests.test_damping) ... ok
+test_energy_balance (__main__.ModelTests.test_energy_balance) ... ok
+test_growth (__main__.ModelTests.test_growth) ... ok
+test_low_gain (__main__.ModelTests.test_low_gain) ... ok
+test_no_external_source (__main__.ModelTests.test_no_external_source) ... ok
+test_period_limit (__main__.ModelTests.test_period_limit) ... ok
+test_phase (__main__.ModelTests.test_phase) ... ok
+test_seed (__main__.ModelTests.test_seed) ... ok
+test_topology_equivalence (__main__.ModelTests.test_topology_equivalence) ... ok
+test_wrong_polarity (__main__.ModelTests.test_wrong_polarity) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.985s
+
+OK

@@ -1,0 +1,52 @@
+OK Anfangswerte und Startphase 
+OK LC-Anfangsladung positiv oben und kein Strompfeil 
+OK LC-Anfangsfeld nach unten, B=0 
+SCREEN EW04_Start_1366x768.png 1326 722
+OK Keine Zukunftskurven am Anfang 
+OK Spannung synchronisiert 
+OK Ungültiger Wert verworfen 
+OK Regler aktualisiert Eingabe 
+OK Beide lokale Felder gleichzeitig ungleich null 
+OK Fortschreitende Q-, I-, Energie-Kurven synchron 
+OK LC-Energiebilanz konstant 
+SCREEN EW04_LC_Phase_1366x768.png 1326 722
+OK Viertelperiode: E=0, I negativ, B sichtbar 
+OK Halbe Periode: negative obere Platte, E nach oben 
+OK Nächste Stufe und Rücksetzen der Phase 
+OK Einfachwindung: positiver I nach oben, B ins Bild 
+SCREEN EW04_EineWindung_1366x768.png 1326 722
+OK Zweite Öffnung: C fällt 
+SCREEN EW04_Plattenabstand_1366x768.png 1326 722
+OK Maximaler Abstand: kein konzentriertes LC-Modell 
+SCREEN EW04_AbstandMaximal_1366x768.png 1326 722
+OK Kleine Platten: keine f aus Thomsonformel 
+SCREEN EW04_KleinePlatten_1366x768.png 1326 722
+OK Stabdipol: andere Parameter, Halbwellennäherung 
+OK Dipollänge synchronisiert und Frequenz geändert 
+OK Ungültige Dipollänge zurückgewiesen 
+OK Stromrichtung am geraden Leiter und Feldumlauf 
+OK Strahlungsfeld E und cB in Phase 
+OK Messortänderung bewahrt Phase 
+OK Fernfeldphase bei verändertem Messort 
+SCREEN EW04_Dipol_1366x768.png 1326 722
+OK Lokale Felder unabhängig ausblendbar 
+OK Fernfeld unabhängig ausblendbar 
+OK Felder wieder einblendbar 
+OK Phasenschieberegler 
+OK Anfang 
+OK Tempo synchron 
+OK Reale Animation und Pause 
+OK Pause hält Zeit 
+OK Fortsetzen 
+OK Automatisches Ende nach 3 Perioden 
+OK Neustart beginnt neu 
+SCREEN EW04_Dipol_1000x690.png 1000 690
+OK Kompakt: relevante Steuerelemente und Daten sichtbar 
+OK Kompakt: MathText vollständig 
+OK Kompakt: Diagrammbeschriftungen vollständig 
+OK Vollständiger Reset 
+SCREEN EW04_LC_1000x690.png 1000 690
+OK Kompakt: LC-Livewerte vollständig 
+SCREEN EW04_Dipol_1600x900.png 1600 900
+OK Keine Tk-Callbackfehler []
+FINAL 41/41 bestanden

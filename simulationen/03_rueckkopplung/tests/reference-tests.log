@@ -1,0 +1,13 @@
+L=20 mH C=0.5 µF R=20 Ω G=2.5 polarity=-1: 4097 Zeitpunkte
+L=20 mH C=0.5 µF R=20 Ω G=2.5 polarity=0: 4097 Zeitpunkte
+L=20 mH C=0.5 µF R=20 Ω G=2.5 polarity=1: 4097 Zeitpunkte
+L=10 mH C=1 µF R=35 Ω G=3 polarity=-1: 4097 Zeitpunkte
+L=10 mH C=1 µF R=35 Ω G=3 polarity=0: 4097 Zeitpunkte
+L=10 mH C=1 µF R=35 Ω G=3 polarity=1: 4097 Zeitpunkte
+L=100 mH C=0.1 µF R=5 Ω G=1.5 polarity=-1: 4097 Zeitpunkte
+L=100 mH C=0.1 µF R=5 Ω G=1.5 polarity=0: 4097 Zeitpunkte
+L=100 mH C=0.1 µF R=5 Ω G=1.5 polarity=1: 4097 Zeitpunkte
+L=35 mH C=0.75 µF R=25 Ω G=0.5 polarity=-1: 4097 Zeitpunkte
+L=35 mH C=0.75 µF R=25 Ω G=0.5 polarity=0: 4097 Zeitpunkte
+L=35 mH C=0.75 µF R=25 Ω G=0.5 polarity=1: 4097 Zeitpunkte
+12 unabhängige DOP853-Fälle, 49164 Zeitpunkte; max |ΔU|=7.335e-05 V, |ΔI|=0.0006409 mA, |ΔW|=4.263e-05 µJ; max Bilanzrest 1.604e-07 µJ
