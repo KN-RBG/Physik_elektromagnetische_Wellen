@@ -161,23 +161,23 @@ class Clock:
 class App:
     def __init__(self,root):
         self.root=root;setup_math_typography(root);self.p=DEFAULT;self.clock=Clock();self.tempo=1.;self.last=time.monotonic();self.sync=False;self.job=None
-        self.mode=tk.StringVar(value=self.p.mode);self.seq=tk.StringVar(value=self.p.sequence);self.active=tk.BooleanVar(value=True);self.run=tk.StringVar(value="Start");self.status=tk.StringVar(value="Bereit. Start: Zeitlupe der HF-Schwingung.");self.read=tk.StringVar();self.note=tk.StringVar()
+        self.modulate=tk.BooleanVar(value=False);self.seq=tk.StringVar(value=self.p.sequence);self.active=tk.BooleanVar(value=True);self.run=tk.StringVar(value="Start");self.status=tk.StringVar(value="Bereit. Start: Zeitlupe der HF-Schwingung.");self.read=tk.StringVar();self.note=tk.StringVar()
         self.vars={};self.scales={};self.entries={}
         root.title("10 – RFID und NFC | Physik Kursstufe JG1/JG2");sw,sh=root.winfo_screenwidth(),root.winfo_screenheight()
         root.geometry(f"{min(1330,sw-32)}x{min(722,sh-40)}+10+10");root.minsize(min(1000,sw-25),min(645,sh-40));root.configure(bg=BG);root.columnconfigure(0,weight=1);root.rowconfigure(1,weight=1)
         st=ttk.Style(root);st.theme_use("clam");st.configure(".",font=(UI_FONT,10),foreground=INK);st.configure("TFrame",background=BG);st.configure("Card.TFrame",background=WHITE);st.configure("Card.TLabel",background=WHITE,foreground=INK);st.configure("Card.TCheckbutton",background=WHITE);st.configure("TLabelframe",background=WHITE,foreground=INK);st.configure("TLabelframe.Label",font=(UI_FONT,12,"bold"),foreground="#203248",background=WHITE);st.configure("TButton",background="#eef5fa",padding=3);st.configure("Primary.TButton",background=BLUE,foreground=WHITE);st.map("Primary.TButton",background=[("active","#124a8b")])
         head=tk.Frame(root,bg=BG,padx=12,pady=8);head.grid(row=0,column=0,sticky="ew")
         tk.Label(head,text="10 – RFID und NFC",font=(UI_FONT,19,"bold"),bg=BG,fg="#203248",anchor="w").pack(fill="x")
-        tk.Label(head,text="Kursstufe JG1/JG2 · Magnetische Kopplung, Resonanz und passive Lastmodulation",font=(UI_FONT,10),bg=BG,fg=MUTED,anchor="w").pack(fill="x")
+        tk.Label(head,text="Kursstufe JG1/JG2 · Magnetische Kopplung und Resonanz",font=(UI_FONT,10),bg=BG,fg=MUTED,anchor="w").pack(fill="x")
         body=ttk.Frame(root,padding=(7,5));body.grid(row=1,column=0,sticky="nsew");body.rowconfigure(0,weight=1);body.columnconfigure(0,weight=0,minsize=340);body.columnconfigure(1,weight=1,minsize=550)
         left=ttk.Frame(body);left.grid(row=0,column=0,sticky="nsew",padx=(0,5));left.columnconfigure(0,weight=1);left.rowconfigure(2,weight=1)
         ctl=ttk.LabelFrame(left,text="Versuchseinstellungen",padding=5);ctl.grid(row=0,column=0,sticky="ew");ctl.columnconfigure(1,weight=1)
-        ttk.Label(ctl,text="Darstellung",style="Card.TLabel").grid(row=0,column=0,sticky="w");self.mode_box=ttk.Combobox(ctl,textvariable=self.mode,values=MODES,state="readonly",width=18);self.mode_box.grid(row=0,column=1,columnspan=2,sticky="ew");self.mode_box.bind("<<ComboboxSelected>>",self.selection)
+        self.mod_check=ttk.Checkbutton(ctl,text="Lastmodulation anzeigen (Zusatz)",variable=self.modulate,command=self.selection,style="Card.TCheckbutton");self.mod_check.grid(row=0,column=0,columnspan=3,sticky="w",pady=(0,2))
         for i,k in enumerate(("distance","angle","f0","load","tempo"),1):
             lo,hi,_=LIMITS[k];v=self.tempo if k=="tempo" else getattr(self.p,k)
             MathLabel(ctl,text={"distance":r"$d$ / cm (Modell)","angle":r"$\theta$ / °","f0":r"$f_{0,2}$ / MHz","load":r"$R_\mathrm{L}$ / Ω","tempo":"Tempo ×"}[k],style="Card.TLabel").grid(row=i,column=0,sticky="w")
             self.vars[k]=tk.StringVar(value=fmt(v));self.scales[k]=ttk.Scale(ctl,from_=lo,to=hi,value=v,command=lambda val,k=k:self.slider(k,val));self.scales[k].grid(row=i,column=1,sticky="ew",padx=4);self.entries[k]=ttk.Entry(ctl,textvariable=self.vars[k],justify="right",width=7);self.entries[k].grid(row=i,column=2,pady=1);self.entries[k].bind("<Return>",lambda ev,k=k:self.entry(k));self.entries[k].bind("<FocusOut>",lambda ev,k=k:self.entry(k))
-        ttk.Label(ctl,text="Modellbits",style="Card.TLabel").grid(row=6,column=0,sticky="w");self.seq_box=ttk.Combobox(ctl,textvariable=self.seq,values=SEQUENCES,state="disabled",width=14);self.seq_box.grid(row=6,column=1,columnspan=2,sticky="ew",pady=1);self.seq_box.bind("<<ComboboxSelected>>",self.selection)
+        self.seq_label=ttk.Label(ctl,text="Beispielfolge",style="Card.TLabel");self.seq_label.grid(row=6,column=0,sticky="w");self.seq_box=ttk.Combobox(ctl,textvariable=self.seq,values=SEQUENCES,state="readonly",width=14);self.seq_box.grid(row=6,column=1,columnspan=2,sticky="ew",pady=1);self.seq_box.bind("<<ComboboxSelected>>",self.selection);self.seq_label.grid_remove();self.seq_box.grid_remove()
         flags=ttk.Frame(ctl,style="Card.TFrame");flags.grid(row=7,column=0,columnspan=3,sticky="ew")
         self.on_check=ttk.Checkbutton(flags,text="Sender aktiv",variable=self.active,command=self.selection,style="Card.TCheckbutton");self.on_check.pack(side="left")
         self.btn_resonance=ttk.Button(flags,text="Abstimmen",command=lambda:self.set_parameter("f0",13.56));self.btn_resonance.pack(side="right",padx=1)
@@ -186,13 +186,18 @@ class App:
         self.btn_run=ttk.Button(row,textvariable=self.run,command=self.toggle,style="Primary.TButton");self.btn_run.grid(row=0,column=0,sticky="ew",padx=1);self.btn_rewind=ttk.Button(row,text="Zum Anfang",command=self.rewind);self.btn_rewind.grid(row=0,column=1,sticky="ew",padx=1);self.btn_reset=ttk.Button(row,text="Startwerte",command=self.reset);self.btn_reset.grid(row=0,column=2,sticky="ew",padx=1)
         box=ttk.LabelFrame(left,text="Modellwerte · reale HF-Größen",padding=5);box.grid(row=1,column=0,sticky="ew",pady=(5,0));self.read_label=MathLabel(box,textvariable=self.read,style="Card.TLabel",size=10,color=GREEN);self.read_label.pack(anchor="w")
         hint=ttk.LabelFrame(left,text="Interpretation",padding=5);hint.grid(row=2,column=0,sticky="nsew",pady=(5,0));self.note_label=ttk.Label(hint,textvariable=self.note,style="Card.TLabel",justify="left",wraplength=310);self.note_label.pack(anchor="w",fill="x")
-        panel=ttk.LabelFrame(body,text="Kopplung · HF-Zeitverlauf · Leistung/Modellbits",padding=3);panel.grid(row=0,column=1,sticky="nsew");panel.columnconfigure(0,weight=1);panel.rowconfigure(0,weight=1)
+        panel=ttk.LabelFrame(body,text="Kopplung · HF-Zeitverlauf · Leistungsbilanz",padding=3);self.panel=panel;panel.grid(row=0,column=1,sticky="nsew");panel.columnconfigure(0,weight=1);panel.rowconfigure(0,weight=1)
         self.fig=Figure(figsize=(5.5,4),dpi=100,facecolor=WHITE);gs=self.fig.add_gridspec(3,2,height_ratios=(1.03,1.,.82));self.top=self.fig.add_subplot(gs[0,:]);self.curI=self.fig.add_subplot(gs[1,0]);self.curU=self.fig.add_subplot(gs[1,1]);self.low=self.fig.add_subplot(gs[2,:]);self.fig.subplots_adjust(left=.15,right=.94,top=.96,bottom=.135,hspace=.78,wspace=.55)
         self.canvas=FigureCanvasTkAgg(self.fig,master=panel);self.canvas.get_tk_widget().configure(width=400,height=300);self.canvas.get_tk_widget().grid(row=0,column=0,sticky="nsew")
         ttk.Label(root,textvariable=self.status,background="#e6eef4",foreground=MUTED,padding=(8,4)).grid(row=2,column=0,sticky="ew")
         root.protocol("WM_DELETE_WINDOW",self.close);self.draw();self.schedule()
     def selection(self,_=None):
-        self.p=Params(self.p.distance,self.p.angle,self.p.f0,self.p.load,self.mode.get(),self.seq.get(),self.active.get());self.seq_box.configure(state="readonly" if self.p.mode==MODES[1] else "disabled");self.rewind()
+        self.p=Params(self.p.distance,self.p.angle,self.p.f0,self.p.load,MODES[1] if self.modulate.get() else MODES[0],self.seq.get(),self.active.get());self.update_optional();self.rewind()
+    def update_optional(self):
+        if self.modulate.get():
+            self.seq_label.grid();self.seq_box.grid();self.panel.configure(text="Kopplung · HF-Zeitverlauf · Lastmodulation (Zusatz)")
+        else:
+            self.seq_label.grid_remove();self.seq_box.grid_remove();self.panel.configure(text="Kopplung · HF-Zeitverlauf · Leistungsbilanz")
     def slider(self,k,val):
         if not self.sync:self.set_parameter(k,float(val))
     def entry(self,k):
@@ -215,7 +220,7 @@ class App:
     def rewind(self):
         self.clock=Clock();self.run.set("Start");self.last=time.monotonic();self.status.set("Bereit. Start: Zeitlupe der HF-Schwingung.");self.draw()
     def reset(self):
-        self.p=DEFAULT;self.tempo=1.;self.mode.set(DEFAULT.mode);self.seq.set(DEFAULT.sequence);self.active.set(True);self.seq_box.configure(state="disabled");self.sync=True
+        self.p=DEFAULT;self.tempo=1.;self.modulate.set(False);self.seq.set(DEFAULT.sequence);self.active.set(True);self.update_optional();self.sync=True
         for k in self.vars:
             v=self.tempo if k=="tempo" else getattr(self.p,k);self.vars[k].set(fmt(v));self.scales[k].set(v)
         self.sync=False;self.rewind()
@@ -247,11 +252,11 @@ class App:
             else:line(outer,3.,x,3.)
             yy=np.linspace(2.7,1.3,100);a.plot(x+.13*np.sin(np.linspace(0,8*math.pi,100)),yy,color=INK,lw=1.6);line(outer,.92,outer,1.55);line(outer,2.35,outer,3.0)
             txt((x+outer)/2,.5,r"$C_1$" if side<0 else r"$C_2$")
-            txt(x+.28*side,2.,r"$L_1$" if side<0 else r"$L_2$",INK,10,ha="right" if side<0 else "left")
+            txt(x+.28*side,2. if side<0 else 1.58,r"$L_1$" if side<0 else r"$L_2$",INK,10,ha="right" if side<0 else "left")
             if side<0:
                 a.add_patch(Circle((outer,1.95),.39,fc=WHITE,ec=INK,lw=1.4));xx=np.linspace(outer-.25,outer+.25,70);a.plot(xx,1.95+.10*np.sin((xx-outer)*math.pi/.25),color=BLUE,lw=1.2);txt((x+outer)/2,3.42,"Sender (aktiv)" if p.active else "Sender aus",BLUE,11);txt(outer+.47,1.95,r"$I_1$",BLUE,10,ha="left")
             else:
-                a.add_patch(Rectangle((outer-.17,1.55),.34,.80,fc=WHITE,ec=INK,lw=1.5));txt(outer-.27,1.95,r"$R_2+R_\mathrm{L}$",INK,9,ha="right");txt((x+outer)/2,3.42,"Passiver Empfänger",GREEN,11)
+                a.add_patch(Rectangle((outer-.17,1.55),.34,.80,fc=WHITE,ec=INK,lw=1.5));txt(outer-.27,2.63,r"$R_2+2R_\mathrm{L}$" if bit else r"$R_2+R_\mathrm{L}$",INK,9,ha="right");txt((x+outer)/2,3.42,"Passiver Empfänger",GREEN,11)
         # Field arrow and stylized orientation normals. Distance is illustrative, not hardware geometry.
         col=BLUE if p.active and p.k>0 else "#aab9c4"
         arrow(lx+.35,2.28,rx-.35,2.28,col,1.8);txt((lx+rx)/2,2.63,r"$M$ · induktive Kopplung",col,10)
@@ -277,11 +282,18 @@ class App:
         else:
             count=self.clock.completed(p);vals,read,contrast=sample_bits(p,count);all0=solve(p,0).Psource*1e3;all1=solve(p,1).Psource*1e3
             span=max(.005,abs(all0-all1));lo=min(all0,all1)-.2*span;hi=max(all0,all1)+.6*span
-            d.axhline(all0,color=MUTED,lw=.8,ls="--");d.axhline(all1,color=GREEN,lw=.8,ls="--")
+            d.axhline(all0,color=MUTED,lw=1,ls="--");d.axhline(all1,color=GREEN,lw=1,ls="--")
+            if contrast>=1e-12 and p.active:
+                d.text(len(p.sequence)-.04,all0,"0",color=MUTED,ha="right",va="bottom",fontsize=8,bbox=dict(facecolor=WHITE,edgecolor="none",pad=.2));d.text(len(p.sequence)-.04,all1,"1",color=GREEN,ha="right",va="bottom",fontsize=8,bbox=dict(facecolor=WHITE,edgecolor="none",pad=.2))
             for i,v in enumerate(vals):
-                d.plot([i+.12,i+.88],[v*1e3,v*1e3],color=BLUE,lw=2.4);d.text(i+.5,hi-.08*(hi-lo),read[i],color=GREEN,ha="center",va="top",fontsize=10)
-            d.axvspan(j,j+1,color="#eaf2fa",alpha=.7,zorder=0);d.set_xlim(0,len(p.sequence));d.set_ylim(lo,hi);d.set_xticks(np.arange(len(p.sequence))+.5,[str(i+1) for i in range(len(p.sequence))]);d.set_ylabel(r"$P_\mathrm{Quelle}$ / mW");d.set_xlabel("Modellbit Nr.");d.set_title("Idealer Rückkanal: "+(read if read else "noch keine Bits")+" (kein NFC-Protokoll)",loc="left",fontsize=10);d.yaxis.set_major_locator(MaxNLocator(nbins=3));d.grid(axis="y",color=GRID,lw=.7)
-            self.note.set("Modellbits ändern die Last. Nur stationäre HF-Fenster; pro Bit wird ein 200-Perioden-Block abstrahiert. Keine realen NFC-Daten.")
+                d.plot([i+.12,i+.88],[v*1e3,v*1e3],color=BLUE,lw=2.5)
+                d.text(i+.5,hi-.08*(hi-lo),read[i],color=GREEN if read[i]!="–" else MUTED,ha="center",va="top",fontsize=10)
+            d.axvspan(j,j+1,color="#eaf2fa",alpha=.7,zorder=0);d.set_xlim(0,len(p.sequence));d.set_ylim(lo,hi);d.set_xticks(np.arange(len(p.sequence))+.5,[str(i+1) for i in range(len(p.sequence))]);d.set_ylabel(r"$P_\mathrm{Quelle}$ / mW");d.set_xlabel("Abschnitt der Beispielfolge")
+            d.set_title("Lastmodulation · Rücksignal",loc="left",fontsize=10);d.set_title("Erkannt: "+(read if read else "–"),loc="right",fontsize=10,color=GREEN)
+            d.yaxis.set_major_locator(MaxNLocator(nbins=3));d.grid(axis="y",color=GRID,lw=.7)
+            # The known, illustrative message changes the passive electrical load;
+            # the reader sees two levels of stationary input power, or no signal.
+            self.note.set("Frei erfundene Bits: 0 = Grundlast, 1 = doppelte Last. "+("Kein unterscheidbares Signal am Sender. " if not p.active or contrast<1e-12 else "Empfänger schaltet; Sender erkennt die Leistungsänderung. ")+"Kein echtes RFID-/NFC-Protokoll.")
         self.read.set(r"$f$ = 13,56 MHz   $k$ = "+fmt(p.k)+"\n"+r"$M$ = "+fmt(p.M*1e6)+" µH\n"+r"$U_{\mathrm{ind,eff}}$ = "+fmt(abs(s.Uind))+" V\n"+r"$I_{2,\mathrm{eff}}$ = "+fmt(abs(s.I2)*1e3)+" mA\n"+r"$P_\mathrm{L}$ = "+fmt(s.PL*1e3)+" mW   "+r"$P_\mathrm{Quelle}$ = "+fmt(s.Psource*1e3)+" mW")
         self.canvas.draw_idle()
     def close(self):

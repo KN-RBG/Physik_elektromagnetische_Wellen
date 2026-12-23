@@ -1,10 +1,12 @@
 OK Startfenster
 OK Startwerte und Anfangskurve
+OK Keine Bit-Komponenten oder Bit-Hinweise in Standardansicht
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
 OK Diagrammfläche vollständig im Fenster
 OK Achsenbeschriftungen und Legenden vollständig
 OK Interpretation vollständig
+OK Spulen- und Lastbeschriftung ohne Überlappung
 OK Abstand direkt synchron
 OK Winkel direkt synchron
 OK Abstimmung direkt synchron
@@ -26,8 +28,11 @@ OK Sender ein
 OK Orthogonale Modellspulen: keine Kopplung
 OK Verstimmung reduziert Lastleistung
 OK Zum Anfang behält Parameter
-OK Lastmodulation und Modellbits aktiviert
-OK Synthetische Folge gewählt
+OK Optionaler Lastmodulationsbereich aktiviert
+OK Erklärung benennt frei erfundene Bits, beide Lasten, Rückinformation und kein Protokoll
+OK Erste Last1 tatsächlich angezeigt
+OK Beispielfolge gewählt
+OK Erste Last0 tatsächlich angezeigt
 OK Realer Ablauf über Bitgrenze
 OK Modellfolge vollständig gelesen
 OK Bedienelemente vollständig sichtbar
@@ -35,24 +40,36 @@ OK MathText-Labels vollständig sichtbar
 OK Diagrammfläche vollständig im Fenster
 OK Achsenbeschriftungen und Legenden vollständig
 OK Interpretation vollständig
+OK Spulen- und Lastbeschriftung ohne Überlappung
 OK Kein Kontrast bei M=0
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
 OK Diagrammfläche vollständig im Fenster
 OK Achsenbeschriftungen und Legenden vollständig
 OK Interpretation vollständig
+OK Spulen- und Lastbeschriftung ohne Überlappung
+OK Kompaktes Fenster auch ohne Rücksignal vollständig
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
 OK Diagrammfläche vollständig im Fenster
 OK Achsenbeschriftungen und Legenden vollständig
 OK Interpretation vollständig
+OK Spulen- und Lastbeschriftung ohne Überlappung
+OK Abwählen blendet Zusatzbereich und Beispielfolge aus, stellt Leistungsbilanz her
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
 OK Diagrammfläche vollständig im Fenster
 OK Achsenbeschriftungen und Legenden vollständig
 OK Interpretation vollständig
+OK Spulen- und Lastbeschriftung ohne Überlappung
+OK Bedienelemente vollständig sichtbar
+OK MathText-Labels vollständig sichtbar
+OK Diagrammfläche vollständig im Fenster
+OK Achsenbeschriftungen und Legenden vollständig
+OK Interpretation vollständig
+OK Spulen- und Lastbeschriftung ohne Überlappung
 OK Versuchsende stoppt automatisch
 OK Start nach Ende beginnt neu
 OK Vollständiger Startwerte-Reset
 OK Keine GUI Callback-Ausnahmen
-RESULT 57/57
+RESULT 74/74
