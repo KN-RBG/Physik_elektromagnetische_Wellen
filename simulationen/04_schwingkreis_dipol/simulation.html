@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04 – Vom geschlossenen Schwingkreis zum Dipol | Physik Kursstufe</title>
+<style>
+:root{font:15px/1.35 Arial,"DejaVu Sans",sans-serif;color:#253946;background:#f5f7fa;--ink:#253946;--navy:#193c58;--blue:#1759a7;--green:#16805d;--red:#b6383d;--purple:#805ca4;--muted:#536477;--grid:#dce4ec;--border:#d4dfe8}*{box-sizing:border-box}body{margin:0}header{background:#193c58;color:white;padding:.55rem clamp(.8rem,2.7vw,2rem) .6rem}header a{color:#c5eafa;font-size:.81rem}h1{font-size:clamp(1.3rem,2vw,1.8rem);line-height:1.16;margin:.18rem 0 0;font-weight:650}header small{font-size:.77rem}main{max-width:1600px;margin:.6rem auto;padding:0 .85rem}button,select,input{font:inherit;color:inherit}button{border:1px solid #afc2d0;background:#eef5fa;border-radius:5px;padding:.4rem .55rem;cursor:pointer;line-height:1.25}button:hover:not(:disabled){background:#dcebf4}button.primary{color:white;background:var(--blue);border-color:var(--blue)}button.primary:hover:not(:disabled){background:#124a8b}button:disabled,input:disabled{opacity:.52;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}input[type=range]{accent-color:var(--blue);width:100%;margin:0;min-width:0}input[type=text],select{border:1px solid #afc2d0;border-radius:4px;padding:.23rem .36rem;background:white;min-width:0}input[type=text]{text-align:right;width:100%;font-variant-numeric:tabular-nums}input[type=checkbox]{accent-color:var(--blue)}i{font-style:italic;font-weight:normal}sub,sup{font-size:.72em;line-height:0}sub{vertical-align:-.28em}sup{vertical-align:.48em}.panel{background:white;border:1px solid var(--border);border-radius:8px;min-width:0;padding:.6rem .75rem;display:flex;flex-direction:column;gap:.32rem}h2{font-size:1.03rem;line-height:1.25;margin:0;color:var(--navy);font-weight:bold}.experiment{display:grid;grid-template-columns:minmax(300px,28fr) minmax(0,72fr);gap:.65rem;align-items:stretch;min-height:0}.col{display:flex;flex-direction:column;gap:.65rem;min-width:0;min-height:0}.grow{flex:1;min-height:0}.row{display:grid;grid-template-columns:8rem minmax(0,1fr) 4.7rem;align-items:center;gap:.45rem;margin:.11rem 0}.buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.3rem;margin-top:.18rem}.buttons.two{grid-template-columns:repeat(2,minmax(0,1fr))}.checks{display:flex;flex-direction:column;gap:.12rem;margin-top:.16rem}.checks label{display:flex;align-items:center;gap:.16rem}.hint{font-size:.82rem;color:var(--muted);margin:0;line-height:1.35}.read{font-variant-numeric:tabular-nums;line-height:1.4}.live{color:var(--green)}.graphic{display:block;width:100%;height:0;min-height:130px;flex:1}.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1.1fr) minmax(0,1fr);gap:.65rem;min-height:0}.plots .panel{min-height:0}.plots h2{font-size:.95rem}.phase{font-variant-numeric:tabular-nums}.stage{width:100%;font-size:.95rem}footer{margin-top:.45rem;background:#e6eef4;color:var(--muted);padding:.35rem .6rem;font-size:.79rem;min-height:2rem}svg text{user-select:none;pointer-events:none}svg{overflow:hidden}[hidden]{display:none!important}
+@media(min-width:861px) and (max-height:850px){:root{font-size:14px}header{padding:.35rem 1rem}main{margin:.4rem auto}.panel{padding:.4rem .65rem;gap:.24rem}.experiment,.col,.plots{gap:.45rem}.graphic{min-height:115px}.row{margin:.08rem 0}.buttons{margin-top:.12rem}.hint{font-size:.77rem;line-height:1.3}button{padding:.3rem .35rem}footer{margin-top:.3rem}}
+@media(min-width:861px) and (min-height:641px){body{height:100vh;display:flex;flex-direction:column}header{flex:none}main{display:flex;flex-direction:column;flex:1;min-height:0;width:100%}.experiment{flex:1;min-height:0}footer{flex:none}}
+@media(min-width:861px) and (max-height:640px){.graphic{height:230px;flex:none}}
+@media(max-width:860px){.experiment{grid-template-columns:1fr}.graphic{height:235px;flex:none}.plots{grid-template-rows:auto;gap:.45rem}.grow{flex:none}}
+@media(max-width:540px){main{padding:0 .45rem}.panel{padding:.55rem}.plots{grid-template-columns:1fr}.buttons button{font-size:.86rem}.row{grid-template-columns:7.4rem minmax(0,1fr) 4.4rem;gap:.3rem}.graphic{height:235px}}
+</style></head>
+<body>
+<header><a href="https://kn-rbg.github.io/Physik_Simulationen/" rel="noopener">← Physik-Simulationen</a><h1>04 – Vom geschlossenen Schwingkreis zum Dipol</h1><small>Kursstufe JG1/JG2 · Nahfeld, Energiewechsel und Ausbreitung der elektromagnetischen Welle</small></header>
+<main><section class="experiment">
+<div class="col">
+<section class="panel"><h2>Öffnung des Schwingkreises</h2><select id="stage" class="stage" aria-label="Öffnungsstufe"></select><div class="buttons two"><button id="prev">← Vorherige</button><button id="next">Nächste →</button></div><p id="note" class="hint"></p></section>
+<section class="panel"><h2>Versuchsparameter</h2><div id="parameters"></div></section>
+<section class="panel"><h2>Animation</h2><div class="buttons"><button id="play" class="primary">Start</button><button id="rewind">Anfang</button><button id="reset">Startwerte</button></div><p class="hint">Zeitlupe: 1 s = 1 Periode bei Tempo 1</p><input id="phase" type="range" min="0" max="3" step="any" value="0" aria-label="Normierte Zeit t durch T"><output id="phaseRead" class="phase"></output><div class="checks"><label><input id="fields" type="checkbox" checked>Lokale Feldpfeile</label><label><input id="farfields" type="checkbox" checked>Strahlungsfeld (Dipol, idealisiert)</label></div></section>
+<section class="panel grow"><h2>Physikalische Größen</h2><output id="read" class="read"></output><output id="live" class="read live"></output></section>
+</div>
+<section class="plots">
+<section class="panel"><h2>Lokaler Feldwechsel (schematisch)</h2><svg id="local" class="graphic" role="img" aria-label="Schwingkreis mit lokalen Ladungen, Strom und Feldern"></svg></section>
+<section class="panel"><h2>Fernfeld (normierte Phase)</h2><svg id="far" class="graphic" role="img" aria-label="Normierte Fernfeldwelle, Retardierung"></svg></section>
+<section class="panel"><h2>Lokale Ladungs-/Stromphase</h2><svg id="phasePlot" class="graphic" role="img" aria-label="Normierte Ladungs- und Stromphase über der Zeit"></svg></section>
+<section class="panel"><h2 id="energyTitle">Energiewechsel im idealen LC-Kreis</h2><svg id="energy" class="graphic" role="img" aria-label="Energiewechsel oder Fernfeld am Messort"></svg></section>
+</section>
+</section><footer id="status" role="status"></footer></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),BLUE="#1759a7",RED="#b6383d",GREEN="#16805d",PURPLE="#805ca4",INK="#253946",MUTED="#536477",GRID="#dce4ec",BORDER="#d4dfe8";
+const C0=299792458,STAGES=["0 – Klassischer LC-Kreis","1 – Spule: eine Windung","2 – Größerer Plattenabstand","3 – Maximaler Plattenabstand","4 – Kleinere Platten","5 – Offener Stabdipol"],NOTES=["Konzentrierter LC-Kreis, idealisiert.","Weniger Windungen: L kleiner.","Größerer Plattenabstand: C kleiner.","Übergang zum verteilten System.","Weitere Öffnung: keine LC-Zahlen.","Idealer dünner Halbwellendipol."],LC=[[1e-6,100e-12],[.25e-6,100e-12],[.25e-6,25e-12]],LIMITS={U:[1,10,.5],ell:[.5,2,.05],r:[2,5,.1],speed:[.25,3,.25]};
+const DEFAULT=Object.freeze({stage:0,U:5,ell:1,r:3});
+function fmt(v,d=3){if(!Number.isFinite(v))return "—";if(Math.abs(v)<.5*10**(-d))v=0;return Number(v.toFixed(d)).toString().replace(".",",").replace("-","−")}
+function parse(s){s=String(s).trim().replaceAll("−","-").replaceAll(",",".");if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(s)||!Number.isFinite(Number(s)))throw Error("Ungültige Eingabe");return Number(s)}
+function roundEven(q){const a=Math.floor(q);return q-a===.5?a+(a%2):Math.round(q)}
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v));
+function params(v=DEFAULT){let p={stage:v.stage,U:v.U,ell:v.ell,r:v.r};if(!Number.isInteger(p.stage)||p.stage<0||p.stage>5)throw Error("Stufe");for(let k of ["U","ell","r"]){let [l,h]=LIMITS[k];if(!Number.isFinite(p[k])||p[k]<l||p[k]>h)throw Error(k)}
+ p.lumped=p.stage<3;p.dipole=p.stage===5;p.lc=p.lumped?LC[p.stage].slice():null;p.freq=p.lumped?1/(2*Math.PI*Math.sqrt(p.lc[0]*p.lc[1])):p.dipole?C0/(2*p.ell):null;p.period=p.freq?1/p.freq:null;p.qhat=p.lumped?p.lc[1]*p.U:null;p.ihat=p.lumped?2*Math.PI*p.freq*p.qhat:null;p.energy=p.lumped?.5*p.lc[1]*p.U**2:null;return p}
+function local(p,tau){let a=2*Math.PI*tau,q=Math.cos(a),i=-Math.sin(a);return {q,i,el:p.lumped?q*q:null,mag:p.lumped?i*i:null}}
+function far(tau,r,side=1){let q=Math.cos(2*Math.PI*(tau-r));return [q,side*q,side*q*q]}
+let p=params(),speed=1,tau=0,running=false,last=performance.now(),raf=0,invalid=false;
+function enabled(k){return k==="speed"||k==="U"&&p.lumped||(k==="ell"||k==="r")&&p.dipole}
+const labels={U:'<i>Û</i><sub>C</sub> / V',ell:'Dipollänge <i>l</i> / m',r:'Messort <i>r</i>/<i>λ</i>',speed:"Tempo ×"};
+for(let [n,label] of STAGES.entries())$("stage").insertAdjacentHTML("beforeend",'<option value="'+n+'">'+label+'</option>');
+for(let k of Object.keys(LIMITS)){let [lo,hi,st]=LIMITS[k],v=k==="speed"?speed:p[k];$("parameters").insertAdjacentHTML("beforeend",'<div id="'+k+'-row" class="row"><label id="'+k+'-label" for="'+k+'-range">'+labels[k]+'</label><input type="range" id="'+k+'-range" min="'+lo+'" max="'+hi+'" step="any" value="'+v+'" aria-labelledby="'+k+'-label"><input type="text" inputmode="decimal" id="'+k+'-field" value="'+fmt(v)+'" aria-labelledby="'+k+'-label"></div>');
+ const range=$(k+"-range"),field=$(k+"-field");
+ range.addEventListener("input",()=>{if(enabled(k))set(k,clamp(lo+roundEven((Number(range.value)-lo)/st)*st,lo,hi))});
+ range.addEventListener("keydown",ev=>{let v=Number(range.value);if(["ArrowLeft","ArrowDown","ArrowRight","ArrowUp","Home","End","PageUp","PageDown"].includes(ev.key)){ev.preventDefault();let delta=ev.key==="ArrowLeft"||ev.key==="ArrowDown"?-st:ev.key==="ArrowRight"||ev.key==="ArrowUp"?st:ev.key==="PageDown"?-10*st:10*st;set(k,ev.key==="Home"?lo:ev.key==="End"?hi:clamp(lo+roundEven((v+delta-lo)/st)*st,lo,hi))}});
+ field.addEventListener("change",()=>commit(k));field.addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();commit(k)}})
+}
+function sync(){for(let k of Object.keys(LIMITS)){let v=k==="speed"?speed:p[k];$(k+"-field").value=fmt(v);$(k+"-range").value=v;$(k+"-row").hidden=!enabled(k);$(k+"-field").disabled=$(k+"-range").disabled=!enabled(k)}
+ $("stage").value=p.stage;$("note").textContent=NOTES[p.stage];$("prev").disabled=p.stage===0;$("next").disabled=p.stage===5;$("farfields").disabled=!p.dipole}
+function commit(k){if(!enabled(k))return;try{let v=parse($(k+"-field").value),[lo,hi]=LIMITS[k];if(v<lo||v>hi)throw Error("Ungültig");set(k,v)}catch(e){sync();invalid=true;$("status").textContent="Ungültige Eingabe – zulässigen Bereich beachten."}}
+function set(k,v){if(!enabled(k))return;invalid=false;if(k==="speed"){speed=v;sync();return}if(v===p[k]){sync();return}p=params({...p,[k]:v});if(k!=="r"){stop();tau=0}sync();draw()}
+function setStage(n){n=clamp(n,0,5);if(n===p.stage)return;invalid=false;p=params({...p,stage:n});stop();tau=0;sync();draw()}
+$("stage").addEventListener("change",()=>setStage(Number($("stage").value)));$("prev").addEventListener("click",()=>setStage(p.stage-1));$("next").addEventListener("click",()=>setStage(p.stage+1));
+function stop(){running=false;if(raf)cancelAnimationFrame(raf);raf=0;$("play").textContent="Start"}
+function play(){invalid=false;if(running){stop();draw();return}if(tau>=3)tau=0;running=true;last=performance.now();$("play").textContent="Pause";raf=requestAnimationFrame(tick)}
+let prevDraw=0;
+function tick(now){raf=0;if(!running)return;tau=Math.min(3,tau+(now-last)/1000*speed);last=now;if(now-prevDraw>=40||tau>=3){draw();prevDraw=now}if(tau>=3)stop();else raf=requestAnimationFrame(tick)}
+function rewind(){invalid=false;stop();tau=0;draw()}
+function reset(){invalid=false;stop();p=params();tau=0;speed=1;$("fields").checked=$("farfields").checked=true;sync();draw()}
+$("play").addEventListener("click",play);$("rewind").addEventListener("click",rewind);$("reset").addEventListener("click",reset);
+$("phase").addEventListener("input",()=>{invalid=false;stop();tau=Number($("phase").value);draw()});
+$("phase").addEventListener("keydown",ev=>{if(["ArrowLeft","ArrowDown","ArrowRight","ArrowUp","Home","End","PageUp","PageDown"].includes(ev.key)){ev.preventDefault();let d=ev.key==="ArrowLeft"||ev.key==="ArrowDown"?-.01:ev.key==="ArrowRight"||ev.key==="ArrowUp"?.01:ev.key==="PageDown"?-.1:.1;stop();tau=ev.key==="Home"?0:ev.key==="End"?3:clamp(tau+d,0,3);draw()}});
+for(let k of ["fields","farfields"])$(k).addEventListener("change",()=>{invalid=false;draw()});
+function dims(svg){return [Math.max(100,svg.clientWidth),Math.max(100,svg.clientHeight)]}
+function txt(x,y,s,c=MUTED,size=11,anchor="middle",extra=""){return '<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+c+'" text-anchor="'+anchor+'" '+extra+'>'+s+'</text>'}
+function it(s){return '<tspan font-style="italic">'+s+'</tspan>'}
+function sub(s){return '<tspan baseline-shift="sub" font-size="9">'+s+'</tspan>'}
+function line(a,b,c=INK,w=1.5,dash=""){return '<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round" '+(dash?'stroke-dasharray="'+dash+'"':'')+'/>'}
+function path(points,c=INK,w=1.5,dash=""){return '<path d="'+points.map((a,i)=>(i?'L':'M')+a[0].toFixed(2)+' '+a[1].toFixed(2)).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" stroke-linejoin="round" stroke-linecap="round" '+(dash?'stroke-dasharray="'+dash+'"':'')+'/>'}
+function circle(x,y,r,c,stroke=c,sw=1){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="'+stroke+'" stroke-width="'+sw+'"/>'}
+function arrow(a,b,c,w=2){let dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy);if(l<.3)return "";let h=Math.min(8,l*.6),q=h*.45,ux=dx/l,uy=dy/l,base=[b[0]-h*ux,b[1]-h*uy];return line(a,base,c,w)+'<polygon points="'+b.join(',')+' '+[base[0]-q*uy,base[1]+q*ux].join(',')+' '+[base[0]+q*uy,base[1]-q*ux].join(',')+'" fill="'+c+'"/>'}
+function vector(x,y,s,c){return txt(x,y,it(s),c,13)+line([x-4,y-13],[x+5,y-13],c,.85)+line([x+5,y-13],[x+2,y-15],c,.85)+line([x+5,y-13],[x+2,y-11],c,.85)}
+function group(s,opacity=1,extra=""){return '<g opacity="'+opacity+'" '+extra+'>'+s+'</g>'}
+// Direction symbols are always geometric; no font-dependent circle-dot/cross glyphs.
+function bSymbol(x,y,out,opacity=1,r=7){let s=circle(x,y,r,"white",BLUE,1.4);if(out)s+=circle(x,y,2,BLUE);else{s+=line([x-r*.52,y-r*.52],[x+r*.52,y+r*.52],BLUE,1.7)+line([x-r*.52,y+r*.52],[x+r*.52,y-r*.52],BLUE,1.7)}return group(s,opacity,'class="b-symbol" data-direction="'+(out?"out":"in")+'"')}
+function seq(a,b,n){return Array.from({length:n},(_,i)=>a+(b-a)*i/(n-1))}
+function diagram(){let svg=$("local"),[w,h]=dims(svg),s="",cx=w/2,cy=(h-24)/2,scale=Math.min((w-16)/2.6,(h-32)/2.25),X=x=>cx+x*scale,Y=y=>cy-y*scale,P=([x,y])=>[X(x),Y(y)];svg.setAttribute("viewBox","0 0 "+w+" "+h);
+ function L(a,b,c=INK,l=2.2){return line(P(a),P(b),c,l)}
+ function D(points,c=INK,l=2.2){return path(points.map(P),c,l)}
+ function S(x,y,v,c=INK,size=12){return txt(X(x),Y(y)+4,v,c,size)}
+ let qp,qn,ep,en,bp,bn,ip,jp,N=p.stage;
+ if(N===0){let x=.60,yt=.22,yb=-.22;s+=D([[x,yt],[x,.84],[-.60,.84],[-.60,.50]])+D([[x,yb],[x,-.84],[-.60,-.84],[-.60,-.50]])+D(seq(0,1,160).map(u=>[-.60-.13*Math.abs(Math.sin(8*Math.PI*u)),.50-u]))+L([x-.25,yt],[x+.25,yt],INK,3)+L([x-.25,yb],[x+.25,yb],INK,3)+S(.99,0,it("C"))+S(-.92,0,it("L"));qp=[x,yt+.10];qn=[x,yb-.10];ep=[x,yt-.04];en=[x,yb+.04];bp=[-.39,.38];bn=[-.39,-.38];ip=[-.34,.84];jp=[0,.84]}
+ else if(N===1||N===2){let ang=N===1?.24:.82,xx=.83*Math.cos(ang),yy=.83*Math.sin(ang),vx=N===2?Math.cos(ang):1,vy=N===2?Math.sin(ang):0;s+=D(seq(ang,2*Math.PI-ang,240).map(th=>[.83*Math.cos(th),.83*Math.sin(th)]))+L([xx-.22*vx,yy-.22*vy],[xx+.22*vx,yy+.22*vy],INK,3)+L([xx-.22*vx,-yy+.22*vy],[xx+.22*vx,-yy-.22*vy],INK,3);qp=[xx-.14,yy+.12];qn=[xx-.14,-yy-.12];ep=[xx+.14,yy-.04];en=[xx+.14,-yy+.04];bp=[0,.22];bn=[0,-.22];ip=[-.83,-.18];jp=[-.83,.18]}
+ else {let yt=.86,yb=-.86,z=N===3?.35:N===4?.13:0;s+=L([0,yb],[0,yt],INK,3);if(z)s+=L([-z,yt],[z,yt],INK,3)+L([-z,yb],[z,yb],INK,3);qp=[.16,yt+.02];qn=[.16,yb-.02];ep=[.48,.66];en=[.48,-.66];bp=[-.38,.22];bn=[-.38,-.22];ip=[0,-.27];jp=[0,.27]}
+ const {q,i}=local(p,tau),field=$("fields").checked,aq=Math.abs(q),ai=Math.abs(i);
+ if(aq>1e-6){s+=group(S(qp[0],qp[1],q>=0?"+":"−",q>=0?RED:BLUE,17)+S(qn[0],qn[1],q<0?"+":"−",q<0?RED:BLUE,17),aq,'class="charges"')}
+ if(field){s+=vector(X(ep[0]+.10),Y((ep[1]+en[1])/2)+3,"E",RED)+group(vector(X(N>=3?-.30:(N===0?bp[0]+.10:0)),Y(N>=3?.29:bp[1]+.12)+3,"B",BLUE),1,'class="local-b-label"');if(aq>1e-6)s+=group(arrow(P(q>=0?ep:en),P(q>=0?en:ep),RED),aq,'class="electric-arrow"');if(ai>1e-6){if(N===0)s+=group(arrow(P(i>=0?bn:bp),P(i>=0?bp:bn),BLUE),ai,'class="magnetic-arrow"');else for(let [n,x] of (N>=3?[-.30,.30]:[0]).entries())s+=bSymbol(X(x),Y(0),N<3?i<0:n===0?i>0:i<0,ai)}}
+ if(ai>1e-6)s+=group(arrow(P(i>=0?ip:jp),P(i>=0?jp:ip),PURPLE,2.3)+S(ip[0]+.12,(ip[1]+jp[1])/2+.12,it("I"),PURPLE),ai,'class="current-arrow"');
+ s+=txt(w/2,h-7,"Rot: E-Feld · Blau: B-Feld · Violett: Strom",MUTED,11);
+ svg.innerHTML=s;svg.dataset.stage=N;svg.dataset.q=q;svg.dataset.i=i;svg.dataset.field=field;svg.dataset.bSymbols=svg.querySelectorAll(".b-symbol").length;svg.dataset.currentDirection=i>1e-6?"positive":i<-1e-6?"negative":"zero";
+}
+function placeholder(svg,top,lines){let [w,h]=dims(svg);svg.setAttribute("viewBox","0 0 "+w+" "+h);svg.innerHTML=txt(w/2,h*.40,top,MUTED,13)+lines.map((l,i)=>txt(w/2,h*.55+i*16,l,MUTED,11)).join("")}
+function drawFar(){let svg=$("far"),[w,h]=dims(svg);svg.dataset.enabled=String(p.dipole&&$("farfields").checked);svg.dataset.bSymbols=0;
+ if(!p.dipole||!$("farfields").checked){placeholder(svg,p.dipole?"Strahlungsfeld ausgeblendet":"Fernfeld hier nicht berechnet",p.dipole?["Anzeige mit Checkbox aktivieren."]:["Beim Öffnen reicht das Feld weiter","in den Außenraum.","Strahlung ist auch vorher möglich."]);return}
+ let l=28,r=w-14,t=14,b=h-45,X=x=>l+(x-1.55)/3.75*(r-l),Y=y=>b-(y+1.15)/2.45*(b-t);svg.setAttribute("viewBox","0 0 "+w+" "+h);let s=line([l,Y(0)],[r,Y(0)],MUTED,1)+line([X(p.r),t],[X(p.r),b],PURPLE,1,"4 4");
+ s+=arrow([X(3.75),Y(.99)],[X(5.1),Y(.99)],MUTED,1.3)+txt(X(4.4),Y(.99)-7,"Ausbreitung",MUTED,11);
+ const coords=seq(2,5,220).map(x=>[X(x),Y(.55*far(tau,x)[0])]);s+=path(coords,RED,1.7);
+ for(let x of seq(2,5,10)){const [e,B]=far(tau,x);if(Math.abs(e)>1e-5)s+=arrow([X(x),Y(0)],[X(x),Y(.55*e)],RED,1.3);if(Math.abs(B)>1e-5)s+=bSymbol(X(x),Y(-.74),B>=0,Math.abs(B),6)}
+ s+=vector(X(1.83),Y(.65),"E",RED)+vector(X(2)-17,Y(-.74)+5,"B",BLUE);
+ for(let x of [2,3,4,5])s+=txt(X(x),h-29,String(x),MUTED,11);
+ s+=txt(w/2-48,h-4,it("r")+"/"+it("λ")+" ·",INK,12)+vector(w/2-14,h-4,"S",INK)+txt(w/2+31,h-4,"nach außen",INK,12);
+ svg.innerHTML=s;svg.dataset.bSymbols=svg.querySelectorAll(".b-symbol").length;svg.dataset.measE=far(tau,p.r)[0];svg.dataset.measB=far(tau,p.r)[1];svg.dataset.measS=far(tau,p.r)[2];svg.dataset.r=p.r;
+}
+function legend(x,y,entries){let widths=entries.map(e=>e[2]),width=widths.reduce((a,b)=>a+b,0)+8,s='<rect x="'+(x-width)+'" y="'+(y-10)+'" width="'+width+'" height="20" rx="3" fill="white" fill-opacity=".92" stroke="'+BORDER+'"/>',a=x-width+5;for(let i=0;i<entries.length;i++){let [col,label,ww,dash]=entries[i];s+=line([a,y],[a+18,y],col,2,dash||"")+txt(a+23,y+4,label,INK,10,"start");a+=ww}return s}
+function drawPlot(id,mode){let svg=$(id),[w,h]=dims(svg),l=49,r=w-13,t=12,b=h-36,X=x=>l+x/3*(r-l),energy=mode==="energy",ylo=energy?-.04:-1.14,yhi=energy?1.12:1.14,Y=y=>b-(y-ylo)/(yhi-ylo)*(b-t);svg.setAttribute("viewBox","0 0 "+w+" "+h);
+ let s="",ys=energy?[0,.25,.5,.75,1]:[-1,-.5,0,.5,1];if(b-t<66)ys=energy?[0,.5,1]:[-1,0,1];
+ for(let y of ys)s+=line([l,Y(y)],[r,Y(y)],GRID,.9)+txt(l-7,Y(y)+4,fmt(y,2),MUTED,10,"end");
+ for(let x=0;x<=3;x+=.5)s+=line([X(x),t],[X(x),b],GRID,.9)+txt(X(x),b+14,fmt(x,1),MUTED,10);
+ s+=line([l,t],[l,b],"#a7b6c3")+line([l,b],[r,b],"#a7b6c3")+txt((l+r)/2,h-5,it("t")+"/"+it("T"),INK,12)+txt(12,(t+b)/2,energy?it("E")+"/"+it("E")+sub("0"):mode==="phase"?"Normierte Größen":"Normierte Felder",INK,11,"middle",'transform="rotate(-90 12 '+((t+b)/2)+')"');
+ const xx=seq(0,tau,Math.max(2,Math.floor(220*tau)+2)),values=mode==="phase"?[x=>local(p,x).q,x=>local(p,x).i]:energy?[x=>local(p,x).el,x=>local(p,x).mag,x=>local(p,x).el+local(p,x).mag]:[x=>far(x,p.r)[0],x=>far(x,p.r)[1]];
+ const colors=mode==="phase"?[RED,PURPLE]:energy?[RED,BLUE,INK]:[RED,BLUE];
+ for(let j=0;j<values.length;j++){let v=values[j],dash=energy&&j===2||mode==="radiation"&&j===1?"5 3":"";s+=path(xx.map(x=>[X(x),Y(v(x))]),colors[j],j===2?1.2:1.8,dash);if(j<2)s+=circle(X(tau),Y(v(tau)),j===1&&mode==="radiation"?3:3.6,j===1&&mode==="radiation"?"white":colors[j],colors[j],1.3)}
+ const entries=mode==="phase"?(p.lumped?[[RED,it("Q")+"/"+it("Q̂"),54],[PURPLE,it("I")+"/"+it("Î"),54]]:[[RED,"Endladung (Phase)",115],[PURPLE,"Mittelstrom (Phase)",119]]):energy?[[RED,it("E")+sub("el")+"/"+it("E")+sub("0"),61],[BLUE,it("E")+sub("mag")+"/"+it("E")+sub("0"),72],[INK,it("E")+sub("ges")+"/"+it("E")+sub("0"),70,"5 3"]]:[[RED,it("E")+sub("y")+"/"+it("Ê"),62],[BLUE,it("cB")+sub("z")+"/"+it("Ê"),75,"5 3"]];
+ s+=legend(r-3,t+11,entries);svg.innerHTML=s;svg.dataset.mode=mode;svg.dataset.points=xx.length;svg.dataset.lastTime=tau;svg.dataset.yTickCount=ys.length;svg.dataset.values=JSON.stringify(values.map(v=>v(tau)));
+}
+function draw(){diagram();drawFar();drawPlot("phasePlot","phase");const energy=$("energy"),title=$("energyTitle");if(p.lumped){title.textContent="Energiewechsel im idealen LC-Kreis";drawPlot("energy","energy")}else if(p.dipole&&$("farfields").checked){title.textContent="Fernfeld am Messort (gleiche Phase)";drawPlot("energy","radiation")}else{title.textContent="Verteiltes System";placeholder(energy,"Keine LC-Energiebilanz",p.dipole?["Fernfelddarstellung ausgeblendet."]:["Ladungs- und Stromphase","nur schematisch."]);energy.dataset.mode="distributed";energy.dataset.points=0}
+ const z=local(p,tau),q=z.q,i=z.i;
+ if(p.lumped){let [L,C]=p.lc;$("read").innerHTML='<i>L</i> = '+fmt(L*1e6)+' µH · <i>C</i> = '+fmt(C*1e12)+' pF<br><i>f</i> = '+fmt(p.freq/1e6)+' MHz<br><i>T</i> = '+fmt(p.period*1e9)+' ns · <i>E</i><sub>0</sub> = '+fmt(p.energy*1e9)+' nJ<br>Beispielwerte, nicht geometrisch berechnet.';$("live").innerHTML='<i>Q</i> = '+fmt(q*p.qhat*1e9)+' nC · <i>I</i> = '+fmt(i*p.ihat*1e3)+' mA<br><i>E</i><sub>el</sub> = '+fmt(q*q*p.energy*1e9)+' nJ<br><i>E</i><sub>mag</sub> = '+fmt(i*i*p.energy*1e9)+' nJ'}
+ else if(p.dipole){let [e,b]=far(tau,p.r);$("read").innerHTML='<i>l</i> = '+fmt(p.ell)+' m · <i>λ</i> ≈ '+fmt(2*p.ell)+' m<br><i>f</i> ≈ '+fmt(p.freq/1e6)+' MHz<br><i>T</i> ≈ '+fmt(p.period*1e9)+' ns · <i>r</i> = '+fmt(p.r*2*p.ell)+' m';$("live").innerHTML='Endladung norm.: '+fmt(q)+' · Strom norm.: '+fmt(i)+'<br><i>E</i><sub>y</sub>/<i>Ê</i> = '+fmt(e)+' · <i>c B</i><sub>z</sub>/<i>Ê</i> = '+fmt(b)}
+ else{$("read").innerHTML='Verteilte elektrische und magnetische Felder.<br>Keine Thomson-Formel für diese Geometrie.';$("live").innerHTML='Endladung / Maximum = '+fmt(q)+'<br>Mittelstrom / Maximum = '+fmt(i)}
+ $("phaseRead").innerHTML='<i>t</i>/<i>T</i> = '+fmt(tau)+(p.period?' · <i>t</i> = '+fmt(tau*p.period*1e9)+' ns':' · nur Phase');$("phase").value=tau;
+ if(!invalid)$("status").textContent=p.dipole?"Fernfeld: E und B in Phase und senkrecht; Kreis mit Punkt: aus der Ebene, mit Kreuz: hinein; periodische Vorgeschichte.":"Lokale Feldstärken wechseln phasenversetzt. Beide Felder können zugleich ungleich null sein.";
+}
+new ResizeObserver(draw).observe($("local"));new ResizeObserver(draw).observe($("phasePlot"));sync();draw();
+window.ew04={params,local,far,snapshot:()=>({p:{...p},speed,tau,running,fields:$("fields").checked,farfields:$("farfields").checked,local:local(p,tau),far:far(tau,p.r)})};
+</script></body></html>

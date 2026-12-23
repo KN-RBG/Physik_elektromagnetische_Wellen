@@ -1,0 +1,101 @@
+OK Autonomer Start aus lokaler Datei bei Offline-Browser
+OK Startwerte und Anfangsphase
+OK Relevante Parameter im LC sichtbar
+OK Layout 1366×768 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1366×768 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1366×768 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1366×768 DPR 1: SVG-Beschriftungen vollständig
+OK LC Python-Parität und unabhängige Ladungsableitung/Energiebilanz
+LC {"cases": 57, "points": 17157, "q": 3.552713678800501e-15, "i": 3.552713678800501e-15, "energy": 2.1094237467877974e-15, "parameter": 0.0, "finite_diff": 2.721161074248357e-10, "energy_balance": 4.440892098500626e-16}
+OK Verteilte Stufe 3: keine künstlichen LC-Größen
+OK Verteilte Stufe 4: keine künstlichen LC-Größen
+OK Verteilte Stufe 5: keine künstlichen LC-Größen
+OK Fernfeld Python-Parität und unabhängige retardierte Referenz beider Ausbreitungsrichtungen
+FERNFELD {"cases": 992, "points": 70432, "python": 0.0, "independent": 1.071365218763276e-14, "halfwave": 2.220446049250313e-16}
+OK Direkte LC-Spannung ohne Rundung erhalten
+OK Ungültige Eingabe abgefangen
+OK LC-Regler Home
+OK LC-Regler synchron
+OK Tempo direkt synchron
+OK Tatsächliche Animation und progressiver Kurvenaufbau
+OK Pause hält Phase
+OK Tempo ohne Phasenreset
+OK Fortsetzen
+OK Tatsächlicher Phasenregler per Tastatur
+OK Phasenregler: beide Felder gleichzeitig
+OK Lokale Felder aus, Strom und Ladung bleiben
+OK Stufe 1 über Nächste, Phasenreset
+OK Stufe 1: geometrisches Punkt-Symbol, negatives I
+OK Stufe 1: geometrisches Kreuz-Symbol, positives I
+OK Stufe 2 über Nächste
+OK Stufe 3: Parameter und Energie korrekt verborgen
+OK Offener Leiter: links Punkt, rechts Kreuz
+OK Stufe 4 über Nächste
+OK Stufe 5: Dipolparameter/Fernfeld aktiv
+OK Dipollänge synchron, Wellenlänge und Frequenz
+OK Dipol: lokale Punkt/Kreuz-Symbole, geometrische Fernfeldsymbole
+OK B-Beschriftung links neben Leiter und oberhalb der Symbole
+OK Lokale B-Symbole bei Null verborgen
+OK Messortänderung bewahrt Phase, Fernfeld retardiert
+OK Geometrische Fernfeldzeichen in beiden Richtungen
+OK Fernfeld ausblendbar, lokale Anzeige bleibt
+OK Vorherige von Dipol
+OK Stufenwahl direkt
+OK Automatisches Ende
+OK Neustart nach Ende
+OK Anfang behält Parameter
+OK Vollständiger Startwerte-Reset
+OK Layout 1024×768 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1024×768 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1024×768 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1024×768 DPR 1: SVG-Beschriftungen vollständig
+OK Layout 1024×768 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1024×768 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1024×768 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1024×768 DPR 1: SVG-Beschriftungen vollständig
+OK Geometrische B-Symbole bei 1024×768 DPR 1
+OK Layout 1366×768 DPR 1.25: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1366×768 DPR 1.25: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1366×768 DPR 1.25: alles ohne vertikales Scrollen
+OK Layout 1366×768 DPR 1.25: SVG-Beschriftungen vollständig
+OK Layout 1366×768 DPR 1.25: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1366×768 DPR 1.25: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1366×768 DPR 1.25: alles ohne vertikales Scrollen
+OK Layout 1366×768 DPR 1.25: SVG-Beschriftungen vollständig
+OK Geometrische B-Symbole bei 1366×768 DPR 1.25
+OK Layout 1920×1080 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1920×1080 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1920×1080 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1920×1080 DPR 1: SVG-Beschriftungen vollständig
+OK Layout 1920×1080 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1920×1080 DPR 1: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1920×1080 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1920×1080 DPR 1: SVG-Beschriftungen vollständig
+OK Geometrische B-Symbole bei 1920×1080 DPR 1
+OK Layout 1280×720 DPR 1.5: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1280×720 DPR 1.5: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1280×720 DPR 1.5: alles ohne vertikales Scrollen
+OK Layout 1280×720 DPR 1.5: SVG-Beschriftungen vollständig
+OK Layout 1280×720 DPR 1.5: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1280×720 DPR 1.5: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1280×720 DPR 1.5: alles ohne vertikales Scrollen
+OK Layout 1280×720 DPR 1.5: SVG-Beschriftungen vollständig
+OK Geometrische B-Symbole bei 1280×720 DPR 1.5
+OK Layout 1024×768 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1024×768 DPR 2: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1024×768 DPR 2: alles ohne vertikales Scrollen
+OK Layout 1024×768 DPR 2: SVG-Beschriftungen vollständig
+OK Layout 1024×768 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1024×768 DPR 2: Hinweise/Messwerte innerhalb der Karten
+OK Layout 1024×768 DPR 2: alles ohne vertikales Scrollen
+OK Layout 1024×768 DPR 2: SVG-Beschriftungen vollständig
+OK Geometrische B-Symbole bei 1024×768 DPR 2
+OK Layout 390×844 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 390×844 DPR 2: Hinweise/Messwerte innerhalb der Karten
+OK Layout 390×844 DPR 2: SVG-Beschriftungen vollständig
+OK Layout 390×844 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 390×844 DPR 2: Hinweise/Messwerte innerhalb der Karten
+OK Layout 390×844 DPR 2: SVG-Beschriftungen vollständig
+OK Geometrische B-Symbole bei 390×844 DPR 2
+OK Keine externen Ressourcen oder JavaScript-Fehler
+RESULT 98/98
