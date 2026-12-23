@@ -1,0 +1,34 @@
+OK Offline-Einstieg und Startwerte
+OK 12 Python-HTML-RK4-Fälle, 49164 Zeitpunkte, maximale Abweichung 0; 780 Signalausgaben
+OK SI-DOP853: ΔU 7.335e-05 V, ΔI 0.0006409 mA, ΔW 4.263e-05 µJ; Bilanzrest 1.604e-07 µJ
+OK Nullzustand ohne periodische Fremdkraft
+OK Rückkopplung phasenrichtig; Gegenpolung und Nullimpuls
+OK Gegenkopplung absorbiert, ohne Kopplung gedämpft, Mitkopplung verstärkt
+OK Start und progressiver Kurvenaufbau
+OK Pause
+OK Zeitschieber und Arbeitsbilanz
+OK Phasenansicht bei gleicher Zeit
+OK Dreipunktschaltung bei gleicher Zeit
+OK Tempo ohne Phasenverlust
+OK Gegenkopplung, Zeitneustart
+OK Ohne Rückkopplung
+OK Direkteingabe und synchroner Regler L
+OK Direkteingabe und synchroner Regler C
+OK Direkteingabe und synchroner Regler R
+OK Direkteingabe und synchroner Regler gain
+OK Regler L
+OK Regler C
+OK Regler R
+OK Regler gain
+OK Regler tempo
+OK Ungültige Eingabe
+OK Automatischer Endstopp
+OK Neustart am Ende
+OK Anfang
+OK Vollständige Rücksetzung
+OK Layout 1024×768 ohne Scrollbedarf
+OK Layout 1920×1080 ohne Scrollbedarf
+OK DPR 2
+OK Keine JS-Fehler []
+OK Offline: keine externen Ressourcenabrufe
+FINAL 33/33 bestanden
