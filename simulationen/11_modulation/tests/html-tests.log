@@ -1,0 +1,64 @@
+OK Freigegebene Python-SHA-256 
+OK Offline-Start, fünf Diagramme 
+OK Startwerte und Anfangszustand 
+OK Noch kein zukünftiger Zeitverlauf 
+OK Vollständiges Zeitfenster und Hülle 
+OK Zahleingabe fm 
+OK Zahleingabe ratio 
+OK Zahleingabe Ac 
+OK Zahleingabe m 
+OK Zahleingabe speed 
+OK Ungültiger Wert abgelehnt ratio 
+OK Ungültiger Wert abgelehnt m 
+OK Ungültiger Wert abgelehnt fm 
+OK Range fm 
+OK Range ratio 
+OK Range Ac 
+OK Range m 
+OK Range speed 
+OK AM: drei Spektrallinien 
+OK Hüllen aus 
+OK Hüllen wieder ein 
+OK AM m=0 reiner Träger 
+OK DSB-SC: zwei Nebenlinien ohne Träger 
+OK DSB-SC m=0: kein Signal 
+OK FM: gewählte Werte erhalten, m verborgen, beta aktiv 
+OK β-Eingabe 
+OK β-Slider synchron 
+OK FM-Spektrum mehrere Bänder, korrekte Regionen 
+OK FM Nullhub: eine Linie, keine Markierung 
+OK Vier Perioden 
+OK Vollständiger Reset 
+OK Erstwechsel aus Standardwerten: FM-Beispiel 
+OK Drei Regionen grün/orange/grün und Frequenzgrenzen 4/20 Hz 
+OK Optionaler Referenzträger sichtbar 
+OK Referenz abwählbar 
+OK FM-Beispiel erneut aufrufbar 
+OK Anfang erhält Parameter 
+OK Tatsächliche Animation und Pause 
+OK Pause hält Zeit 
+OK FM-Hilfen in AM ausgeblendet 
+OK Rücksetzen nach FM 
+OK Python-Parität 282/282 FFT max 5.0782e-13 V; Signal max 3.48832e-13
+OK Unabhängige AM/DSB/Bessel/Frequenzfälle 282/282 FFT max 5.07839e-13 V; FM-Ableitung max 7.32758e-08 Hz
+OK Layout 1024×768 DPR 1: SVG stabil und kein Horizontaloverflow {'w': 1024, 'h': 768, 'sw': 1024, 'sh': 768, 'ss': [[324.265625, 152.9375, 324.265625, 152.9375], [324.265625, 152.9375, 324.265625, 152.9375], [661.71875, 152.9375, 661.71875, 152.9375], [324.265625, 152.9375, 324.265625, 152.9375], [324.265625, 152.9375, 324.265625, 152.9375]]}
+OK PC 1024×768 DPR 1: vollständige Höhe 768
+OK FM-Regionen und Referenz 1024×768 DPR 1 
+OK Layout 1366×768 DPR 1.25: SVG stabil und kein Horizontaloverflow {'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375], [952.265625, 152.9375, 952.265625, 152.9375], [469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375]]}
+OK PC 1366×768 DPR 1.25: vollständige Höhe 768
+OK FM-Regionen und Referenz 1366×768 DPR 1.25 
+OK Layout 1366×768 DPR 1.5: SVG stabil und kein Horizontaloverflow {'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375], [952.265625, 152.9375, 952.265625, 152.9375], [469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375]]}
+OK PC 1366×768 DPR 1.5: vollständige Höhe 768
+OK FM-Regionen und Referenz 1366×768 DPR 1.5 
+OK Layout 1366×768 DPR 2: SVG stabil und kein Horizontaloverflow {'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375], [952.265625, 152.9375, 952.265625, 152.9375], [469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375]]}
+OK PC 1366×768 DPR 2: vollständige Höhe 768
+OK FM-Regionen und Referenz 1366×768 DPR 2 
+OK Layout 1920×1080 DPR 1: SVG stabil und kein Horizontaloverflow {'w': 1920, 'h': 1080, 'sw': 1920, 'sh': 1080, 'ss': [[624.578125, 244.671875, 624.578125, 244.671875], [624.578125, 244.671875, 624.578125, 244.671875], [1263.15625, 244.6875, 1263.15625, 244.6875], [624.578125, 244.671875, 624.578125, 244.671875], [624.578125, 244.671875, 624.578125, 244.671875]]}
+OK PC 1920×1080 DPR 1: vollständige Höhe 1080
+OK FM-Regionen und Referenz 1920×1080 DPR 1 
+OK Layout 390×844 DPR 2: SVG stabil und kein Horizontaloverflow {'w': 390, 'h': 844, 'sw': 390, 'sh': 2022, 'ss': [[347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875]]}
+OK FM-Regionen und Referenz 390×844 DPR 2 
+OK Live-Resize: Diagramme skalieren ohne Zustandsverlust 
+OK Keine JavaScript-Laufzeitfehler []
+OK Offline: keine externen Ressourcen ['file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html']
+FINAL 63 / 63

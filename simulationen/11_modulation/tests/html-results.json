@@ -1,0 +1,317 @@
+[
+  {
+    "name": "Freigegebene Python-SHA-256",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Offline-Start, fünf Diagramme",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Startwerte und Anfangszustand",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Noch kein zukünftiger Zeitverlauf",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Vollständiges Zeitfenster und Hülle",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe fm",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe Ac",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe m",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe speed",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültiger Wert abgelehnt ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültiger Wert abgelehnt m",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültiger Wert abgelehnt fm",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range fm",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range Ac",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range m",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Range speed",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "AM: drei Spektrallinien",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Hüllen aus",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Hüllen wieder ein",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "AM m=0 reiner Träger",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "DSB-SC: zwei Nebenlinien ohne Träger",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "DSB-SC m=0: kein Signal",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "FM: gewählte Werte erhalten, m verborgen, beta aktiv",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "β-Eingabe",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "β-Slider synchron",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "FM-Spektrum mehrere Bänder, korrekte Regionen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "FM Nullhub: eine Linie, keine Markierung",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Vier Perioden",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Erstwechsel aus Standardwerten: FM-Beispiel",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Drei Regionen grün/orange/grün und Frequenzgrenzen 4/20 Hz",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Optionaler Referenzträger sichtbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Referenz abwählbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "FM-Beispiel erneut aufrufbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Anfang erhält Parameter",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Tatsächliche Animation und Pause",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Pause hält Zeit",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "FM-Hilfen in AM ausgeblendet",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Rücksetzen nach FM",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität 282/282",
+    "passed": true,
+    "detail": "FFT max 5.0782e-13 V; Signal max 3.48832e-13"
+  },
+  {
+    "name": "Unabhängige AM/DSB/Bessel/Frequenzfälle 282/282",
+    "passed": true,
+    "detail": "FFT max 5.07839e-13 V; FM-Ableitung max 7.32758e-08 Hz"
+  },
+  {
+    "name": "Layout 1024×768 DPR 1: SVG stabil und kein Horizontaloverflow",
+    "passed": true,
+    "detail": "{'w': 1024, 'h': 768, 'sw': 1024, 'sh': 768, 'ss': [[324.265625, 152.9375, 324.265625, 152.9375], [324.265625, 152.9375, 324.265625, 152.9375], [661.71875, 152.9375, 661.71875, 152.9375], [324.265625, 152.9375, 324.265625, 152.9375], [324.265625, 152.9375, 324.265625, 152.9375]]}"
+  },
+  {
+    "name": "PC 1024×768 DPR 1: vollständige Höhe",
+    "passed": true,
+    "detail": "768"
+  },
+  {
+    "name": "FM-Regionen und Referenz 1024×768 DPR 1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 1.25: SVG stabil und kein Horizontaloverflow",
+    "passed": true,
+    "detail": "{'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375], [952.265625, 152.9375, 952.265625, 152.9375], [469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375]]}"
+  },
+  {
+    "name": "PC 1366×768 DPR 1.25: vollständige Höhe",
+    "passed": true,
+    "detail": "768"
+  },
+  {
+    "name": "FM-Regionen und Referenz 1366×768 DPR 1.25",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 1.5: SVG stabil und kein Horizontaloverflow",
+    "passed": true,
+    "detail": "{'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375], [952.265625, 152.9375, 952.265625, 152.9375], [469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375]]}"
+  },
+  {
+    "name": "PC 1366×768 DPR 1.5: vollständige Höhe",
+    "passed": true,
+    "detail": "768"
+  },
+  {
+    "name": "FM-Regionen und Referenz 1366×768 DPR 1.5",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 2: SVG stabil und kein Horizontaloverflow",
+    "passed": true,
+    "detail": "{'w': 1366, 'h': 768, 'sw': 1366, 'sh': 768, 'ss': [[469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375], [952.265625, 152.9375, 952.265625, 152.9375], [469.53125, 152.9375, 469.53125, 152.9375], [469.546875, 152.9375, 469.546875, 152.9375]]}"
+  },
+  {
+    "name": "PC 1366×768 DPR 2: vollständige Höhe",
+    "passed": true,
+    "detail": "768"
+  },
+  {
+    "name": "FM-Regionen und Referenz 1366×768 DPR 2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 1920×1080 DPR 1: SVG stabil und kein Horizontaloverflow",
+    "passed": true,
+    "detail": "{'w': 1920, 'h': 1080, 'sw': 1920, 'sh': 1080, 'ss': [[624.578125, 244.671875, 624.578125, 244.671875], [624.578125, 244.671875, 624.578125, 244.671875], [1263.15625, 244.6875, 1263.15625, 244.6875], [624.578125, 244.671875, 624.578125, 244.671875], [624.578125, 244.671875, 624.578125, 244.671875]]}"
+  },
+  {
+    "name": "PC 1920×1080 DPR 1: vollständige Höhe",
+    "passed": true,
+    "detail": "1080"
+  },
+  {
+    "name": "FM-Regionen und Referenz 1920×1080 DPR 1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout 390×844 DPR 2: SVG stabil und kein Horizontaloverflow",
+    "passed": true,
+    "detail": "{'w': 390, 'h': 844, 'sw': 390, 'sh': 2022, 'ss': [[347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875], [347, 195.6875, 347, 195.6875]]}"
+  },
+  {
+    "name": "FM-Regionen und Referenz 390×844 DPR 2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Live-Resize: Diagramme skalieren ohne Zustandsverlust",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Keine JavaScript-Laufzeitfehler",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "Offline: keine externen Ressourcen",
+    "passed": true,
+    "detail": "['file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html11/simulation.html']"
+  }
+]
