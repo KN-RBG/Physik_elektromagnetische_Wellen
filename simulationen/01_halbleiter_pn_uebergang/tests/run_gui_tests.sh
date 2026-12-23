@@ -22,7 +22,7 @@ export FONTCONFIG_FILE="$temp/fontconfig.xml" XAUTHORITY="$temp/Xauthority" DISP
 : > "$XAUTHORITY"; chmod 600 "$XAUTHORITY"
 cookie=$(python -c 'import secrets;print(secrets.token_hex(16))')
 xauth -f "$XAUTHORITY" add "$DISPLAY" MIT-MAGIC-COOKIE-1 "$cookie"
-"$xvfb" ":$display_no" -screen 0 1366x768x24 -listen tcp -nolisten unix -nolisten local -auth "$XAUTHORITY" -noreset > xvfb.log 2>&1 & pid=$!
+"$xvfb" ":$display_no" -screen 0 1650x950x24 -listen tcp -nolisten unix -nolisten local -auth "$XAUTHORITY" -noreset > xvfb.log 2>&1 & pid=$!
 trap 'kill "$pid" 2>/dev/null || true' EXIT
 sleep 2
 python -u test_gui.py > gui-tests.log 2>&1

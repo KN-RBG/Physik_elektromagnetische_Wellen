@@ -1,12 +1,46 @@
 OK Startfenster
-OK Eigenleitung und Anfangswerte
+OK pn als Hauptansicht, Anfangswerte und Nullstrom
+OK Hauptdiagramm und Sperrstrom-Vergrößerung
+OK Feld-/Potentialmodell gleichzeitig sichtbar
+OK Bedienelemente vollständig sichtbar
+OK MathText-Labels vollständig sichtbar
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
+OK Interpretation vollständig
+SCREEN EW01_pn_Gleichgewicht_1366x768.png 1330 722
+OK Kompakter Sperrtext vor Haupttest
+OK Sperrrichtung: breitere Zone, negativer Sperrstrom
+OK Ionen bei Sperrspannung ortsfest
+OK Nichtnulliger Spannungsabfall im Sperrfall sichtbar
+OK Negativer Arbeitspunkt und vergrößerter Sperrstrom
+SCREEN EW01_pn_Sperrrichtung_1366x768.png 1330 722
+OK Durchlassrichtung: mA-Strom und begrenzte Last
+OK Keine quantitative RLZ bei hoher Vorwärtsspannung
+OK Ionen bei Durchlassspannung ortsfest
+OK Kein Inset-Leck nach mehreren Aktualisierungen
+SCREEN EW01_pn_Durchlass_1366x768.png 1330 722
+OK Kleine Durchlassspannung und gültige quantitative Zone
+OK Ursprüngliche Ladungs- und Feldprofile erhalten
+SCREEN EW01_Feldprofile_1366x768.png 1330 722
+OK Profile bei hoher Vorwärtsspannung unterdrückt
+OK Hauptansicht zurück
+OK Spannung direkt synchron
+OK Ungültige Spannung abgefangen
+OK Spannungsregler synchron
+OK Lastregler und Zahl synchron
+OK Logarithmischer Lastregler
+OK Kleinere Last, größerer Strom
+OK Preset 0 V
+OK Kalter Sperrstrom in fA sichtbar
+SCREEN EW01_Sperrstrom_fA_1366x768.png 1330 722
+OK Eigenleitung und Anfangsdichte
 OK Nur relevante Regler aktiv
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
-OK Diagrammfläche vollständig im Fenster
-OK Achsenbeschriftungen vollständig
-OK Diagrammtitel und Schaubildbeschriftungen vollständig
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
 OK Interpretation vollständig
+SCREEN EW01_Eigenleitung_1366x768.png 1330 722
 OK Temperatur direkt synchron und zunehmende Eigendichte
 OK Ungültige Temperatur abgefangen
 OK Temperaturregler synchron
@@ -17,53 +51,81 @@ OK Animation läuft und ortsfeste Ionen unverändert
 OK Pause hält Animation an
 OK Tempo direkt synchron
 OK Temposchieberegler synchron
+SCREEN EW01_n_Dotierung_1366x768.png 1330 722
 OK p-Dotierung aktiviert, Mehrheitlöcher
-OK pn-Übergang: Spannung und Presets aktiviert
-OK Gleichgewicht: n links, p rechts, I=0 und Gegenfeld
-OK Sperrrichtung: breitere Zone, korrekte Polarität, Minderheitsträger
-OK Ionen bei Sperrspannung ortsfest
-OK Durchlassrichtung: kleinere Zone und korrekte technische Richtung
-OK Ionen bei Durchlassspannung ortsfest
-OK Spannung direkt synchron
-OK Ungültige Spannung abgefangen
-OK Spannungsregler synchron
-OK Preset 0 V
+SCREEN EW01_p_Dotierung_1366x768.png 1330 722
+OK Gleichrichter: neue Regler und Startzeit
+OK Progressiver Beginn
+OK Amplitude synchron
+OK Positive Halbwelle
+SCREEN EW01_Gleichrichter_Positiv_1366x768.png 1330 722
+OK Negative Halbwelle nur Sperrstrom
+SCREEN EW01_Gleichrichter_Negativ_1366x768.png 1330 722
+OK Gleichrichter Animation und Pause
+OK Gleichrichter Anfang
+OK Gleichrichter stoppt am Ende
+OK Nullamplitude ergibt Nullausgang
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
-OK Diagrammfläche vollständig im Fenster
-OK Achsenbeschriftungen vollständig
-OK Diagrammtitel und Schaubildbeschriftungen vollständig
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
 OK Interpretation vollständig
+SCREEN EW01_Gleichrichter_1366x768.png 1330 722
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
-OK Diagrammfläche vollständig im Fenster
-OK Achsenbeschriftungen vollständig
-OK Diagrammtitel und Schaubildbeschriftungen vollständig
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
 OK Interpretation vollständig
+SCREEN EW01_Gleichrichter_1000x660.png 1000 660
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
-OK Diagrammfläche vollständig im Fenster
-OK Achsenbeschriftungen vollständig
-OK Diagrammtitel und Schaubildbeschriftungen vollständig
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
 OK Interpretation vollständig
+SCREEN EW01_Eigenleitung_1000x660.png 1000 660
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
-OK Diagrammfläche vollständig im Fenster
-OK Achsenbeschriftungen vollständig
-OK Diagrammtitel und Schaubildbeschriftungen vollständig
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
 OK Interpretation vollständig
+SCREEN EW01_n_Dotierung_1000x660.png 1000 660
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
-OK Diagrammfläche vollständig im Fenster
-OK Achsenbeschriftungen vollständig
-OK Diagrammtitel und Schaubildbeschriftungen vollständig
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
 OK Interpretation vollständig
+SCREEN EW01_p_Dotierung_1000x660.png 1000 660
 OK Bedienelemente vollständig sichtbar
 OK MathText-Labels vollständig sichtbar
-OK Diagrammfläche vollständig im Fenster
-OK Achsenbeschriftungen vollständig
-OK Diagrammtitel und Schaubildbeschriftungen vollständig
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
 OK Interpretation vollständig
+SCREEN EW01_pn_Gleichgewicht_1000x660.png 1000 660
+OK Bedienelemente vollständig sichtbar
+OK MathText-Labels vollständig sichtbar
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
+OK Interpretation vollständig
+SCREEN EW01_pn_Durchlass_1000x660.png 1000 660
+OK Bedienelemente vollständig sichtbar
+OK MathText-Labels vollständig sichtbar
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
+OK Interpretation vollständig
+SCREEN EW01_pn_Sperrrichtung_1000x660.png 1000 660
+OK Bedienelemente vollständig sichtbar
+OK MathText-Labels vollständig sichtbar
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
+OK Interpretation vollständig
+SCREEN EW01_pn_Durchlass_1600x900.png 1600 900
+OK Bedienelemente vollständig sichtbar
+OK MathText-Labels vollständig sichtbar
+OK Diagrammfläche vollständig im Fenster und pixelgenau
+OK Diagramm- und Achsenbeschriftungen vollständig
+OK Interpretation vollständig
+SCREEN EW01_Gleichrichter_1600x900.png 1600 900
 OK Vollständiger Startwerte-Reset
 OK Keine GUI Callback-Ausnahmen
-RESULT 68/68
+ERRORS []
+RESULT 109/109

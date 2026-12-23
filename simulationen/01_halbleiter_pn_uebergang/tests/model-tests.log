@@ -1,11 +1,20 @@
+test_current_increase_temperature (__main__.Tests.test_current_increase_temperature) ... ok
+test_depletion_guard (__main__.Tests.test_depletion_guard) ... ok
 test_field_and_charge (__main__.Tests.test_field_and_charge) ... ok
 test_intrinsic (__main__.Tests.test_intrinsic) ... ok
 test_ions_static (__main__.Tests.test_ions_static) ... ok
 test_neutrality_mass_action (__main__.Tests.test_neutrality_mass_action) ... ok
+test_operating_equilibrium (__main__.Tests.test_operating_equilibrium) ... ok
+test_operating_forward (__main__.Tests.test_operating_forward) ... ok
+test_operating_limits (__main__.Tests.test_operating_limits) ... ok
+test_operating_reverse (__main__.Tests.test_operating_reverse) ... ok
+test_potential_matches_field (__main__.Tests.test_potential_matches_field) ... ok
+test_rectifier_phases (__main__.Tests.test_rectifier_phases) ... ok
+test_rectifier_zero (__main__.Tests.test_rectifier_zero) ... ok
 test_validation (__main__.Tests.test_validation) ... ok
 test_width_bias (__main__.Tests.test_width_bias) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.008s
+Ran 15 tests in 0.067s
 
 OK
