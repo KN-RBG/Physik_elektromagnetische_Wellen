@@ -1,0 +1,387 @@
+[
+  {
+    "name": "Offline-Start, drei Grafiken",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Defaultparameter, Schalter und Lampe aus",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Sperre: nur unveränderte Symbol-/Spannungspfeile",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Modusabhängige Steuerung",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität: 8449 statische Fälle ×8 Größen, Region und unabhängige Kirchhoff-Zweiglösung",
+    "passed": true,
+    "detail": "max. abs. Python 4.55e-13; unabhängig 5.68e-14"
+  },
+  {
+    "name": "Python-Parität: 30375 Sinusproben ×4 Werte, 1215 Clipping-/Verstärkungsfälle",
+    "passed": true,
+    "detail": "max. abs. Python 0; unabhängig 5.4e-14; Clipping 0"
+  },
+  {
+    "name": "Direkte Eingabe Uin",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Direkte Eingabe Ucc",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Direkte Eingabe Rb",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Direkte Eingabe Rc",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Direkte Eingabe beta",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültig oder Begrenzung Ucc",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültig oder Begrenzung Rc",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültig oder Begrenzung beta",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert Uin",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert Ucc",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert Rb",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert Rc",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert beta",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Tastaturschritt Eingang 1 mV",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Aktiver Bereich und Teilleistung der Lampe",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Elektronenfluss kehrt Stromrichtung um, Symbol bleibt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Sättigung und volle Lampenleistung",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Sperren schaltet Lampe aus",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Volle Kennlinie 0–10 V",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Stromkennlinie anklickbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Spannungskennlinie anklickbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unerreichbare Sättigung kenntlich",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Verstärkermodus, mittiger Arbeitspunkt, Sinusquelle",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zeitdiagramme starten nur mit Punkt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Invertierter Signalverlauf, Verstärkung −10",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zeitkurve endet bei aktueller Zeit, nicht Zukunft",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Wechselamplitude synchron",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Clipping beide Betriebsgrenzen grafisch markiert",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Arbeitspunkt einstellbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Mittiger Arbeitspunkt wieder erreichbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Nullamplitude ohne Wechselanteil",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kennlinien im Verstärkermodus verfügbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "DC-Arbeitspunkt in gesetzter Kennlinie anklickbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zurück zu Zeitdiagrammen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Phasenschieberegler",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Anfang setzt Zeit auf null",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Tempo synchronisiert",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Realer Start und Pause",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Pause hält Zeit",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Fortsetzen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Tempoänderung bewahrt Laufzustand",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Automatisches Ende nach 3 Perioden",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Neustart nach Ende",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Schmaler aktiver Bereich wird automatisch gezoomt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "1024x768_DPR1 Schalter vollständig",
+    "passed": true,
+    "detail": "{'page': [1024, 1024, 768, 768], 'body': 740.25, 'svgs': [{'w': 327, 'h': 620, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1024x768_DPR1 Verstärker vollständig",
+    "passed": true,
+    "detail": "{'page': [1024, 1024, 768, 768], 'body': 740.25, 'svgs': [{'w': 327, 'h': 635, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1024x768_DPR1 8 Randfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1024x768_DPR2 Schalter vollständig",
+    "passed": true,
+    "detail": "{'page': [1024, 1024, 768, 768], 'body': 740.671875, 'svgs': [{'w': 327, 'h': 620, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1024x768_DPR2 Verstärker vollständig",
+    "passed": true,
+    "detail": "{'page': [1024, 1024, 768, 768], 'body': 740.671875, 'svgs': [{'w': 327, 'h': 635, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1024x768_DPR2 8 Randfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1366x768_DPR1 Schalter vollständig",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 745.734375, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR1 Verstärker vollständig",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 745.734375, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR1 8 Randfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1366x768_DPR1_25 Schalter vollständig",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR1_25 Verstärker vollständig",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR1_25 8 Randfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1366x768_DPR1_5 Schalter vollständig",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR1_5 Verstärker vollständig",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR1_5 8 Randfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1366x768_DPR2 Schalter vollständig",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR2 Verstärker vollständig",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR2 8 Randfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1920x1080_DPR1 Schalter vollständig",
+    "passed": true,
+    "detail": "{'page': [1920, 1920, 1080, 1080], 'body': 1071, 'svgs': [{'w': 602, 'h': 933, 'overflow': []}, {'w': 602, 'h': 435, 'overflow': []}, {'w': 602, 'h': 435, 'overflow': []}]}"
+  },
+  {
+    "name": "1920x1080_DPR1 Verstärker vollständig",
+    "passed": true,
+    "detail": "{'page': [1920, 1920, 1080, 1080], 'body': 1071, 'svgs': [{'w': 602, 'h': 933, 'overflow': []}, {'w': 602, 'h': 435, 'overflow': []}, {'w': 602, 'h': 435, 'overflow': []}]}"
+  },
+  {
+    "name": "1920x1080_DPR1 8 Randfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "390x844_DPR2 Schalter vollständig",
+    "passed": true,
+    "detail": "{'page': [390, 390, 1738, 844], 'body': 1730.21875, 'svgs': [{'w': 360, 'h': 364, 'overflow': []}, {'w': 360, 'h': 193, 'overflow': []}, {'w': 360, 'h': 193, 'overflow': []}]}"
+  },
+  {
+    "name": "390x844_DPR2 Verstärker vollständig",
+    "passed": true,
+    "detail": "{'page': [390, 390, 1818, 844], 'body': 1810.234375, 'svgs': [{'w': 360, 'h': 381, 'overflow': []}, {'w': 360, 'h': 193, 'overflow': []}, {'w': 360, 'h': 193, 'overflow': []}]}"
+  },
+  {
+    "name": "390x844_DPR2 8 Randfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "Keine externen Ressourcenabrufe",
+    "passed": true,
+    "detail": "['file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html']"
+  },
+  {
+    "name": "Keine JS-Fehler, Konsolenwarnungen/-fehler",
+    "passed": true,
+    "detail": "([], [])"
+  }
+]

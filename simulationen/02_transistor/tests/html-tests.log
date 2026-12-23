@@ -1,0 +1,78 @@
+OK Offline-Start, drei Grafiken 
+OK Defaultparameter, Schalter und Lampe aus 
+OK Sperre: nur unveränderte Symbol-/Spannungspfeile 
+OK Modusabhängige Steuerung 
+OK Python-Parität: 8449 statische Fälle ×8 Größen, Region und unabhängige Kirchhoff-Zweiglösung max. abs. Python 4.55e-13; unabhängig 5.68e-14
+OK Python-Parität: 30375 Sinusproben ×4 Werte, 1215 Clipping-/Verstärkungsfälle max. abs. Python 0; unabhängig 5.4e-14; Clipping 0
+OK Direkte Eingabe Uin 
+OK Direkte Eingabe Ucc 
+OK Direkte Eingabe Rb 
+OK Direkte Eingabe Rc 
+OK Direkte Eingabe beta 
+OK Ungültig oder Begrenzung Ucc 
+OK Ungültig oder Begrenzung Rc 
+OK Ungültig oder Begrenzung beta 
+OK Regler synchronisiert Uin 
+OK Regler synchronisiert Ucc 
+OK Regler synchronisiert Rb 
+OK Regler synchronisiert Rc 
+OK Regler synchronisiert beta 
+OK Tastaturschritt Eingang 1 mV 
+OK Aktiver Bereich und Teilleistung der Lampe 
+OK Elektronenfluss kehrt Stromrichtung um, Symbol bleibt 
+OK Sättigung und volle Lampenleistung 
+OK Sperren schaltet Lampe aus 
+OK Volle Kennlinie 0–10 V 
+OK Stromkennlinie anklickbar 
+OK Spannungskennlinie anklickbar 
+OK Unerreichbare Sättigung kenntlich 
+OK Verstärkermodus, mittiger Arbeitspunkt, Sinusquelle 
+OK Zeitdiagramme starten nur mit Punkt 
+OK Invertierter Signalverlauf, Verstärkung −10 
+OK Zeitkurve endet bei aktueller Zeit, nicht Zukunft 
+OK Wechselamplitude synchron 
+OK Clipping beide Betriebsgrenzen grafisch markiert 
+OK Arbeitspunkt einstellbar 
+OK Mittiger Arbeitspunkt wieder erreichbar 
+OK Nullamplitude ohne Wechselanteil 
+OK Kennlinien im Verstärkermodus verfügbar 
+OK DC-Arbeitspunkt in gesetzter Kennlinie anklickbar 
+OK Zurück zu Zeitdiagrammen 
+OK Phasenschieberegler 
+OK Anfang setzt Zeit auf null 
+OK Tempo synchronisiert 
+OK Realer Start und Pause 
+OK Pause hält Zeit 
+OK Fortsetzen 
+OK Tempoänderung bewahrt Laufzustand 
+OK Automatisches Ende nach 3 Perioden 
+OK Neustart nach Ende 
+OK Vollständiger Reset 
+OK Schmaler aktiver Bereich wird automatisch gezoomt 
+OK 1024x768_DPR1 Schalter vollständig {'page': [1024, 1024, 768, 768], 'body': 740.25, 'svgs': [{'w': 327, 'h': 620, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}]}
+OK 1024x768_DPR1 Verstärker vollständig {'page': [1024, 1024, 768, 768], 'body': 740.25, 'svgs': [{'w': 327, 'h': 635, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}]}
+OK 1024x768_DPR1 8 Randfälle ohne Abschneiden []
+OK 1024x768_DPR2 Schalter vollständig {'page': [1024, 1024, 768, 768], 'body': 740.671875, 'svgs': [{'w': 327, 'h': 620, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}]}
+OK 1024x768_DPR2 Verstärker vollständig {'page': [1024, 1024, 768, 768], 'body': 740.671875, 'svgs': [{'w': 327, 'h': 635, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}, {'w': 327, 'h': 293, 'overflow': []}]}
+OK 1024x768_DPR2 8 Randfälle ohne Abschneiden []
+OK 1366x768_DPR1 Schalter vollständig {'page': [1366, 1366, 768, 768], 'body': 745.734375, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}
+OK 1366x768_DPR1 Verstärker vollständig {'page': [1366, 1366, 768, 768], 'body': 745.734375, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}
+OK 1366x768_DPR1 8 Randfälle ohne Abschneiden []
+OK 1366x768_DPR1_25 Schalter vollständig {'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}
+OK 1366x768_DPR1_25 Verstärker vollständig {'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}
+OK 1366x768_DPR1_25 8 Randfälle ohne Abschneiden []
+OK 1366x768_DPR1_5 Schalter vollständig {'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}
+OK 1366x768_DPR1_5 Verstärker vollständig {'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}
+OK 1366x768_DPR1_5 8 Randfälle ohne Abschneiden []
+OK 1366x768_DPR2 Schalter vollständig {'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}
+OK 1366x768_DPR2 Verstärker vollständig {'page': [1366, 1366, 768, 768], 'body': 746.15625, 'svgs': [{'w': 456, 'h': 635, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}, {'w': 456, 'h': 293, 'overflow': []}]}
+OK 1366x768_DPR2 8 Randfälle ohne Abschneiden []
+OK 1920x1080_DPR1 Schalter vollständig {'page': [1920, 1920, 1080, 1080], 'body': 1071, 'svgs': [{'w': 602, 'h': 933, 'overflow': []}, {'w': 602, 'h': 435, 'overflow': []}, {'w': 602, 'h': 435, 'overflow': []}]}
+OK 1920x1080_DPR1 Verstärker vollständig {'page': [1920, 1920, 1080, 1080], 'body': 1071, 'svgs': [{'w': 602, 'h': 933, 'overflow': []}, {'w': 602, 'h': 435, 'overflow': []}, {'w': 602, 'h': 435, 'overflow': []}]}
+OK 1920x1080_DPR1 8 Randfälle ohne Abschneiden []
+OK 390x844_DPR2 Schalter vollständig {'page': [390, 390, 1738, 844], 'body': 1730.21875, 'svgs': [{'w': 360, 'h': 364, 'overflow': []}, {'w': 360, 'h': 193, 'overflow': []}, {'w': 360, 'h': 193, 'overflow': []}]}
+OK 390x844_DPR2 Verstärker vollständig {'page': [390, 390, 1818, 844], 'body': 1810.234375, 'svgs': [{'w': 360, 'h': 381, 'overflow': []}, {'w': 360, 'h': 193, 'overflow': []}, {'w': 360, 'h': 193, 'overflow': []}]}
+OK 390x844_DPR2 8 Randfälle ohne Abschneiden []
+OK Keine externen Ressourcenabrufe ['file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-em-wellen/html02/simulation.html']
+OK Keine JS-Fehler, Konsolenwarnungen/-fehler ([], [])
+FINAL 77 / 77
