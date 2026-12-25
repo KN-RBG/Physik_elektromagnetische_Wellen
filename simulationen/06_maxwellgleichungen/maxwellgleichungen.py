@@ -308,7 +308,7 @@ class App:
         if B0!=0:
             poles=("N","S") if B0>0 else ("S","N")
             for y,pol in zip((MAGNET_RADIUS*68,-MAGNET_RADIUS*68),poles):
-                a.text(0,y,pol,ha="center",va="center",color=RED if pol=="N" else BLUE,fontweight="bold",fontsize=11,zorder=4)
+                a.text(0,y,pol,ha="center",va="center",color=RED if pol=="N" else GREEN,fontweight="bold",fontsize=11,zorder=4)
             for i,L in enumerate(MAGNET_LINES):
                 xx,zz,no=magnetic_closed_line(L)
                 for side in (-1,1):

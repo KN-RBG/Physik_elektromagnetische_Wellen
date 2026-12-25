@@ -27,3 +27,5 @@ Plan persönlich freigegeben am 23.12.2026. Grundlage: *Phy_Kurs_5std_G8 - 06_El
 - UKW-Beispielbereich 87,5–108 MHz. Klassische AM enthält Trägeranteil; FM-Phase aus integrierter Momentanfrequenz, nicht durch bloße Multiplikation der Momentanfrequenz mit der Zeit. RFID/NFC idealisierte induktive Kopplung, keine echte Kartenkommunikation oder Sicherheitsumgehung.
 - Alle Simulationen gemäß vereinbartem Layout in deutscher Sprache, Dezimalkomma, wissenschaftliche Potenzen, korrekte Indizes/Einheiten, Schieberegler plus direkte Zahlenfelder wenn sinnvoll, Zeitsteuerung und progressiver Kurvenaufbau. Lokale numerische, tatsächliche GUI- und später Browserprüfungen, mehrere PC-Auflösungen, konsistente Dokumentation.
 - Entwicklung direkt auf main; Python zuerst, persönliche Freigabe vor HTML, offizielle Veröffentlichung erst nach persönlicher HTML-Freigabe. Frühere Simulationen und Portal bleiben bis dahin unverändert.
+
+**Pflegehinweis 25.12.2026:** EW06 V1.1 persönlich freigegeben; Polbeschriftung des Kugelmagneten rot/grün. Keine Änderung der fachlichen Modelle, der Unterrichtsreihenfolge oder der URLs.

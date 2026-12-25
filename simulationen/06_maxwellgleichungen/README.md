@@ -38,3 +38,9 @@ python test_gui.py
 Zweiter Befehl benötigt ein laufendes grafisches X11-Display (Pillow ImageGrab für Screenshots). Siehe `TESTBERICHT.md`, `model-tests.log`, `gui-tests.log` und Screenshots.
 
 [HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/06_maxwellgleichungen/maxwellgleichungen.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/maxwellgleichungen.py)
+
+## V1.1 – Farbstandard der Magnetpole (25.12.2026)
+
+Persönlich zur Veröffentlichung freigegeben. Nordpol bleibt rot, Südpol-Beschriftung des Kugelmagneten grün (#21815e). Feldlinien bleiben blau, Kugel grau, elektrische Farben, Modelle, Bedienung und Download-URLs unverändert. 30/30 Python-Modelltests und 6/6 tatsächliche Tk-Darstellungsprüfgruppen bestanden (beide Polungen, Nullfeld, blaue Feldlinien, keine Callback-Ausnahme). Native Windows-Prüfung nicht erneut durchgeführt. Die vorherigen Screenshots und Prüfberichte dokumentieren V1.0.
+
+Aktuelle Python SHA-256 V1.1: 609f47549f89b78392a2f421e8c6d966743232d8597d4123ee45fb78fa1a672d

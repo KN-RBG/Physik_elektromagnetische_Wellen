@@ -21,7 +21,7 @@ Vier Maxwellgleichungen, Einzelladung/Dipol bzw. Sinus/Konstant/lineare Rampe. S
 
 128/128 tatsächliche Offline-Chromium-Prüfgruppen bestanden. 26 Browser-Screenshots visuell geprüft.
 
-HTML SHA-256: 88796aa290fab02462740bdbf8d845ba05b31fe57f1c8af74e867c7257c97fb6
+HTML SHA-256 (historische V1.0, obige Tests): 88796aa290fab02462740bdbf8d845ba05b31fe57f1c8af74e867c7257c97fb6
 
 - [HTML-Version](simulation.html)
 - [HTML-Testbericht](TESTBERICHT_HTML.md), [PDF](tests/EW06_HTML_Testbericht.pdf), [Testprotokoll](tests/html-tests.log)
@@ -32,3 +32,9 @@ Test reproduzieren: `python -m pip install playwright numpy matplotlib`, `python
 Offizielle Veröffentlichung am 23.12.2026 freigegeben.
 
 [HTML-Version öffnen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/simulation.html) · [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_elektromagnetische_Wellen/main/simulationen/06_maxwellgleichungen/maxwellgleichungen.py) · [Python auf Pages](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/maxwellgleichungen.py)
+
+## V1.1 – Farbstandard der Magnetpole (25.12.2026)
+
+Persönlich zur Veröffentlichung freigegeben. Nordpol bleibt rot, Südpol-Beschriftung des Kugelmagneten grün (#21815e); die graue Kugel, blauen Feldlinien, elektrischen Farben, Modelle, Bedienung und URLs bleiben unverändert. 18/18 tatsächliche Offline-Chromium-Prüfgruppen bei 1920 × 1080, 1366 × 768 und 1024 × 768 bestanden (beide Polungen, Nullfeld, blaue Feldlinien, keine JS-Ausnahmen). Die vorherigen Screenshots und Prüfberichte dokumentieren V1.0.
+
+Aktuelle HTML SHA-256 V1.1: 5105a2dc32db2d80d5fa68e4ccd0825eec6984c8715240ab8278e4a5ae1ecd33
